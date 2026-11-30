@@ -2,6 +2,8 @@
 
 [検証レポート](report/grip-benchmark-report.md) · [計測データ](report/results.json)
 
+[固定画像パイロット（11月27日）](report/pilot-2026-11-27/README.md) · [閉指判断と候補姿勢比較の追加検証（11月30日）](report/followup-2026-11-30/README.md)
+
 Offline, seed-driven MuJoCo grip dataset generator and genuine force/contact grasp oracle built on the pinned `openarm-mujoco` OpenArm v2 Pedestal model (`openarm-mujoco==2.3.0`).
 
 ## Verified Model & Scene Contract

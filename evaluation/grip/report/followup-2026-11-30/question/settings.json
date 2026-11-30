@@ -1,0 +1,88 @@
+{
+  "control": {
+    "model": "gpt-6-sol",
+    "temperature": 0,
+    "reasoning": {
+      "effort": "none"
+    },
+    "max_output_tokens": 32,
+    "store": false,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "grip_choice",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "choice": {
+              "type": "string",
+              "enum": [
+                "close",
+                "wait"
+              ]
+            }
+          },
+          "required": [
+            "choice"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "input": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "Look at the robot's wrist-camera image. Given the current arrangement of the gripper fingers and the object, should the robot close the gripper now to grasp the object?\nclose: Close now. The jaws are positioned to grasp the object.\nwait: Keep the jaws open. They are not positioned to grasp the object now, or the image evidence is insufficient to decide.\nReturn a JSON object with only the key \"choice\" and one of the values above."
+          }
+        ]
+      }
+    ]
+  },
+  "lift": {
+    "model": "gpt-6-sol",
+    "temperature": 0,
+    "reasoning": {
+      "effort": "none"
+    },
+    "max_output_tokens": 32,
+    "store": false,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "grip_choice",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "choice": {
+              "type": "string",
+              "enum": [
+                "close",
+                "wait"
+              ]
+            }
+          },
+          "required": [
+            "choice"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "input": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "Look at the robot's wrist-camera image. Suppose the robot closes its gripper now while keeping the arm in its current pose, then raises its hand. Will the object lift off the support and stay held between the two fingers? Choose close if you predict this will succeed.\nclose: Close now. The jaws are positioned to grasp the object.\nwait: Keep the jaws open. They are not positioned to grasp the object now, or the image evidence is insufficient to decide.\nReturn a JSON object with only the key \"choice\" and one of the values above."
+          }
+        ]
+      }
+    ]
+  }
+}

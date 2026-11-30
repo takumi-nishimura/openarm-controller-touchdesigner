@@ -99,3 +99,5 @@ Lunaは全件 `wait` で，50%は固定回答の結果である．Solは基準�
 [evidence.json](evidence.json) に，6条件の実行設定，画像ハッシュ，480件の画像ID・ラベル・回答・応答時間，表の集計値を収録した．手首画像と正解データは[固定データセット](../../fixtures/pilot-113/)にある．メイン画像は右ヘッドのカメラ設定と評価80枚分のSHA-256を記録し，図には実際の入力例を掲載した．標準の実行方法は[評価README](../../README.md)にある．視点比較では `run_benchmark` に渡す両視点の質問を `GRASP_QUESTION` に揃え，`wrist` と `main-wrist` を指定した．
 
 構成の参考にしたJevのレポートは，数値観測を使って22候補から次の操作を選ぶ別の実験である．[Jevの固定22択における選択精度と応答時間](https://github.com/takumi-nishimura/expt-gui-manipulation/blob/c0f85fc9408c204dc59f85f922275aa2119e9677/validation/jev-fixed-scenes-v2-local-cloud-2026-11-27/README.md)
+
+11月30日には同じ画像を使って，質問文・例示・候補姿勢の比較を検証し，新規配置でも結果を確認した．[追加検証と試行別回答](../followup-2026-11-30/README.md)

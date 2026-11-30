@@ -1,0 +1,78 @@
+{
+  "examples": [
+    "smp_060718546cbe",
+    "smp_e65c3acdf242"
+  ],
+  "groups": [
+    "grp_0000",
+    "grp_0004",
+    "grp_0028",
+    "grp_0048",
+    "grp_0023",
+    "grp_0026",
+    "grp_0018",
+    "grp_0011"
+  ],
+  "order": [
+    "smp_278863029acb",
+    "smp_9a6873bff87c",
+    "smp_c3a60e76d740",
+    "smp_6c5a01abd24b",
+    "smp_a993754bc4c3",
+    "smp_d555f6ce2a62",
+    "smp_ca4a0e4ec697",
+    "smp_57e50b0c75e3",
+    "smp_deb292ee01ab",
+    "smp_963af38a1c11",
+    "smp_c31cc8429a0f",
+    "smp_c216025f830c",
+    "smp_471e9fb455ce",
+    "smp_b18e5cb491b1",
+    "smp_169f9ce4ae59",
+    "smp_03e7787e0a83"
+  ],
+  "dev_group": "grp_0012",
+  "payload_template": {
+    "model": "gpt-6-sol",
+    "temperature": 0,
+    "reasoning": {
+      "effort": "none"
+    },
+    "max_output_tokens": 32,
+    "store": false,
+    "text": {
+      "format": {
+        "type": "json_schema",
+        "name": "grip_choice",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "choice": {
+              "type": "string",
+              "enum": [
+                "close",
+                "wait"
+              ]
+            }
+          },
+          "required": [
+            "choice"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "input": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "input_text",
+            "text": "The first two wrist-camera images are worked examples. In image 1, closing and raising the hand lifted the object and held it between the fingers (close). In image 2, the object remained on the support (wait). Answer only for image 3. Look at the robot's wrist-camera image. Suppose the robot closes its gripper now while keeping the arm in its current pose, then raises its hand. Will the object lift off the support and stay held between the two fingers? Choose close if you predict this will succeed.\nclose: Close now. The jaws are positioned to grasp the object.\nwait: Keep the jaws open. They are not positioned to grasp the object now, or the image evidence is insufficient to decide.\nReturn a JSON object with only the key \"choice\" and one of the values above."
+          }
+        ]
+      }
+    ]
+  }
+}

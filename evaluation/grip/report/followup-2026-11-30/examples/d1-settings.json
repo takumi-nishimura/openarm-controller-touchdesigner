@@ -1,0 +1,33 @@
+{
+  "conditions": {
+    "none": [],
+    "high": [
+      "smp_060718546cbe",
+      "smp_e65c3acdf242"
+    ],
+    "short": [
+      "smp_856fbd351c6a",
+      "smp_d4707632a8cb"
+    ]
+  },
+  "order": [
+    "smp_278863029acb",
+    "smp_9a6873bff87c",
+    "smp_c3a60e76d740",
+    "smp_6c5a01abd24b",
+    "smp_a993754bc4c3",
+    "smp_d555f6ce2a62",
+    "smp_ca4a0e4ec697",
+    "smp_57e50b0c75e3",
+    "smp_deb292ee01ab",
+    "smp_963af38a1c11",
+    "smp_c31cc8429a0f",
+    "smp_c216025f830c",
+    "smp_471e9fb455ce",
+    "smp_b18e5cb491b1",
+    "smp_169f9ce4ae59",
+    "smp_03e7787e0a83"
+  ],
+  "question": "Look at the robot's wrist-camera image. Suppose the robot closes its gripper now while keeping the arm in its current pose, then raises its hand. Will the object lift off the support and stay held between the two fingers? Choose close if you predict this will succeed.",
+  "context": "The first two wrist-camera images are worked examples. In image 1, closing and raising the hand lifted the object and held it between the fingers (close). In image 2, the object remained on the support (wait). Answer only for image 3. "
+}
