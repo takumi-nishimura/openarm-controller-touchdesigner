@@ -30,3 +30,7 @@ uv run --script run-grip-cuda.py demo --offset-mm 18 -11 --output /tmp/openarm-v
 GUIリポジトリの枝は experiment/jev-hand-gui-20261202，実装・原応答・物理ログは b2a10721 と 4a9b993e にある．再現手順は同repoの validation/jev-gui-hand-2026-12-02/README.md，動画は同ディレクトリの trial-6/simulation.mp4 と trial-5/simulation.mp4．手動GUIは serve-demo --backend mujoco で起動し，固定・手先カメラの映像と操作盤からハンドを操作できる．人間の手指映像を入力するジェスチャー認識を評価したものではない．
 
 担当はOpenAI GPT-6.2 Astra．Nagiが手首カメラの位置合わせと物理把持を実装し，YukiがGUIからの物理搬送・解放を実装した．Akiが両系の真値と方策の分離を点検して再生し，管理役が同期動画と手動GUIを実装・検証した．実機カメラやCANデバイスはこのホストで確認できず，実機試験は行っていない．
+
+GUIの手動HTTP入口でも，配信RGBと現在のTCPを用いて全工程を通した．同じseed 1で156指令が完了し，持上げ96.28 mm，水平移動67.56 mm，目標誤差2.54 mm，退避後1.20秒の安定を得た．同じクリック列を固定再生した対照2回は137件の完了後に開指で停止した．成功方式では各クリック後の自己位置を読み直し，解放目標の高さも4 mm上げている．詳細と原ログはGUIリポジトリの validation/jev-manual-gui-2026-12-02/ に保存した．
+
+既存を含むテスト結果はOpenArmが150通過・4スキップ，GUIがCI環境設定で3724通過．対応する実行環境でデモの静的検査を行った．リポジトリ全体ではOpenArmのruffとty，GUIのtyに診断が残る．[OpenArmテストログ](checks/pytest.txt)
