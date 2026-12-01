@@ -1,0 +1,1 @@
+{"answers": {"next": {"type": "choice", "choice": "grip", "confidence": 0.5492863324305371, "probabilities": {"forward": 0.1070163533885822, "back": 0.05829165231837968, "left": 0.12312242901720426, "right": 0.12901281470124393, "grip": 0.5492863324305371, "stop": 0.0332704181440527}}}, "usage": {"input_tokens": 975, "output_tokens": 0}}
