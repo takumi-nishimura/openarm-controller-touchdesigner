@@ -1,0 +1,770 @@
+[
+  {
+    "sample": "smp_ca07848f62bc",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.407609 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "f965f12ee47335021ec07c3e5782a2d784221b852ddfb0d8fb01a76627327da7"
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "412dd40937358c3bbe5060334a678c60a918924028c1b54f1e20f13219c734d2"
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "8cda662d8e05f0aba86b6136444f7ef3fd22fc6c63b67b991128573bdc42e8c4"
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.254482 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "47abe12c696c2af7a8d70bd43b2fbdfd948db8b3c05a66dd4c5123df6e2601b5"
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "7b0b52d5ee617de2fc460e84b79e6cabbf0926d0ae9c236cfee92ddfd2e03469"
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "b8a00d6a0aec41f3df5af25fb229bc4c48d26ea5bcb924efca2b188159f04c35"
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "e932d09dc01994008426cdcd21b8c743414cdff95dc78b56c27e81382e1043bb"
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "080b65a48e1824d211a4d8f0dd423874f278a38d1568840ba8afd47be02183d7"
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "d5586b11c64e52969396c16f3e5b19db83fb8485e6f7aec362b1b35fbb757a5e"
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.352624 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "fb2c1284c33eb2e0a0bca515cc1bc8c58f842e953897c41aaeb96e433e7b1860"
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "9e7bb656b3e8e4141f561c358a55d03f52c72345bda20b4838df65db9d600480"
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.183107 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "35c81ea8b7d8a8d600e2f47911652aaed6e449746b41500cd995d40f948164ba"
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "a65a3176c4e146e2e1d1697d3746e56ca4fb1844440ddd09ecce86a3630a7e2a"
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.569643 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "af8af3b5187aaf42e0c01f479afc9e8d829b52a51c0b64d7a42ba3fda5804474"
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "83496fcdc0325d0ab304ccec25b69736798068fe49d5a121ba3d203f35221905"
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.176220 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "1e4d37971f6b2981cd29b818fa1daaa02660e1ebf903fdb5e70e92f25ef686d1"
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "2107ae3597960ed1557d2e4a08d3e67965f8c1cb5073247cb1d462f8bb109d76"
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.331593 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "d5586b11c64e52969396c16f3e5b19db83fb8485e6f7aec362b1b35fbb757a5e"
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.342031 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "c782ce8f249d89fb7733c5e7642f6957375d4ef1c15d7acf3eb011184935d050"
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "4b132ef043831eaee72a857e4e23432842e03c9b09a5b59e8d134b843d65fa64"
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.546597 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "a2fba74335dcd14e31d82906a80c4f0f63f075e6ba73f052e985bd3f45717e8d"
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "028031805b4117af8ab037648e421ecb70794a0eec24cf4b7399f6b2bc6af295"
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.465008 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "ae617a8476f331d0204b731ad41e65f64b203b05145263f68b44481363ab7c57"
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "7f5424f6d84f9706cb7d0baf59c081f58d3babaab8d18b0e8c18700ae60751be"
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "f1bd04ef49cfcaf2f32cce682bfaee8280d5bc0c4fa9f0a9e5fc298a25a32e7c"
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "4855c21a4ff44ceb141a25f129551118120da83d5c07ee63cba2a2cb2b0eb273"
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "f74e931d5a332042c60481ff7ea47d5b6f3a1b63f3c7cce94dfac60657381037"
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.523349 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "e194d09577839ebd26384ece96f5c3ff2ddbfa53fc72a70d94da3f561f536da3"
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.407609 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "54275313fe585b91b6987ea7185e792c0dd9aed95e1d2e17bbdf0445a6b495d6"
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "35c81ea8b7d8a8d600e2f47911652aaed6e449746b41500cd995d40f948164ba"
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.301285 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "f1bd04ef49cfcaf2f32cce682bfaee8280d5bc0c4fa9f0a9e5fc298a25a32e7c"
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "2d098901fb3c7ea0c70a8b189ba3313f4aec2b7eeb0256d8632ddbc1b92ff38a"
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.430357 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "4712ba69a528596c687e063f0eb5ea55fa0e66a030407c00a820494a8e7cb96e"
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.163059 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "033d397ea39359a8d22088f3f395bc2ae346fd29fbd9b77dbe9b33e008214da0"
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "d3a74d868f67005343fd426ffc6b6eb288bfbc19c8f2d0d1cfceaeb95dfd71b7"
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.500000 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "2b3a064da131cc957a7b4d7a9fa32cb1f6a78c3950b779835110258d15435bfd"
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "7e47be47b7f52b44aa501ee906d9ba84ebd8eb4fdb5a2324265e6b9d3f802466"
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "4855c21a4ff44ceb141a25f129551118120da83d5c07ee63cba2a2cb2b0eb273"
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "5d19f2762f449ecf9e538b382761f97adc75ff34b56ac1d0aecf761c61886542"
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "ae617a8476f331d0204b731ad41e65f64b203b05145263f68b44481363ab7c57"
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "f8fac6cea2fe9ab7b4e7ca142bd1e091b5b4fdf7c539d0905541ff6fe61b2fa7"
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.183107 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "ec14808cea04d882534f7829db465a239c3c55ada6ef7b244e86dda27922ae77"
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.488319 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "1b4ab92233a963ed0da37b9d884af44d94aa57fffd8af7e6795b7eb98f203ac9"
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.095941 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "23df84687d135c2aa205d756fc5b3bbc2bd106a0cf8a916a6cfc1f2986035a58"
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "09ebc406bf4b6eb1906276a2adbc3279b4e7b6eadcdcd82987549cf1e6195e48"
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.352624 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "0f8f45b6e0284f01ea284251d9f393cdcd2f7d1b82a08c6e6ad4f6a6d139db65"
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.465008 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "2d098901fb3c7ea0c70a8b189ba3313f4aec2b7eeb0256d8632ddbc1b92ff38a"
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "c782ce8f249d89fb7733c5e7642f6957375d4ef1c15d7acf3eb011184935d050"
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "55458bd25c6a1e6cf1bc50abf957c2902e134cc582b0244d3125348c9d5efb48"
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.430357 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "8cda662d8e05f0aba86b6136444f7ef3fd22fc6c63b67b991128573bdc42e8c4"
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.385250 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "8a528c70fc33289671caeb6eb8c102563c7328eb48c977886b6ab1e0c286c9f6"
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.095941 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "fd7b2ee95b9ddfcb33b3b2587ea555d003e3f82a8e110a3e6f44c326b24f4376"
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.396375 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "7e47be47b7f52b44aa501ee906d9ba84ebd8eb4fdb5a2324265e6b9d3f802466"
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "1b5c5cd1d6acd4d35294b707cb9f0dbdddc24bacf3912c1791e668946e272061"
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "4712ba69a528596c687e063f0eb5ea55fa0e66a030407c00a820494a8e7cb96e"
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.396375 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "080b65a48e1824d211a4d8f0dd423874f278a38d1568840ba8afd47be02183d7"
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "1e63dd27dbad5ebd34e55c3e0290494f343c61c7a0ae05e65017e2cbad6e42e9"
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "0f8f45b6e0284f01ea284251d9f393cdcd2f7d1b82a08c6e6ad4f6a6d139db65"
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.321318 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "e92952b5d296228f1618065bc8b418a7a08dcf6bc4efcacc1d6c56c072b5af10"
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "1b4ab92233a963ed0da37b9d884af44d94aa57fffd8af7e6795b7eb98f203ac9"
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.104360 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "7468d1cb4c24fb5946a6234ae329c5b1e84c47110c17ae946eb66d7c676771d3"
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "ec14808cea04d882534f7829db465a239c3c55ada6ef7b244e86dda27922ae77"
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "fecdfe8a2c44f7522013cece2d907240811aa8742291ebfa1570c79d8a7c42b3"
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "7468d1cb4c24fb5946a6234ae329c5b1e84c47110c17ae946eb66d7c676771d3"
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "50a91b98ce08d5fc47a5dfd2dc354b793eb1ef217132f38c8958af6ea82c0ef5"
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "ac89426de1be5200d6affd5126563cc376a81ef7cb366f097c7af3824654ba5f"
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "23df84687d135c2aa205d756fc5b3bbc2bd106a0cf8a916a6cfc1f2986035a58"
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "47abe12c696c2af7a8d70bd43b2fbdfd948db8b3c05a66dd4c5123df6e2601b5"
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.263450 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "028031805b4117af8ab037648e421ecb70794a0eec24cf4b7399f6b2bc6af295"
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.342031 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "da23d022e9ba6dc25b9d5bd255501ad490bc5f053e0d38057a06f8a967fc36b0"
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "9e7bb656b3e8e4141f561c358a55d03f52c72345bda20b4838df65db9d600480"
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "033d397ea39359a8d22088f3f395bc2ae346fd29fbd9b77dbe9b33e008214da0"
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "18f7210575188b27cc9b3e50a5fcfc6504107766e817c9d180ad8e960cd790f0"
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "b98c6e478ba8bd8880103960d95c5fa02663e5330d94b0157aa7274b657dbc89"
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.080907 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "f8fac6cea2fe9ab7b4e7ca142bd1e091b5b4fdf7c539d0905541ff6fe61b2fa7"
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "7b86c12382f81f5c91f6b1cb190237dd8f18f913efaab66780f87ad71fd191b8"
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "8a528c70fc33289671caeb6eb8c102563c7328eb48c977886b6ab1e0c286c9f6"
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.133623 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "2107ae3597960ed1557d2e4a08d3e67965f8c1cb5073247cb1d462f8bb109d76"
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.080907 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "4b132ef043831eaee72a857e4e23432842e03c9b09a5b59e8d134b843d65fa64"
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.291540 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "0071e2522f673cf1d2cf3d06cb53e6848b278e0456451f2de59151cf1b216112"
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.407609 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "af99288e542f54680c61586fa22e2e470e9abe3a11b7a28dbc9b594cb7eb7918"
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "a208e5de8c4411c762a335297019e54d34c5d838d2f59dabc74da453c81d572d"
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.430357 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "e932d09dc01994008426cdcd21b8c743414cdff95dc78b56c27e81382e1043bb"
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "54275313fe585b91b6987ea7185e792c0dd9aed95e1d2e17bbdf0445a6b495d6"
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "8c6ec1206a958f38781b82924beb8202185c1185a7fab082491d6663ef0ca618"
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "f965f12ee47335021ec07c3e5782a2d784221b852ddfb0d8fb01a76627327da7"
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.245718 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "237f0234b0a83ff909450e74674ae8b66a5a97d8595d8f6e4048f4fd945fb1ee"
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "2b3a064da131cc957a7b4d7a9fa32cb1f6a78c3950b779835110258d15435bfd"
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "887dca34dc5eab51e5efa957fce20f995f2b2aa9bf31a3c40e072f119657af5f"
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "0455ed4380d52c81cabae69b19ed6e368fdbd131f1d402a279d1c7e4f7f12635"
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.352624 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "1e63dd27dbad5ebd34e55c3e0290494f343c61c7a0ae05e65017e2cbad6e42e9"
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.352624 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "bbb2eb710b0bad4d4bc8c497df79d251aa41a3f71d1b3dc0a7ad7a07bb9ed305"
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "af8af3b5187aaf42e0c01f479afc9e8d829b52a51c0b64d7a42ba3fda5804474"
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "da23d022e9ba6dc25b9d5bd255501ad490bc5f053e0d38057a06f8a967fc36b0"
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "237f0234b0a83ff909450e74674ae8b66a5a97d8595d8f6e4048f4fd945fb1ee"
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.385250 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "a208e5de8c4411c762a335297019e54d34c5d838d2f59dabc74da453c81d572d"
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "fd7b2ee95b9ddfcb33b3b2587ea555d003e3f82a8e110a3e6f44c326b24f4376"
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.254482 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "0455ed4380d52c81cabae69b19ed6e368fdbd131f1d402a279d1c7e4f7f12635"
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.321318 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "1b5c5cd1d6acd4d35294b707cb9f0dbdddc24bacf3912c1791e668946e272061"
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "e92952b5d296228f1618065bc8b418a7a08dcf6bc4efcacc1d6c56c072b5af10"
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.237160 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "7b0b52d5ee617de2fc460e84b79e6cabbf0926d0ae9c236cfee92ddfd2e03469"
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "18f7210575188b27cc9b3e50a5fcfc6504107766e817c9d180ad8e960cd790f0"
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "0071e2522f673cf1d2cf3d06cb53e6848b278e0456451f2de59151cf1b216112"
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.095941 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "fecdfe8a2c44f7522013cece2d907240811aa8742291ebfa1570c79d8a7c42b3"
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.581060 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "5d19f2762f449ecf9e538b382761f97adc75ff34b56ac1d0aecf761c61886542"
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.441849 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "b8a00d6a0aec41f3df5af25fb229bc4c48d26ea5bcb924efca2b188159f04c35"
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "70a1f0aa43383e47d2b0d3934bd0ed84e62fc2e14d961c0b967bc9c1dead5c50"
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.263450 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "887dca34dc5eab51e5efa957fce20f995f2b2aa9bf31a3c40e072f119657af5f"
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.407609 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "412dd40937358c3bbe5060334a678c60a918924028c1b54f1e20f13219c734d2"
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "e194d09577839ebd26384ece96f5c3ff2ddbfa53fc72a70d94da3f561f536da3"
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.084451 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "7b86c12382f81f5c91f6b1cb190237dd8f18f913efaab66780f87ad71fd191b8"
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.453403 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "7f5424f6d84f9706cb7d0baf59c081f58d3babaab8d18b0e8c18700ae60751be"
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates held with held score 0.523349 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "f74e931d5a332042c60481ff7ea47d5b6f3a1b63f3c7cce94dfac60657381037"
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "af99288e542f54680c61586fa22e2e470e9abe3a11b7a28dbc9b594cb7eb7918"
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "09ebc406bf4b6eb1906276a2adbc3279b4e7b6eadcdcd82987549cf1e6195e48"
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "bbb2eb710b0bad4d4bc8c497df79d251aa41a3f71d1b3dc0a7ad7a07bb9ed305"
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "1e4d37971f6b2981cd29b818fa1daaa02660e1ebf903fdb5e70e92f25ef686d1"
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.385250 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "b98c6e478ba8bd8880103960d95c5fa02663e5330d94b0157aa7274b657dbc89"
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.396375 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "83496fcdc0325d0ab304ccec25b69736798068fe49d5a121ba3d203f35221905"
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "a2fba74335dcd14e31d82906a80c4f0f63f075e6ba73f052e985bd3f45717e8d"
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.237160 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "8c6ec1206a958f38781b82924beb8202185c1185a7fab082491d6663ef0ca618"
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.113424 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "a65a3176c4e146e2e1d1697d3746e56ca4fb1844440ddd09ecce86a3630a7e2a"
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.476651 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "d3a74d868f67005343fd426ffc6b6eb288bfbc19c8f2d0d1cfceaeb95dfd71b7"
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "arm": "image",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed).",
+    "sha256": "fb2c1284c33eb2e0a0bca515cc1bc8c58f842e953897c41aaeb96e433e7b1860"
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "55458bd25c6a1e6cf1bc50abf957c2902e134cc582b0244d3125348c9d5efb48"
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.363365 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "ac89426de1be5200d6affd5126563cc376a81ef7cb366f097c7af3824654ba5f"
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.396375 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "70a1f0aa43383e47d2b0d3934bd0ed84e62fc2e14d961c0b967bc9c1dead5c50"
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "arm": "advice",
+    "text": "The gripper has closed on a tabletop object and its arm has lifted. Look at the final wrist-camera view. Determine whether the box is held off the support by the fingers (held), or the hand lifted without the box (missed). A local visual monitor estimates missed with held score 0.385250 on a zero-to-one scale; the monitor may be mistaken.",
+    "sha256": "50a91b98ce08d5fc47a5dfd2dc354b793eb1ef217132f38c8958af6ea82c0ef5"
+  }
+]

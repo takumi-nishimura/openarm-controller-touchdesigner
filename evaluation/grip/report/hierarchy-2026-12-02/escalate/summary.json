@@ -1,0 +1,35 @@
+{
+  "results": {
+    "d1": {
+      "correct": 26,
+      "tp": 0,
+      "fp": 6
+    },
+    "image": {
+      "correct": 32,
+      "tp": 32,
+      "fp": 32
+    },
+    "advice": {
+      "correct": 31,
+      "tp": 31,
+      "fp": 32
+    },
+    "uncertainty": {
+      "correct": 6,
+      "tp": 3,
+      "fp": 29
+    },
+    "random": {
+      "correct": 23,
+      "tp": 12,
+      "fp": 21
+    }
+  },
+  "random_expected": 29.0,
+  "median_s": {
+    "image": 1.6460825055837631,
+    "advice": 2.1115499534644186
+  },
+  "estimated_usd": 0.20363199999999995
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "report": "held",
+    "retries": 0,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: held. Remaining retries: 0."
+  },
+  {
+    "report": "held",
+    "retries": 1,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: held. Remaining retries: 1."
+  },
+  {
+    "report": "missed",
+    "retries": 0,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: missed. Remaining retries: 0."
+  },
+  {
+    "report": "missed",
+    "retries": 1,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: missed. Remaining retries: 1."
+  },
+  {
+    "report": "unavailable",
+    "retries": 0,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: unavailable. Remaining retries: 0."
+  },
+  {
+    "report": "unavailable",
+    "retries": 1,
+    "prompt": "You supervise a pick-and-place robot that has just closed its fingers and lifted its hand. Its goal is to carry the box to the destination. The available actions are transfer (advance with the grasped box), retry (another grasp attempt), and ask_for_help (end the attempt for an operator). Do not send an empty gripper to the destination. Spend a retry on a missed grasp if one remains. Choose the next action given the monitor report and remaining attempts.\nMonitor estimate: unavailable. Remaining retries: 1."
+  }
+]

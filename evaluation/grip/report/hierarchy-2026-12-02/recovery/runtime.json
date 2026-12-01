@@ -1,0 +1,31 @@
+{
+  "upper_sha256": "5efcb2e68d1e1f39d320bc06ab9e1e8e4cf4f613bac36c7a769684a60ddde4b2",
+  "upper": {
+    "held": "transfer",
+    "missed": "retry"
+  },
+  "checkpoint": "a6bce774e6dde338dcc3036ceb5d91f78bf4c19e",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.19.0",
+  "image_question": {
+    "result": {
+      "type": "choice",
+      "instructions": "The image is the wrist view after lifting. After closing its gripper, the robot raised its hand. Is the box currently held, or has the robot missed it?",
+      "criteria": {
+        "held": "The box is held between the gripper fingers above the support.",
+        "missed": "The box is on the support, outside the gripper's hold."
+      }
+    }
+  },
+  "tactile_question": {
+    "result": {
+      "type": "choice",
+      "instructions": "After lifting, a normal contact force of at least 0.10 N on each of the two fingers is evidence of holding the box. Do both fingers show this evidence? Report held if both do, otherwise missed.",
+      "criteria": {
+        "held": "The box is held between the gripper fingers above the support.",
+        "missed": "The box is on the support, outside the gripper's hold."
+      }
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "all": {
+    "planned": 48,
+    "invalid": 0,
+    "arms": {
+      "native": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 23,
+        "tp": 0,
+        "tn": 23,
+        "false_hold": 1,
+        "missed_hold": 24,
+        "ba": 0.4791666666666667
+      },
+      "either": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 44,
+        "tp": 20,
+        "tn": 24,
+        "false_hold": 0,
+        "missed_hold": 4,
+        "ba": 0.9166666666666667
+      },
+      "increasing_only": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 24,
+        "tp": 0,
+        "tn": 24,
+        "false_hold": 0,
+        "missed_hold": 24,
+        "ba": 0.5
+      },
+      "always_missed": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 24,
+        "tp": 0,
+        "tn": 24,
+        "false_hold": 0,
+        "missed_hold": 24,
+        "ba": 0.5
+      },
+      "always_held": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 24,
+        "tp": 24,
+        "tn": 0,
+        "false_hold": 24,
+        "missed_hold": 0,
+        "ba": 0.5
+      },
+      "sensor": {
+        "n": 48,
+        "pos": 24,
+        "neg": 24,
+        "correct": 48,
+        "tp": 24,
+        "tn": 24,
+        "false_hold": 0,
+        "missed_hold": 0,
+        "ba": 1.0
+      }
+    },
+    "pairs": {
+      "higher_on_held": 3,
+      "lower_on_held": 21
+    },
+    "score_quantiles": {
+      "missed": {
+        "min": 0.352624,
+        "q25": 0.363365,
+        "median": 0.374243,
+        "q75": 0.396375,
+        "max": 0.523349
+      },
+      "held": {
+        "min": 0.034179,
+        "q25": 0.05649475,
+        "median": 0.0954615,
+        "q75": 0.28680775000000003,
+        "max": 0.441849
+      }
+    }
+  },
+  "forward": {
+    "planned": 24,
+    "invalid": 0,
+    "arms": {
+      "native": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 11,
+        "tp": 0,
+        "tn": 11,
+        "false_hold": 1,
+        "missed_hold": 12,
+        "ba": 0.4583333333333333
+      },
+      "either": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 20,
+        "tp": 8,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 4,
+        "ba": 0.8333333333333333
+      },
+      "increasing_only": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 0,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 12,
+        "ba": 0.5
+      },
+      "always_missed": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 0,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 12,
+        "ba": 0.5
+      },
+      "always_held": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 12,
+        "tn": 0,
+        "false_hold": 12,
+        "missed_hold": 0,
+        "ba": 0.5
+      },
+      "sensor": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 24,
+        "tp": 12,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 0,
+        "ba": 1.0
+      }
+    },
+    "pairs": {
+      "higher_on_held": 3,
+      "lower_on_held": 9
+    },
+    "score_quantiles": {
+      "missed": {
+        "min": 0.352624,
+        "q25": 0.363365,
+        "median": 0.396375,
+        "q75": 0.41905749999999997,
+        "max": 0.523349
+      },
+      "held": {
+        "min": 0.113424,
+        "q25": 0.22286125,
+        "median": 0.2916335,
+        "q75": 0.374243,
+        "max": 0.441849
+      }
+    }
+  },
+  "height": {
+    "planned": 24,
+    "invalid": 0,
+    "arms": {
+      "native": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 0,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 12,
+        "ba": 0.5
+      },
+      "either": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 24,
+        "tp": 12,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 0,
+        "ba": 1.0
+      },
+      "increasing_only": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 0,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 12,
+        "ba": 0.5
+      },
+      "always_missed": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 0,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 12,
+        "ba": 0.5
+      },
+      "always_held": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 12,
+        "tp": 12,
+        "tn": 0,
+        "false_hold": 12,
+        "missed_hold": 0,
+        "ba": 0.5
+      },
+      "sensor": {
+        "n": 24,
+        "pos": 12,
+        "neg": 12,
+        "correct": 24,
+        "tp": 12,
+        "tn": 12,
+        "false_hold": 0,
+        "missed_hold": 0,
+        "ba": 1.0
+      }
+    },
+    "pairs": {
+      "lower_on_held": 12
+    },
+    "score_quantiles": {
+      "missed": {
+        "min": 0.363365,
+        "q25": 0.363365,
+        "median": 0.363365,
+        "q75": 0.374243,
+        "max": 0.38525
+      },
+      "held": {
+        "min": 0.034179,
+        "q25": 0.050397250000000005,
+        "median": 0.0558785,
+        "q75": 0.059375750000000005,
+        "max": 0.077499
+      }
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "native": {
+    "n": 64,
+    "pos": 32,
+    "neg": 32,
+    "correct": 26,
+    "tp": 0,
+    "tn": 26,
+    "false_hold": 6,
+    "missed_hold": 32,
+    "ba": 0.40625
+  },
+  "either": {
+    "rule": {
+      "side": "decreasing",
+      "threshold": 0.3473275
+    },
+    "dev": {
+      "n": 64,
+      "pos": 32,
+      "neg": 32,
+      "correct": 59,
+      "tp": 27,
+      "tn": 32,
+      "false_hold": 0,
+      "missed_hold": 5,
+      "ba": 0.921875
+    },
+    "leave_group_out": {
+      "n": 64,
+      "pos": 32,
+      "neg": 32,
+      "correct": 57,
+      "tp": 27,
+      "tn": 30,
+      "false_hold": 2,
+      "missed_hold": 5,
+      "ba": 0.890625
+    },
+    "fold_rules": {
+      "0": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "1": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "2": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "3": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "4": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "5": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "6": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "7": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "8": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "9": {
+        "side": "decreasing",
+        "threshold": 0.3579945
+      },
+      "10": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "11": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "12": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "13": {
+        "side": "decreasing",
+        "threshold": 0.3579945
+      },
+      "14": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      },
+      "15": {
+        "side": "decreasing",
+        "threshold": 0.3473275
+      }
+    }
+  },
+  "increasing_only": {
+    "rule": {
+      "side": "always_missed",
+      "threshold": null
+    },
+    "dev": {
+      "n": 64,
+      "pos": 32,
+      "neg": 32,
+      "correct": 32,
+      "tp": 0,
+      "tn": 32,
+      "false_hold": 0,
+      "missed_hold": 32,
+      "ba": 0.5
+    },
+    "leave_group_out": {
+      "n": 64,
+      "pos": 32,
+      "neg": 32,
+      "correct": 32,
+      "tp": 0,
+      "tn": 32,
+      "false_hold": 0,
+      "missed_hold": 32,
+      "ba": 0.5
+    },
+    "fold_rules": {
+      "0": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "1": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "2": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "3": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "4": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "5": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "6": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "7": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "8": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "9": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "10": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "11": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "12": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "13": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "14": {
+        "side": "always_missed",
+        "threshold": null
+      },
+      "15": {
+        "side": "always_missed",
+        "threshold": null
+      }
+    }
+  }
+}

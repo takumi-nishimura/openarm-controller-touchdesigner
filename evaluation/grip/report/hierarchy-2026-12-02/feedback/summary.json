@@ -1,0 +1,47 @@
+{
+  "results": {
+    "pre": {
+      "correct": 66,
+      "total": 128,
+      "empty_transfer": 54,
+      "missed_transfer": 8
+    },
+    "before_after-1": {
+      "correct": 36,
+      "total": 128,
+      "empty_transfer": 62,
+      "missed_transfer": 30
+    },
+    "post-0": {
+      "correct": 52,
+      "total": 128,
+      "empty_transfer": 12,
+      "missed_transfer": 64
+    },
+    "before_after-0": {
+      "correct": 16,
+      "total": 128,
+      "empty_transfer": 64,
+      "missed_transfer": 48
+    },
+    "post-1": {
+      "correct": 40,
+      "total": 128,
+      "empty_transfer": 24,
+      "missed_transfer": 64
+    },
+    "oracle": {
+      "correct": 128,
+      "total": 128,
+      "empty_transfer": 0,
+      "missed_transfer": 0
+    },
+    "unavailable": {
+      "correct": 64,
+      "total": 128,
+      "empty_transfer": 0,
+      "missed_transfer": 64
+    }
+  },
+  "estimated_usd": 0.003208
+}
