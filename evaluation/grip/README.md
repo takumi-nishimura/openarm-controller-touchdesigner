@@ -186,6 +186,7 @@ The fixed-image two-choice results for CUDA and Responses are in the
 [pilot evaluation report](report/pilot-2026-11-27/README.md).
 The [December 2 Jev study](report/swarm-2026-12-02/README.md) compares candidate ranking, grasp acceptance and GUI tolerance decisions.
 The [hierarchical Jev study](report/hierarchy-2026-12-02/README.md) tests language-guided candidate selection, active observation and grasp recovery.
+The [Jev capability experiments](report/capabilities-2026-12-02/README.md) test visual grounding, tracking, instruction remapping and language-to-GUI routing.
 
 Run the focused regression suite:
 

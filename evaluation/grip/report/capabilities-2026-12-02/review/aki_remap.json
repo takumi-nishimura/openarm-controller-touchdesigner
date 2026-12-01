@@ -1,0 +1,10 @@
+{
+  "distinct_controls": 32,
+  "mapping_pairs": 64,
+  "lookup_correct": 128,
+  "copy_last_correct": 64,
+  "query_first_correct": 64,
+  "query_last_correct": 64,
+  "pairs_reversed_correct": 64,
+  "no_demo_correct_same_targets": 64
+}

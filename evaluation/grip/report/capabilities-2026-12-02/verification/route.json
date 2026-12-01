@@ -1,0 +1,13 @@
+{
+  "intent": 24,
+  "layout_visible": 96,
+  "layout_absent": 96,
+  "direct_visible": 31,
+  "upper_visible": 96,
+  "dictionary_visible": 40,
+  "direct_absent": 82,
+  "upper_absent": 96,
+  "dictionary_absent": 96,
+  "input_tokens": 3627,
+  "output_tokens": 548
+}

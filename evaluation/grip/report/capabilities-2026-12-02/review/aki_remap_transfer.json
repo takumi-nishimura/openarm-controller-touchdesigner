@@ -1,0 +1,17 @@
+{
+  "copy_last_four": 48,
+  "four_n": 192,
+  "four_correct": 192,
+  "hue_n": 16,
+  "hue_correct": 16,
+  "color_dictionary": 64,
+  "image_n": 64,
+  "image_correct": 64,
+  "oracle_hue_n": 64,
+  "oracle_hue_correct": 64,
+  "four_all_four": 48,
+  "image_both_maps": 32,
+  "oracle_hue_both_maps": 32,
+  "image_both_colors": 32,
+  "oracle_hue_both_colors": 32
+}

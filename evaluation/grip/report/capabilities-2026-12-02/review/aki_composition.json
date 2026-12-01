@@ -1,0 +1,18 @@
+{
+  "hidden_inferences": 128,
+  "hidden_scored": 256,
+  "hidden_correct": 20,
+  "partial_inferences": 256,
+  "partial_scored": 256,
+  "partial_correct": 4,
+  "partial_selected_shown": 250,
+  "partial_selected_last": 77,
+  "partial_selected_first": 173,
+  "role_0_correct": 0,
+  "role_1_correct": 4,
+  "full_inferences": 256,
+  "full_correct": 246,
+  "partial_pairs": 128,
+  "partial_both_correct": 0,
+  "partial_same_prediction": 110
+}

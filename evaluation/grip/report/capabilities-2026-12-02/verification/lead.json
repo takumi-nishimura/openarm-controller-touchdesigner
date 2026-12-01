@@ -1,0 +1,23 @@
+{
+  "shift": {
+    "hits": 32,
+    "median_center_error": 1.5100900418196384,
+    "false_positive": 0
+  },
+  "notes": {
+    "en": {
+      "spans": 71,
+      "native": 6,
+      "parsed": 23,
+      "accepted_correct": 13,
+      "accepted_ambiguous": 0
+    },
+    "ja": {
+      "spans": 80,
+      "native": 3,
+      "parsed": 19,
+      "accepted_correct": 20,
+      "accepted_ambiguous": 4
+    }
+  }
+}

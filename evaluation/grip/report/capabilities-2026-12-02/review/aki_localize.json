@@ -1,0 +1,15 @@
+{
+  "regenerated_rgb_and_bounds": 96,
+  "min_iou": 0.8381595431071172,
+  "median_iou": 0.9668382717308242,
+  "positive": 64,
+  "positive_hit": 64,
+  "positive_presence": 64,
+  "negative": 128,
+  "negative_box": 0,
+  "negative_presence": 0,
+  "all_median_box_hits": 0,
+  "all_median_box_median_iou": 0.3648680211361941,
+  "rotation_median_box_hits": 64,
+  "rotation_median_box_median_iou": 0.8298117026764378
+}

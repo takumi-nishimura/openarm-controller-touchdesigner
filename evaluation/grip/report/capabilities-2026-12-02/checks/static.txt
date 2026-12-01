@@ -1,0 +1,12 @@
+uvx ruff check --fix . --output-format concise exit 1
+tests/test_bridge.py:834:76: B023 Function definition does not bind loop variable `model`
+tests/test_bridge.py:834:83: B023 Function definition does not bind loop variable `data`
+Found 149 errors (35 fixed, 114 remaining).
+62 unsafe fixes available with `--fix --unsafe-fixes`.
+uvx ruff format . exit 0
+43 files reformatted, 177 files left unchanged
+uvx ty check . --python /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/bin/python --output-format concise exit 1
+tests/test_hardware_workflow.py:484:13: error[missing-attribute] Module `mujoco` has no member `mju_mulQuat`
+tests/test_hardware_workflow.py:522:14: error[missing-union-attribute] Attribute `copy` is not defined on `None` in union `None | Unknown`
+tests/test_physics.py:125:19: error[no-matching-overload] No overload of `Popen.__init__` matches arguments
+Found 235 diagnostics
