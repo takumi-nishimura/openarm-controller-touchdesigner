@@ -1,0 +1,166 @@
+{
+  "pairs": [
+    {
+      "index": 0,
+      "static": {
+        "held": true,
+        "rise_mm": 39.4894636878419,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.33636269220558,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 1,
+      "static": {
+        "held": true,
+        "rise_mm": 39.26453601156621,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.161254643819866,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 2,
+      "static": {
+        "held": true,
+        "rise_mm": 39.15364986336572,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.37162226225938,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 3,
+      "static": {
+        "held": true,
+        "rise_mm": 39.07011642057084,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.11897699354694,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 4,
+      "static": {
+        "held": true,
+        "rise_mm": 38.998329640757504,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.36985913942254,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 5,
+      "static": {
+        "held": true,
+        "rise_mm": 39.01317823198463,
+        "bilateral_fraction": 1.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.11026695219666,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 6,
+      "static": {
+        "held": false,
+        "rise_mm": -8.670841822322473e-11,
+        "bilateral_fraction": 0.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.29165578920046,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 7,
+      "static": {
+        "held": false,
+        "rise_mm": 38.61485086034544,
+        "bilateral_fraction": 0.975
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.10166578891905,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 8,
+      "static": {
+        "held": false,
+        "rise_mm": 5.551115123125783e-14,
+        "bilateral_fraction": 0.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 38.926311766179836,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 9,
+      "static": {
+        "held": false,
+        "rise_mm": 3.5083047578154947e-11,
+        "bilateral_fraction": 0.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.01737185709586,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 10,
+      "static": {
+        "held": false,
+        "rise_mm": 3.5083047578154947e-11,
+        "bilateral_fraction": 0.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 38.89425535202229,
+        "bilateral_fraction": 1.0
+      }
+    },
+    {
+      "index": 11,
+      "static": {
+        "held": false,
+        "rise_mm": 0.0,
+        "bilateral_fraction": 0.0
+      },
+      "servo": {
+        "held": true,
+        "rise_mm": 39.0561451742738,
+        "bilateral_fraction": 1.0
+      }
+    }
+  ],
+  "d1_plus_static_minus": 6,
+  "static_plus_d1_minus": 0,
+  "holds": {
+    "servo": 12,
+    "static": 6
+  }
+}

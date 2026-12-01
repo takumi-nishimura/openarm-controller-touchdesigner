@@ -1,0 +1,178 @@
+{
+  "observations": [
+    {
+      "tcp_xy": [
+        0.23700090434304882,
+        -0.15000000445793213
+      ],
+      "observation": {
+        "image": "calibration-0.png",
+        "sha256": "0900d7acdbcc6e2771dacd86657e05223ff89e369ae53e98379f878ff8677711",
+        "raw": {
+          "answers": {
+            "target": {
+              "type": "box",
+              "box": {
+                "top": 0.661,
+                "bottom": 0.99,
+                "left": 0.383,
+                "right": 0.68
+              },
+              "found": 1.0,
+              "confidence": 0.9846427841522876
+            }
+          },
+          "usage": {
+            "input_tokens": 245,
+            "output_tokens": 0
+          }
+        },
+        "latency_ms": 1896.5784655883908
+      }
+    },
+    {
+      "tcp_xy": [
+        0.22900089673025914,
+        -0.1500000052988567
+      ],
+      "observation": {
+        "image": "calibration-1.png",
+        "sha256": "26a749545e768f555bc737762e3915849c6db1f57ae72e765a5d4f77e274e89f",
+        "raw": {
+          "answers": {
+            "target": {
+              "type": "box",
+              "box": {
+                "top": 0.642,
+                "bottom": 0.991,
+                "left": 0.41200000000000003,
+                "right": 0.68
+              },
+              "found": 1.0,
+              "confidence": 0.9918761641183218
+            }
+          },
+          "usage": {
+            "input_tokens": 245,
+            "output_tokens": 0
+          }
+        },
+        "latency_ms": 23.168107494711876
+      }
+    },
+    {
+      "tcp_xy": [
+        0.24500091706706206,
+        -0.15000000380253115
+      ],
+      "observation": {
+        "image": "calibration-2.png",
+        "sha256": "b2c4126ca6cb6ecaab5c8f09948670a5318721307b0e02a7c5a3a59b86a5173c",
+        "raw": {
+          "answers": {
+            "target": {
+              "type": "box",
+              "box": {
+                "top": 0.704,
+                "bottom": 0.994,
+                "left": 0.34800000000000003,
+                "right": 0.679
+              },
+              "found": 1.0,
+              "confidence": 0.9864112413818992
+            }
+          },
+          "usage": {
+            "input_tokens": 245,
+            "output_tokens": 0
+          }
+        },
+        "latency_ms": 25.683068670332432
+      }
+    },
+    {
+      "tcp_xy": [
+        0.23700090723454253,
+        -0.15800000865658737
+      ],
+      "observation": {
+        "image": "calibration-3.png",
+        "sha256": "74c942ca401c655abeae867694672f0e2ac475739e9ad0e007a0117128452003",
+        "raw": {
+          "answers": {
+            "target": {
+              "type": "box",
+              "box": {
+                "top": 0.657,
+                "bottom": 0.991,
+                "left": 0.34,
+                "right": 0.639
+              },
+              "found": 1.0,
+              "confidence": 0.9881796986115108
+            }
+          },
+          "usage": {
+            "input_tokens": 245,
+            "output_tokens": 0
+          }
+        },
+        "latency_ms": 21.247498691082
+      }
+    },
+    {
+      "tcp_xy": [
+        0.2370009053050763,
+        -0.14200000075124566
+      ],
+      "observation": {
+        "image": "calibration-4.png",
+        "sha256": "32f4604bdd3af90dffd045f3593bdcabfc8cc12a464bf0835ab8b4047005cd51",
+        "raw": {
+          "answers": {
+            "target": {
+              "type": "box",
+              "box": {
+                "top": 0.675,
+                "bottom": 0.992,
+                "left": 0.43,
+                "right": 0.749
+              },
+              "found": 1.0,
+              "confidence": 0.9846427841522876
+            }
+          },
+          "usage": {
+            "input_tokens": 245,
+            "output_tokens": 0
+          }
+        },
+        "latency_ms": 21.028033457696438
+      }
+    }
+  ],
+  "reference": [
+    0.383,
+    0.68,
+    0.661,
+    0.99
+  ],
+  "jacobian": [
+    [
+      -3.9999955014388946,
+      5.624996735075062
+    ],
+    [
+      -0.06250016199849147,
+      6.8749965425537996
+    ],
+    [
+      3.874995599179721,
+      1.12499987483743
+    ],
+    [
+      0.18749990082001877,
+      0.062499982341914534
+    ]
+  ]
+}
