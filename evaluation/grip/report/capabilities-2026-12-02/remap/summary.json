@@ -1,0 +1,46 @@
+{
+  "demonstrated": [
+    128,
+    128
+  ],
+  "no_demo_on_same_targets": [
+    64,
+    128
+  ],
+  "copy_last": [
+    64,
+    128
+  ],
+  "lookup": [
+    128,
+    128
+  ],
+  "action_set_0": [
+    64,
+    64
+  ],
+  "query_in_demo_position_0": [
+    64,
+    64
+  ],
+  "both_opposite_maps": [
+    64,
+    64
+  ],
+  "candidate_order_agreement": [
+    64,
+    64
+  ],
+  "demo_order_agreement": [
+    64,
+    64
+  ],
+  "query_in_demo_position_1": [
+    64,
+    64
+  ],
+  "action_set_1": [
+    64,
+    64
+  ]
+}

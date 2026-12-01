@@ -1,0 +1,146 @@
+{
+  "en": {
+    "records": 32,
+    "positive_distances": 20,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 20,
+    "span_parsed_distance_exact": 28,
+    "span_parsed_record_exact": 23
+  },
+  "en/explicit": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "ja": {
+    "records": 32,
+    "positive_distances": 20,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 16,
+    "span_parsed_distance_exact": 23,
+    "span_parsed_record_exact": 19
+  },
+  "ja/explicit": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "en/archive_after": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 3
+  },
+  "ja/archive_after": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "en/archive_before": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 2
+  },
+  "ja/archive_before": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "en/revised_last": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "ja/revised_last": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "en/revised_first": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 4,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 4
+  },
+  "ja/revised_first": {
+    "records": 4,
+    "positive_distances": 4,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 0,
+    "span_parsed_record_exact": 0
+  },
+  "en/archive_only": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 0,
+    "span_parsed_record_exact": 0
+  },
+  "ja/archive_only": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 3,
+    "span_parsed_record_exact": 3
+  },
+  "en/no_distance": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 3
+  },
+  "ja/no_distance": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 0,
+    "span_parsed_record_exact": 0
+  },
+  "en/only_part": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 3
+  },
+  "ja/only_part": {
+    "records": 4,
+    "positive_distances": 0,
+    "native_numeric_positive": 0,
+    "correct_mm_span_on_positive": 0,
+    "span_parsed_distance_exact": 4,
+    "span_parsed_record_exact": 0
+  }
+}

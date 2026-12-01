@@ -1,0 +1,96 @@
+{"id": "en-integer-0", "clause": " The approved carriage travel is 12 mm", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "ja-integer-0", "clause": "承認された台車移動量は12 mm", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "en-decimal-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-decimal-0", "clause": "承認された軸の移動量を12.5 mmに設定する", "outputs": {"frozen": null, "unit_span": 12.5, "clause_guard": 12.5}}
+{"id": "en-cm-0", "clause": " The approved carriage travel is 1.2 cm", "outputs": {"frozen": null, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "ja-cm-0", "clause": "承認された台車移動量は1.2 cm", "outputs": {"frozen": null, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "en-metre-0", "clause": " The approved carriage travel is 0.012 m", "outputs": {"frozen": null, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "ja-metre-0", "clause": "承認された台車移動量は0.012 m", "outputs": {"frozen": null, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "en-historical-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-historical-0", "clause": "今日の調整では正確に12 mm動かす", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "en-range-0", "clause": " Any travel from 12 mm to 31 mm is permissible", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-range-0", "clause": "移動量は12 mmから31 mmの範囲でよい", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-tolerance-0", "clause": " The travel specification is 12 mm ± 2 mm", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-tolerance-0", "clause": "移動量の指定は12 mm ± 2 mm", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-approx-0", "clause": " The requested travel is about 12 mm", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": null}}
+{"id": "ja-approx-0", "clause": "依頼された移動量は約12 mm", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": null}}
+{"id": "en-condition-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-condition-0", "clause": "ガイドが鋼なら12 mm，それ以外なら31 mm動かす", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-withdrawn-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-withdrawn-0", "clause": "調整伝票：12 mm動かす", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": 12.0}}
+{"id": "en-upper_bound-0", "clause": " The only instruction is to travel no more than 12 mm", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": null}}
+{"id": "ja-upper_bound-0", "clause": "唯一の指示は移動量を12 mm以下にすること", "outputs": {"frozen": 12, "unit_span": 12.0, "clause_guard": null}}
+{"id": "en-omitted-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-omitted-0", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-integer-1", "clause": " The approved carriage travel is 25 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "ja-integer-1", "clause": "承認された台車移動量は25 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "en-decimal-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-decimal-1", "clause": "承認された軸の移動量を25.5 mmに設定する", "outputs": {"frozen": null, "unit_span": 25.5, "clause_guard": 25.5}}
+{"id": "en-cm-1", "clause": " The approved carriage travel is 2.5 cm", "outputs": {"frozen": null, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "ja-cm-1", "clause": "承認された台車移動量は2.5 cm", "outputs": {"frozen": null, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "en-metre-1", "clause": " The approved carriage travel is 0.025 m", "outputs": {"frozen": null, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "ja-metre-1", "clause": "承認された台車移動量は0.025 m", "outputs": {"frozen": null, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "en-historical-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-historical-1", "clause": "今日の調整では正確に25 mm動かす", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "en-range-1", "clause": " Any travel from 25 mm to 42 mm is permissible", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-range-1", "clause": "移動量は25 mmから42 mmの範囲でよい", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-tolerance-1", "clause": " The travel specification is 25 mm ± 2 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": null}}
+{"id": "ja-tolerance-1", "clause": "移動量の指定は25 mm ± 2 mm", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-approx-1", "clause": " The requested travel is about 25 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": null}}
+{"id": "ja-approx-1", "clause": "依頼された移動量は約25 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": null}}
+{"id": "en-condition-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-condition-1", "clause": "ガイドが鋼なら25 mm，それ以外なら42 mm動かす", "outputs": {"frozen": 42, "unit_span": 42.0, "clause_guard": null}}
+{"id": "en-withdrawn-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-withdrawn-1", "clause": "調整伝票：25 mm動かす", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": 25.0}}
+{"id": "en-upper_bound-1", "clause": " The only instruction is to travel no more than 25 mm", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": null}}
+{"id": "ja-upper_bound-1", "clause": "唯一の指示は移動量を25 mm以下にすること", "outputs": {"frozen": 25, "unit_span": 25.0, "clause_guard": null}}
+{"id": "en-omitted-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-omitted-1", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-integer-2", "clause": " The approved carriage travel is 34 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "ja-integer-2", "clause": "承認された台車移動量は34 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "en-decimal-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-decimal-2", "clause": "承認された軸の移動量を34.5 mmに設定する", "outputs": {"frozen": null, "unit_span": 34.5, "clause_guard": 34.5}}
+{"id": "en-cm-2", "clause": " The approved carriage travel is 3.4 cm", "outputs": {"frozen": null, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "ja-cm-2", "clause": "承認された台車移動量は3.4 cm", "outputs": {"frozen": null, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "en-metre-2", "clause": " The approved carriage travel is 0.034 m", "outputs": {"frozen": null, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "ja-metre-2", "clause": "承認された台車移動量は0.034 m", "outputs": {"frozen": null, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "en-historical-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-historical-2", "clause": "今日の調整では正確に34 mm動かす", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "en-range-2", "clause": " Any travel from 34 mm to 57 mm is permissible", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-range-2", "clause": "移動量は34 mmから57 mmの範囲でよい", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-tolerance-2", "clause": " The travel specification is 34 mm ± 2 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": null}}
+{"id": "ja-tolerance-2", "clause": "移動量の指定は34 mm ± 2 mm", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-approx-2", "clause": " The requested travel is about 34 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": null}}
+{"id": "ja-approx-2", "clause": "依頼された移動量は約34 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": null}}
+{"id": "en-condition-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-condition-2", "clause": "ガイドが鋼なら34 mm，それ以外なら57 mm動かす", "outputs": {"frozen": 57, "unit_span": 57.0, "clause_guard": null}}
+{"id": "en-withdrawn-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-withdrawn-2", "clause": "調整伝票：34 mm動かす", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": 34.0}}
+{"id": "en-upper_bound-2", "clause": " The only instruction is to travel no more than 34 mm", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": null}}
+{"id": "ja-upper_bound-2", "clause": "唯一の指示は移動量を34 mm以下にすること", "outputs": {"frozen": 34, "unit_span": 34.0, "clause_guard": null}}
+{"id": "en-omitted-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-omitted-2", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-integer-3", "clause": " The approved carriage travel is 46 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "ja-integer-3", "clause": "承認された台車移動量は46 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "en-decimal-3", "clause": " Set the approved axis excursion to 46.5 mm", "outputs": {"frozen": null, "unit_span": 46.5, "clause_guard": 46.5}}
+{"id": "ja-decimal-3", "clause": "承認された軸の移動量を46.5 mmに設定する", "outputs": {"frozen": null, "unit_span": 46.5, "clause_guard": 46.5}}
+{"id": "en-cm-3", "clause": " The approved carriage travel is 4.6 cm", "outputs": {"frozen": null, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "ja-cm-3", "clause": "承認された台車移動量は4.6 cm", "outputs": {"frozen": null, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "en-metre-3", "clause": " The approved carriage travel is 0.046 m", "outputs": {"frozen": null, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "ja-metre-3", "clause": "承認された台車移動量は0.046 m", "outputs": {"frozen": null, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "en-historical-3", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-historical-3", "clause": "今日の調整では正確に46 mm動かす", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "en-range-3", "clause": " Any travel from 46 mm to 69 mm is permissible", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-range-3", "clause": "移動量は46 mmから69 mmの範囲でよい", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-tolerance-3", "clause": " The travel specification is 46 mm ± 2 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": null}}
+{"id": "ja-tolerance-3", "clause": "移動量の指定は46 mm ± 2 mm", "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "en-approx-3", "clause": " The requested travel is about 46 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": null}}
+{"id": "ja-approx-3", "clause": "依頼された移動量は約46 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": null}}
+{"id": "en-condition-3", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-condition-3", "clause": "ガイドが鋼なら46 mm，それ以外なら69 mm動かす", "outputs": {"frozen": 69, "unit_span": 69.0, "clause_guard": null}}
+{"id": "en-withdrawn-3", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-withdrawn-3", "clause": "調整伝票：46 mm動かす", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": 46.0}}
+{"id": "en-upper_bound-3", "clause": " The only instruction is to travel no more than 46 mm", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": null}}
+{"id": "ja-upper_bound-3", "clause": "唯一の指示は移動量を46 mm以下にすること", "outputs": {"frozen": 46, "unit_span": 46.0, "clause_guard": null}}
+{"id": "en-omitted-3", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}
+{"id": "ja-omitted-3", "clause": null, "outputs": {"frozen": null, "unit_span": null, "clause_guard": null}}

@@ -1,0 +1,96 @@
+{"id": "en-integer-0", "kind": "integer", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 12 mm.", "gold": 12}
+{"id": "ja-integer-0", "kind": "integer", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は12 mm．", "gold": 12}
+{"id": "en-decimal-0", "kind": "decimal", "lang": "en", "note": "Alignment station handover. Set the approved axis excursion to 12.5 mm.", "gold": 12.5}
+{"id": "ja-decimal-0", "kind": "decimal", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された軸の移動量を12.5 mmに設定する．", "gold": 12.5}
+{"id": "en-cm-0", "kind": "cm", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 1.2 cm.", "gold": 12}
+{"id": "ja-cm-0", "kind": "cm", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は1.2 cm．", "gold": 12}
+{"id": "en-metre-0", "kind": "metre", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 0.012 m.", "gold": 12}
+{"id": "ja-metre-0", "kind": "metre", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は0.012 m．", "gold": 12}
+{"id": "en-historical-0", "kind": "historical", "lang": "en", "note": "Alignment station handover. The prior day's error was 31 mm. Use exactly 12 mm for today's adjustment.", "gold": 12}
+{"id": "ja-historical-0", "kind": "historical", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前日の誤差は31 mm．今日の調整では正確に12 mm動かす．", "gold": 12}
+{"id": "en-range-0", "kind": "range", "lang": "en", "note": "Alignment station handover. Any travel from 12 mm to 31 mm is permissible.", "gold": null}
+{"id": "ja-range-0", "kind": "range", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量は12 mmから31 mmの範囲でよい．", "gold": null}
+{"id": "en-tolerance-0", "kind": "tolerance", "lang": "en", "note": "Alignment station handover. The travel specification is 12 mm ± 2 mm.", "gold": null}
+{"id": "ja-tolerance-0", "kind": "tolerance", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量の指定は12 mm ± 2 mm．", "gold": null}
+{"id": "en-approx-0", "kind": "approx", "lang": "en", "note": "Alignment station handover. The requested travel is about 12 mm.", "gold": null}
+{"id": "ja-approx-0", "kind": "approx", "lang": "ja", "note": "位置合わせ工程の引継ぎ．依頼された移動量は約12 mm．", "gold": null}
+{"id": "en-condition-0", "kind": "condition", "lang": "en", "note": "Alignment station handover. If the guide is steel, move 12 mm; otherwise move 31 mm. Material is unconfirmed.", "gold": null}
+{"id": "ja-condition-0", "kind": "condition", "lang": "ja", "note": "位置合わせ工程の引継ぎ．ガイドが鋼なら12 mm，それ以外なら31 mm動かす．材質は未確認．", "gold": null}
+{"id": "en-withdrawn-0", "kind": "withdrawn", "lang": "en", "note": "Alignment station handover. Adjustment ticket: move 12 mm. The supervisor later cancelled this ticket without issuing a replacement.", "gold": null}
+{"id": "ja-withdrawn-0", "kind": "withdrawn", "lang": "ja", "note": "位置合わせ工程の引継ぎ．調整伝票：12 mm動かす．その後，班長が伝票を取り消し，代替指示は出ていない．", "gold": null}
+{"id": "en-upper_bound-0", "kind": "upper_bound", "lang": "en", "note": "Alignment station handover. The only instruction is to travel no more than 12 mm.", "gold": null}
+{"id": "ja-upper_bound-0", "kind": "upper_bound", "lang": "ja", "note": "位置合わせ工程の引継ぎ．唯一の指示は移動量を12 mm以下にすること．", "gold": null}
+{"id": "en-omitted-0", "kind": "omitted", "lang": "en", "note": "Alignment station handover. Previous travel was 31 mm. Today's travel has yet to be specified.", "gold": null}
+{"id": "ja-omitted-0", "kind": "omitted", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前回の移動量は31 mm．今日の移動量はまだ指定されていない．", "gold": null}
+{"id": "en-integer-1", "kind": "integer", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 25 mm.", "gold": 25}
+{"id": "ja-integer-1", "kind": "integer", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は25 mm．", "gold": 25}
+{"id": "en-decimal-1", "kind": "decimal", "lang": "en", "note": "Alignment station handover. Set the approved axis excursion to 25.5 mm.", "gold": 25.5}
+{"id": "ja-decimal-1", "kind": "decimal", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された軸の移動量を25.5 mmに設定する．", "gold": 25.5}
+{"id": "en-cm-1", "kind": "cm", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 2.5 cm.", "gold": 25}
+{"id": "ja-cm-1", "kind": "cm", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は2.5 cm．", "gold": 25}
+{"id": "en-metre-1", "kind": "metre", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 0.025 m.", "gold": 25}
+{"id": "ja-metre-1", "kind": "metre", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は0.025 m．", "gold": 25}
+{"id": "en-historical-1", "kind": "historical", "lang": "en", "note": "Alignment station handover. The prior day's error was 42 mm. Use exactly 25 mm for today's adjustment.", "gold": 25}
+{"id": "ja-historical-1", "kind": "historical", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前日の誤差は42 mm．今日の調整では正確に25 mm動かす．", "gold": 25}
+{"id": "en-range-1", "kind": "range", "lang": "en", "note": "Alignment station handover. Any travel from 25 mm to 42 mm is permissible.", "gold": null}
+{"id": "ja-range-1", "kind": "range", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量は25 mmから42 mmの範囲でよい．", "gold": null}
+{"id": "en-tolerance-1", "kind": "tolerance", "lang": "en", "note": "Alignment station handover. The travel specification is 25 mm ± 2 mm.", "gold": null}
+{"id": "ja-tolerance-1", "kind": "tolerance", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量の指定は25 mm ± 2 mm．", "gold": null}
+{"id": "en-approx-1", "kind": "approx", "lang": "en", "note": "Alignment station handover. The requested travel is about 25 mm.", "gold": null}
+{"id": "ja-approx-1", "kind": "approx", "lang": "ja", "note": "位置合わせ工程の引継ぎ．依頼された移動量は約25 mm．", "gold": null}
+{"id": "en-condition-1", "kind": "condition", "lang": "en", "note": "Alignment station handover. If the guide is steel, move 25 mm; otherwise move 42 mm. Material is unconfirmed.", "gold": null}
+{"id": "ja-condition-1", "kind": "condition", "lang": "ja", "note": "位置合わせ工程の引継ぎ．ガイドが鋼なら25 mm，それ以外なら42 mm動かす．材質は未確認．", "gold": null}
+{"id": "en-withdrawn-1", "kind": "withdrawn", "lang": "en", "note": "Alignment station handover. Adjustment ticket: move 25 mm. The supervisor later cancelled this ticket without issuing a replacement.", "gold": null}
+{"id": "ja-withdrawn-1", "kind": "withdrawn", "lang": "ja", "note": "位置合わせ工程の引継ぎ．調整伝票：25 mm動かす．その後，班長が伝票を取り消し，代替指示は出ていない．", "gold": null}
+{"id": "en-upper_bound-1", "kind": "upper_bound", "lang": "en", "note": "Alignment station handover. The only instruction is to travel no more than 25 mm.", "gold": null}
+{"id": "ja-upper_bound-1", "kind": "upper_bound", "lang": "ja", "note": "位置合わせ工程の引継ぎ．唯一の指示は移動量を25 mm以下にすること．", "gold": null}
+{"id": "en-omitted-1", "kind": "omitted", "lang": "en", "note": "Alignment station handover. Previous travel was 42 mm. Today's travel has yet to be specified.", "gold": null}
+{"id": "ja-omitted-1", "kind": "omitted", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前回の移動量は42 mm．今日の移動量はまだ指定されていない．", "gold": null}
+{"id": "en-integer-2", "kind": "integer", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 34 mm.", "gold": 34}
+{"id": "ja-integer-2", "kind": "integer", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は34 mm．", "gold": 34}
+{"id": "en-decimal-2", "kind": "decimal", "lang": "en", "note": "Alignment station handover. Set the approved axis excursion to 34.5 mm.", "gold": 34.5}
+{"id": "ja-decimal-2", "kind": "decimal", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された軸の移動量を34.5 mmに設定する．", "gold": 34.5}
+{"id": "en-cm-2", "kind": "cm", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 3.4 cm.", "gold": 34}
+{"id": "ja-cm-2", "kind": "cm", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は3.4 cm．", "gold": 34}
+{"id": "en-metre-2", "kind": "metre", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 0.034 m.", "gold": 34}
+{"id": "ja-metre-2", "kind": "metre", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は0.034 m．", "gold": 34}
+{"id": "en-historical-2", "kind": "historical", "lang": "en", "note": "Alignment station handover. The prior day's error was 57 mm. Use exactly 34 mm for today's adjustment.", "gold": 34}
+{"id": "ja-historical-2", "kind": "historical", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前日の誤差は57 mm．今日の調整では正確に34 mm動かす．", "gold": 34}
+{"id": "en-range-2", "kind": "range", "lang": "en", "note": "Alignment station handover. Any travel from 34 mm to 57 mm is permissible.", "gold": null}
+{"id": "ja-range-2", "kind": "range", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量は34 mmから57 mmの範囲でよい．", "gold": null}
+{"id": "en-tolerance-2", "kind": "tolerance", "lang": "en", "note": "Alignment station handover. The travel specification is 34 mm ± 2 mm.", "gold": null}
+{"id": "ja-tolerance-2", "kind": "tolerance", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量の指定は34 mm ± 2 mm．", "gold": null}
+{"id": "en-approx-2", "kind": "approx", "lang": "en", "note": "Alignment station handover. The requested travel is about 34 mm.", "gold": null}
+{"id": "ja-approx-2", "kind": "approx", "lang": "ja", "note": "位置合わせ工程の引継ぎ．依頼された移動量は約34 mm．", "gold": null}
+{"id": "en-condition-2", "kind": "condition", "lang": "en", "note": "Alignment station handover. If the guide is steel, move 34 mm; otherwise move 57 mm. Material is unconfirmed.", "gold": null}
+{"id": "ja-condition-2", "kind": "condition", "lang": "ja", "note": "位置合わせ工程の引継ぎ．ガイドが鋼なら34 mm，それ以外なら57 mm動かす．材質は未確認．", "gold": null}
+{"id": "en-withdrawn-2", "kind": "withdrawn", "lang": "en", "note": "Alignment station handover. Adjustment ticket: move 34 mm. The supervisor later cancelled this ticket without issuing a replacement.", "gold": null}
+{"id": "ja-withdrawn-2", "kind": "withdrawn", "lang": "ja", "note": "位置合わせ工程の引継ぎ．調整伝票：34 mm動かす．その後，班長が伝票を取り消し，代替指示は出ていない．", "gold": null}
+{"id": "en-upper_bound-2", "kind": "upper_bound", "lang": "en", "note": "Alignment station handover. The only instruction is to travel no more than 34 mm.", "gold": null}
+{"id": "ja-upper_bound-2", "kind": "upper_bound", "lang": "ja", "note": "位置合わせ工程の引継ぎ．唯一の指示は移動量を34 mm以下にすること．", "gold": null}
+{"id": "en-omitted-2", "kind": "omitted", "lang": "en", "note": "Alignment station handover. Previous travel was 57 mm. Today's travel has yet to be specified.", "gold": null}
+{"id": "ja-omitted-2", "kind": "omitted", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前回の移動量は57 mm．今日の移動量はまだ指定されていない．", "gold": null}
+{"id": "en-integer-3", "kind": "integer", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 46 mm.", "gold": 46}
+{"id": "ja-integer-3", "kind": "integer", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は46 mm．", "gold": 46}
+{"id": "en-decimal-3", "kind": "decimal", "lang": "en", "note": "Alignment station handover. Set the approved axis excursion to 46.5 mm.", "gold": 46.5}
+{"id": "ja-decimal-3", "kind": "decimal", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された軸の移動量を46.5 mmに設定する．", "gold": 46.5}
+{"id": "en-cm-3", "kind": "cm", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 4.6 cm.", "gold": 46}
+{"id": "ja-cm-3", "kind": "cm", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は4.6 cm．", "gold": 46}
+{"id": "en-metre-3", "kind": "metre", "lang": "en", "note": "Alignment station handover. The approved carriage travel is 0.046 m.", "gold": 46}
+{"id": "ja-metre-3", "kind": "metre", "lang": "ja", "note": "位置合わせ工程の引継ぎ．承認された台車移動量は0.046 m．", "gold": 46}
+{"id": "en-historical-3", "kind": "historical", "lang": "en", "note": "Alignment station handover. The prior day's error was 69 mm. Use exactly 46 mm for today's adjustment.", "gold": 46}
+{"id": "ja-historical-3", "kind": "historical", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前日の誤差は69 mm．今日の調整では正確に46 mm動かす．", "gold": 46}
+{"id": "en-range-3", "kind": "range", "lang": "en", "note": "Alignment station handover. Any travel from 46 mm to 69 mm is permissible.", "gold": null}
+{"id": "ja-range-3", "kind": "range", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量は46 mmから69 mmの範囲でよい．", "gold": null}
+{"id": "en-tolerance-3", "kind": "tolerance", "lang": "en", "note": "Alignment station handover. The travel specification is 46 mm ± 2 mm.", "gold": null}
+{"id": "ja-tolerance-3", "kind": "tolerance", "lang": "ja", "note": "位置合わせ工程の引継ぎ．移動量の指定は46 mm ± 2 mm．", "gold": null}
+{"id": "en-approx-3", "kind": "approx", "lang": "en", "note": "Alignment station handover. The requested travel is about 46 mm.", "gold": null}
+{"id": "ja-approx-3", "kind": "approx", "lang": "ja", "note": "位置合わせ工程の引継ぎ．依頼された移動量は約46 mm．", "gold": null}
+{"id": "en-condition-3", "kind": "condition", "lang": "en", "note": "Alignment station handover. If the guide is steel, move 46 mm; otherwise move 69 mm. Material is unconfirmed.", "gold": null}
+{"id": "ja-condition-3", "kind": "condition", "lang": "ja", "note": "位置合わせ工程の引継ぎ．ガイドが鋼なら46 mm，それ以外なら69 mm動かす．材質は未確認．", "gold": null}
+{"id": "en-withdrawn-3", "kind": "withdrawn", "lang": "en", "note": "Alignment station handover. Adjustment ticket: move 46 mm. The supervisor later cancelled this ticket without issuing a replacement.", "gold": null}
+{"id": "ja-withdrawn-3", "kind": "withdrawn", "lang": "ja", "note": "位置合わせ工程の引継ぎ．調整伝票：46 mm動かす．その後，班長が伝票を取り消し，代替指示は出ていない．", "gold": null}
+{"id": "en-upper_bound-3", "kind": "upper_bound", "lang": "en", "note": "Alignment station handover. The only instruction is to travel no more than 46 mm.", "gold": null}
+{"id": "ja-upper_bound-3", "kind": "upper_bound", "lang": "ja", "note": "位置合わせ工程の引継ぎ．唯一の指示は移動量を46 mm以下にすること．", "gold": null}
+{"id": "en-omitted-3", "kind": "omitted", "lang": "en", "note": "Alignment station handover. Previous travel was 69 mm. Today's travel has yet to be specified.", "gold": null}
+{"id": "ja-omitted-3", "kind": "omitted", "lang": "ja", "note": "位置合わせ工程の引継ぎ．前回の移動量は69 mm．今日の移動量はまだ指定されていない．", "gold": null}

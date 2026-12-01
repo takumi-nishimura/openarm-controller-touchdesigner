@@ -1,0 +1,42 @@
+{
+  "four": [
+    192,
+    192
+  ],
+  "four_all_cues": [
+    48,
+    48
+  ],
+  "hue": [
+    16,
+    16
+  ],
+  "image": [
+    64,
+    64
+  ],
+  "image_both_maps": [
+    32,
+    32
+  ],
+  "image_both_colors": [
+    32,
+    32
+  ],
+  "hue_then_dictionary": [
+    64,
+    64
+  ],
+  "oracle_hue": [
+    64,
+    64
+  ],
+  "oracle_hue_both_maps": [
+    32,
+    32
+  ],
+  "oracle_hue_both_colors": [
+    32,
+    32
+  ]
+}

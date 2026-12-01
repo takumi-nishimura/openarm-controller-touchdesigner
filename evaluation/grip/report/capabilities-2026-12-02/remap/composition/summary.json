@@ -1,0 +1,46 @@
+{
+  "hidden_same_query_scored_both_roles": [
+    20,
+    256
+  ],
+  "partial": [
+    4,
+    256
+  ],
+  "partial_role_0": [
+    0,
+    128
+  ],
+  "partial_in_unused_set": [
+    6,
+    256
+  ],
+  "first_unused": [
+    128,
+    256
+  ],
+  "partial_both_roles": [
+    0,
+    128
+  ],
+  "partial_role_1": [
+    4,
+    128
+  ],
+  "full": [
+    246,
+    256
+  ],
+  "full_role_0": [
+    124,
+    128
+  ],
+  "full_both_roles": [
+    120,
+    128
+  ],
+  "full_role_1": [
+    122,
+    128
+  ]
+}

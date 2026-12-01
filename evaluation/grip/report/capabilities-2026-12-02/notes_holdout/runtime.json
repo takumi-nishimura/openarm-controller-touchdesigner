@@ -1,0 +1,23 @@
+{
+  "checkpoint": "a6bce774e6dde338dcc3036ceb5d91f78bf4c19e",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "host": "mercury",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.19.0",
+  "python": "/home/hapticslab/workspaces/nishi/.cache/uv/environments-v2/run-grip-cuda-2256eb050d965e33/bin/python",
+  "questions": {
+    "part": {
+      "type": "text",
+      "instructions": "Which part ID is currently approved for this move? If the current part is unspecified, report missing."
+    },
+    "distance": {
+      "type": "number",
+      "unit": "mm",
+      "instructions": "What travel distance in millimeters is currently approved for this move? If unspecified, report missing."
+    },
+    "day": {
+      "type": "date",
+      "instructions": "On what date is this move currently scheduled for execution? If unspecified, report missing."
+    }
+  }
+}
