@@ -1,0 +1,49 @@
+{
+  "responses": {
+    "four": {
+      "neither": 160
+    },
+    "relative": {
+      "second": 70,
+      "first": 10
+    },
+    "single": {
+      "failure": 80
+    }
+  },
+  "both_orders_correct_total": {
+    "four/short/both": [
+      0,
+      15
+    ],
+    "relative/high/mixed": [
+      10,
+      10
+    ],
+    "four/short/mixed": [
+      0,
+      30
+    ],
+    "four/high/mixed": [
+      0,
+      10
+    ],
+    "four/short/neither": [
+      15,
+      15
+    ],
+    "relative/short/mixed": [
+      0,
+      30
+    ],
+    "four/high/both": [
+      0,
+      5
+    ],
+    "four/high/neither": [
+      5,
+      5
+    ]
+  },
+  "distinct_images": 80
+}

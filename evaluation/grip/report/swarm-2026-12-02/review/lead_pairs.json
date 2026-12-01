@@ -1,0 +1,20 @@
+{
+  "grid": {
+    "four-mixed": 0,
+    "relative-mixed": 9,
+    "four-neither": 14,
+    "four-both": 0
+  },
+  "matched": {
+    "close": {
+      "win": 36,
+      "loss": 1,
+      "tie": 3
+    },
+    "success": {
+      "loss": 22,
+      "win": 14,
+      "tie": 4
+    }
+  }
+}

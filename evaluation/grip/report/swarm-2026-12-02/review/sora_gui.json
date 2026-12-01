@@ -1,0 +1,16 @@
+{
+  "unique_requests": 80,
+  "order_pairs": 40,
+  "correct_of_20": {
+    "action": 14,
+    "alignment": 18,
+    "xy": 14,
+    "orientation": 20,
+    "and": 17
+  },
+  "both_edge_endpoints_correct_of_8": {
+    "action": 0,
+    "alignment": 6,
+    "and": 4
+  }
+}

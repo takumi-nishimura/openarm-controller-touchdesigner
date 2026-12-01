@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "four/mixed": {
+      "pairs": 32,
+      "sol_individual": 27,
+      "d1_individual": 0,
+      "sol_both_orders": 5,
+      "d1_both_orders": 0,
+      "both_models_both_orders": 0
+    },
+    "relative/mixed": {
+      "pairs": 32,
+      "sol_individual": 45,
+      "d1_individual": 34,
+      "sol_both_orders": 16,
+      "d1_both_orders": 9,
+      "both_models_both_orders": 5
+    },
+    "four/neither": {
+      "pairs": 16,
+      "sol_individual": 16,
+      "d1_individual": 30,
+      "sol_both_orders": 5,
+      "d1_both_orders": 14,
+      "both_models_both_orders": 5
+    },
+    "four/both": {
+      "pairs": 16,
+      "sol_individual": 0,
+      "d1_individual": 0,
+      "sol_both_orders": 0,
+      "d1_both_orders": 0,
+      "both_models_both_orders": 0
+    }
+  },
+  "tokens": {
+    "input_tokens": 93824,
+    "output_tokens": 2741,
+    "total_tokens": 96565
+  },
+  "estimated_usd": 0.215058
+}

@@ -1,0 +1,252 @@
+{
+  "transfer": {
+    "matched_prior_scores": 24,
+    "threshold": 0.5696430902105154,
+    "groups": {
+      "113-dev-all": {
+        "groups": 10,
+        "wins": 10,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0009765625,
+        "tp": 10,
+        "fp": 2,
+        "both": 8,
+        "neither": 0,
+        "p_vs_wait": 0.00390625,
+        "accuracy": 0.9
+      },
+      "113-eval-all": {
+        "groups": 40,
+        "wins": 39,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 1.8189894035458565e-12,
+        "tp": 39,
+        "fp": 14,
+        "both": 25,
+        "neither": 0,
+        "p_vs_wait": 2.9802322387695312e-08,
+        "accuracy": 0.8125
+      },
+      "114-eval-all": {
+        "groups": 13,
+        "wins": 12,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.000244140625,
+        "tp": 13,
+        "fp": 6,
+        "both": 7,
+        "neither": 0,
+        "p_vs_wait": 0.0078125,
+        "accuracy": 0.7692307692307693
+      },
+      "114-eval-prior": {
+        "groups": 4,
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0625,
+        "tp": 4,
+        "fp": 2,
+        "both": 2,
+        "neither": 0,
+        "p_vs_wait": 0.25,
+        "accuracy": 0.75
+      },
+      "114-eval-fresh": {
+        "groups": 9,
+        "wins": 8,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.00390625,
+        "tp": 9,
+        "fp": 4,
+        "both": 5,
+        "neither": 0,
+        "p_vs_wait": 0.03125,
+        "accuracy": 0.7777777777777778
+      }
+    }
+  },
+  "appearance": {
+    "partitions": {
+      "all-original": {
+        "native": {
+          "groups": 32,
+          "wins": 30,
+          "losses": 2,
+          "ties": 0,
+          "rank_p": 1.2316741049289703e-07,
+          "tp": 32,
+          "fp": 25,
+          "both": 7,
+          "neither": 0,
+          "p_vs_wait": 0.0078125,
+          "accuracy": 0.609375
+        },
+        "transferred": {
+          "groups": 32,
+          "wins": 30,
+          "losses": 2,
+          "ties": 0,
+          "rank_p": 1.2316741049289703e-07,
+          "tp": 29,
+          "fp": 21,
+          "both": 8,
+          "neither": 0,
+          "p_vs_wait": 0.00390625,
+          "accuracy": 0.625
+        }
+      },
+      "all-blue": {
+        "native": {
+          "groups": 32,
+          "wins": 25,
+          "losses": 4,
+          "ties": 3,
+          "rank_p": 5.1857903599739075e-05,
+          "tp": 32,
+          "fp": 27,
+          "both": 5,
+          "neither": 0,
+          "p_vs_wait": 0.03125,
+          "accuracy": 0.578125
+        },
+        "transferred": {
+          "groups": 32,
+          "wins": 25,
+          "losses": 4,
+          "ties": 3,
+          "rank_p": 5.1857903599739075e-05,
+          "tp": 28,
+          "fp": 15,
+          "both": 13,
+          "neither": 0,
+          "p_vs_wait": 0.0001220703125,
+          "accuracy": 0.703125
+        }
+      },
+      "high-original": {
+        "native": {
+          "groups": 8,
+          "wins": 8,
+          "losses": 0,
+          "ties": 0,
+          "rank_p": 0.00390625,
+          "tp": 8,
+          "fp": 1,
+          "both": 7,
+          "neither": 0,
+          "p_vs_wait": 0.0078125,
+          "accuracy": 0.9375
+        },
+        "transferred": {
+          "groups": 8,
+          "wins": 8,
+          "losses": 0,
+          "ties": 0,
+          "rank_p": 0.00390625,
+          "tp": 5,
+          "fp": 0,
+          "both": 5,
+          "neither": 0,
+          "p_vs_wait": 0.03125,
+          "accuracy": 0.8125
+        }
+      },
+      "high-blue": {
+        "native": {
+          "groups": 8,
+          "wins": 8,
+          "losses": 0,
+          "ties": 0,
+          "rank_p": 0.00390625,
+          "tp": 8,
+          "fp": 3,
+          "both": 5,
+          "neither": 0,
+          "p_vs_wait": 0.03125,
+          "accuracy": 0.8125
+        },
+        "transferred": {
+          "groups": 8,
+          "wins": 8,
+          "losses": 0,
+          "ties": 0,
+          "rank_p": 0.00390625,
+          "tp": 4,
+          "fp": 0,
+          "both": 4,
+          "neither": 0,
+          "p_vs_wait": 0.0625,
+          "accuracy": 0.75
+        }
+      },
+      "short-original": {
+        "native": {
+          "groups": 24,
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "rank_p": 1.7940998077392578e-05,
+          "tp": 24,
+          "fp": 24,
+          "both": 0,
+          "neither": 0,
+          "p_vs_wait": 1.0,
+          "accuracy": 0.5
+        },
+        "transferred": {
+          "groups": 24,
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "rank_p": 1.7940998077392578e-05,
+          "tp": 24,
+          "fp": 21,
+          "both": 3,
+          "neither": 0,
+          "p_vs_wait": 0.125,
+          "accuracy": 0.5625
+        }
+      },
+      "short-blue": {
+        "native": {
+          "groups": 24,
+          "wins": 17,
+          "losses": 4,
+          "ties": 3,
+          "rank_p": 0.0035986900329589844,
+          "tp": 24,
+          "fp": 24,
+          "both": 0,
+          "neither": 0,
+          "p_vs_wait": 1.0,
+          "accuracy": 0.5
+        },
+        "transferred": {
+          "groups": 24,
+          "wins": 17,
+          "losses": 4,
+          "ties": 3,
+          "rank_p": 0.0035986900329589844,
+          "tp": 24,
+          "fp": 15,
+          "both": 9,
+          "neither": 0,
+          "p_vs_wait": 0.001953125,
+          "accuracy": 0.6875
+        }
+      }
+    },
+    "original_to_blue_rank_sign": {
+      "1/1": 25,
+      "-1/0": 1,
+      "1/0": 2,
+      "1/-1": 3,
+      "-1/-1": 1
+    }
+  }
+}

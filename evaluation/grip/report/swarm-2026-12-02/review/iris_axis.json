@@ -1,0 +1,178 @@
+{
+  "full/y/1": [
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": false
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": false
+    }
+  ],
+  "full/x/1": [
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    }
+  ],
+  "minimal/x/1": [
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": true
+    }
+  ],
+  "minimal/y/-1": [
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": false
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": false
+    },
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    }
+  ],
+  "full/x/-1": [
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": false
+    }
+  ],
+  "full/y/-1": [
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": false
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": false
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    }
+  ],
+  "minimal/x/-1": [
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": false
+    },
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    }
+  ],
+  "minimal/y/1": [
+    {
+      "mm": 8.5,
+      "order": 1,
+      "correct": true
+    },
+    {
+      "mm": 9.5,
+      "order": 1,
+      "correct": false
+    },
+    {
+      "mm": 9.5,
+      "order": 0,
+      "correct": false
+    },
+    {
+      "mm": 8.5,
+      "order": 0,
+      "correct": true
+    }
+  ]
+}

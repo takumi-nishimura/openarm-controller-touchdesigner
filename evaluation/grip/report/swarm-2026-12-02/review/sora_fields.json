@@ -1,0 +1,28 @@
+{
+  "correct_per_category_of_8": {
+    "xy": {
+      "XX": 4,
+      "XI": 6,
+      "IX": 0,
+      "II": 8
+    },
+    "yx": {
+      "XX": 0,
+      "XI": 2,
+      "IX": 0,
+      "II": 8
+    },
+    "composed": {
+      "XX": 8,
+      "XI": 6,
+      "IX": 8,
+      "II": 4
+    }
+  },
+  "states_correct_both_orders_of_16": {
+    "xy": 9,
+    "yx": 5,
+    "composed": 13
+  },
+  "source_field_order_disagreements_of_32": 8
+}

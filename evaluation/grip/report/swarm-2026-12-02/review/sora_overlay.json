@@ -1,0 +1,42 @@
+{
+  "n_records": 256,
+  "n_states": 64,
+  "mask_intersection": 65176,
+  "mask_union": 65179,
+  "n_masks": 5,
+  "rank_and_threshold": {
+    "overlay/rule": {
+      "accepted_success": 21,
+      "win": 24,
+      "loss": 6,
+      "tiny_loss": 1,
+      "tiny_win": 1,
+      "accepted_failure": 6,
+      "tie": 2
+    },
+    "original/explained": {
+      "accepted_failure": 30,
+      "accepted_success": 29,
+      "win": 13,
+      "loss": 12,
+      "tie": 7,
+      "tiny_loss": 1
+    },
+    "original/rule": {
+      "accepted_success": 28,
+      "loss": 10,
+      "win": 16,
+      "accepted_failure": 27,
+      "tie": 6,
+      "tiny_win": 1
+    },
+    "overlay/explained": {
+      "tie": 9,
+      "loss": 4,
+      "accepted_success": 21,
+      "win": 19,
+      "accepted_failure": 11,
+      "tiny_win": 1
+    }
+  }
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "sample": "smp_7c073125bc4e",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "fresh_equal": true,
+    "state_maxdiff": 0.0,
+    "restored_changed_pixels": 0,
+    "restored_max_delta": 0,
+    "restored_mean_abs": 0.0
+  }
+]
