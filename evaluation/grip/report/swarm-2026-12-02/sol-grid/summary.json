@@ -1,0 +1,113 @@
+{
+  "planned": 192,
+  "sent": 192,
+  "valid": 192,
+  "http": {
+    "200": 192
+  },
+  "models": {
+    "gpt-6-sol": 192
+  },
+  "tiers": {
+    "default": 192
+  },
+  "estimated_usd_known": 0.2150580000000002,
+  "n_unknown_cost": 0,
+  "tokens": {
+    "input_tokens": 93824,
+    "output_tokens": 2741,
+    "total_tokens": 96565
+  },
+  "choices": {
+    "four": {
+      "first": 19,
+      "neither": 53,
+      "second": 55,
+      "both": 1
+    },
+    "relative": {
+      "first": 39,
+      "second": 25
+    }
+  },
+  "counts": {
+    "four/mixed": {
+      "raw_correct": 27,
+      "raw_total": 64,
+      "both_orders_correct": 5,
+      "pairs": 32
+    },
+    "four/mixed/z-6": {
+      "raw_correct": 17,
+      "raw_total": 32,
+      "both_orders_correct": 3,
+      "pairs": 16
+    },
+    "four/mixed/z5": {
+      "raw_correct": 10,
+      "raw_total": 32,
+      "both_orders_correct": 2,
+      "pairs": 16
+    },
+    "relative/mixed": {
+      "raw_correct": 45,
+      "raw_total": 64,
+      "both_orders_correct": 16,
+      "pairs": 32
+    },
+    "relative/mixed/z5": {
+      "raw_correct": 21,
+      "raw_total": 32,
+      "both_orders_correct": 7,
+      "pairs": 16
+    },
+    "relative/mixed/z-6": {
+      "raw_correct": 24,
+      "raw_total": 32,
+      "both_orders_correct": 9,
+      "pairs": 16
+    },
+    "four/neither": {
+      "raw_correct": 16,
+      "raw_total": 32,
+      "both_orders_correct": 5,
+      "pairs": 16
+    },
+    "four/neither/x-34": {
+      "raw_correct": 16,
+      "raw_total": 32,
+      "both_orders_correct": 5,
+      "pairs": 16
+    },
+    "four/both": {
+      "raw_correct": 0,
+      "raw_total": 32,
+      "both_orders_correct": 0,
+      "pairs": 16
+    },
+    "four/both/x-22": {
+      "raw_correct": 0,
+      "raw_total": 32,
+      "both_orders_correct": 0,
+      "pairs": 16
+    }
+  },
+  "n_groups_by_correct_pairs": {
+    "four/mixed": {
+      "1": 5,
+      "0": 11
+    },
+    "relative/mixed": {
+      "0": 3,
+      "1": 10,
+      "2": 3
+    },
+    "four/neither": {
+      "0": 11,
+      "1": 5
+    },
+    "four/both": {
+      "0": 16
+    }
+  }
+}

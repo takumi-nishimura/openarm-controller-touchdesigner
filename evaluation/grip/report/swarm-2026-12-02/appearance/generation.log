@@ -1,0 +1,37 @@
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+/home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/evaluation/grip/scene.py:228: UserWarning: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+  model = spec.compile()
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+/home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/evaluation/grip/scene.py:228: UserWarning: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+  model = spec.compile()
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+{
+  "out": "out/swarm-20261202-seed1202",
+  "seed": 1202,
+  "summary": {
+    "total_samples": 64,
+    "physics_success_count": 32,
+    "physics_failure_count": 32,
+    "invalid_count": 0,
+    "rejected_candidates_during_search": 0
+  },
+  "observation_manifest": "out/swarm-20261202-seed1202/observation/manifest.jsonl",
+  "evaluator_labels": "out/swarm-20261202-seed1202/evaluator/labels.jsonl",
+  "evaluator_meta": "out/swarm-20261202-seed1202/evaluator/dataset_meta.json",
+  "rerun_verification": {
+    "verified_snapshots": 64
+  }
+}

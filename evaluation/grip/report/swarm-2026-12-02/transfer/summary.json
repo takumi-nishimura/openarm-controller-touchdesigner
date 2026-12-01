@@ -1,0 +1,360 @@
+{
+  "threshold": 0.5696430902105154,
+  "partitions": {
+    "113-dev-all": {
+      "all": {
+        "groups": 10,
+        "wins": 10,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0009765625,
+        "calibrated": {
+          "tp": 10,
+          "fp": 2,
+          "both": 8,
+          "neither": 0,
+          "accuracy": 0.9,
+          "p_vs_wait": 0.00390625
+        },
+        "native": {
+          "tp": 10,
+          "fp": 7,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 0.65,
+          "p_vs_wait": 0.125
+        }
+      },
+      "high": {
+        "groups": 3,
+        "wins": 3,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.125,
+        "calibrated": {
+          "tp": 3,
+          "fp": 0,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.125
+        },
+        "native": {
+          "tp": 3,
+          "fp": 0,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.125
+        }
+      },
+      "short": {
+        "groups": 7,
+        "wins": 7,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0078125,
+        "calibrated": {
+          "tp": 7,
+          "fp": 2,
+          "both": 5,
+          "neither": 0,
+          "accuracy": 0.8571428571428571,
+          "p_vs_wait": 0.03125
+        },
+        "native": {
+          "tp": 7,
+          "fp": 7,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        }
+      }
+    },
+    "113-eval-all": {
+      "all": {
+        "groups": 40,
+        "wins": 39,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 1.8189894035458565e-12,
+        "calibrated": {
+          "tp": 39,
+          "fp": 14,
+          "both": 25,
+          "neither": 0,
+          "accuracy": 0.8125,
+          "p_vs_wait": 2.9802322387695312e-08
+        },
+        "native": {
+          "tp": 40,
+          "fp": 34,
+          "both": 6,
+          "neither": 0,
+          "accuracy": 0.575,
+          "p_vs_wait": 0.015625
+        }
+      },
+      "high": {
+        "groups": 10,
+        "wins": 10,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0009765625,
+        "calibrated": {
+          "tp": 10,
+          "fp": 0,
+          "both": 10,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.0009765625
+        },
+        "native": {
+          "tp": 10,
+          "fp": 4,
+          "both": 6,
+          "neither": 0,
+          "accuracy": 0.8,
+          "p_vs_wait": 0.015625
+        }
+      },
+      "short": {
+        "groups": 30,
+        "wins": 29,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 1.862645149230957e-09,
+        "calibrated": {
+          "tp": 29,
+          "fp": 14,
+          "both": 15,
+          "neither": 0,
+          "accuracy": 0.75,
+          "p_vs_wait": 3.0517578125e-05
+        },
+        "native": {
+          "tp": 30,
+          "fp": 30,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        }
+      }
+    },
+    "114-eval-all": {
+      "all": {
+        "groups": 13,
+        "wins": 12,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.000244140625,
+        "calibrated": {
+          "tp": 13,
+          "fp": 6,
+          "both": 7,
+          "neither": 0,
+          "accuracy": 0.7692307692307693,
+          "p_vs_wait": 0.0078125
+        },
+        "native": {
+          "tp": 13,
+          "fp": 10,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 0.6153846153846154,
+          "p_vs_wait": 0.125
+        }
+      },
+      "high": {
+        "groups": 3,
+        "wins": 3,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.125,
+        "calibrated": {
+          "tp": 3,
+          "fp": 0,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.125
+        },
+        "native": {
+          "tp": 3,
+          "fp": 0,
+          "both": 3,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.125
+        }
+      },
+      "short": {
+        "groups": 10,
+        "wins": 9,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.001953125,
+        "calibrated": {
+          "tp": 10,
+          "fp": 6,
+          "both": 4,
+          "neither": 0,
+          "accuracy": 0.7,
+          "p_vs_wait": 0.0625
+        },
+        "native": {
+          "tp": 10,
+          "fp": 10,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        }
+      }
+    },
+    "114-eval-prior": {
+      "all": {
+        "groups": 4,
+        "wins": 4,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.0625,
+        "calibrated": {
+          "tp": 4,
+          "fp": 2,
+          "both": 2,
+          "neither": 0,
+          "accuracy": 0.75,
+          "p_vs_wait": 0.25
+        },
+        "native": {
+          "tp": 4,
+          "fp": 2,
+          "both": 2,
+          "neither": 0,
+          "accuracy": 0.75,
+          "p_vs_wait": 0.25
+        }
+      },
+      "high": {
+        "groups": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.25,
+        "calibrated": {
+          "tp": 2,
+          "fp": 0,
+          "both": 2,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.25
+        },
+        "native": {
+          "tp": 2,
+          "fp": 0,
+          "both": 2,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.25
+        }
+      },
+      "short": {
+        "groups": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.25,
+        "calibrated": {
+          "tp": 2,
+          "fp": 2,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        },
+        "native": {
+          "tp": 2,
+          "fp": 2,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        }
+      }
+    },
+    "114-eval-fresh": {
+      "all": {
+        "groups": 9,
+        "wins": 8,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.00390625,
+        "calibrated": {
+          "tp": 9,
+          "fp": 4,
+          "both": 5,
+          "neither": 0,
+          "accuracy": 0.7777777777777778,
+          "p_vs_wait": 0.03125
+        },
+        "native": {
+          "tp": 9,
+          "fp": 8,
+          "both": 1,
+          "neither": 0,
+          "accuracy": 0.5555555555555556,
+          "p_vs_wait": 0.5
+        }
+      },
+      "high": {
+        "groups": 1,
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "rank_p": 0.5,
+        "calibrated": {
+          "tp": 1,
+          "fp": 0,
+          "both": 1,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.5
+        },
+        "native": {
+          "tp": 1,
+          "fp": 0,
+          "both": 1,
+          "neither": 0,
+          "accuracy": 1.0,
+          "p_vs_wait": 0.5
+        }
+      },
+      "short": {
+        "groups": 8,
+        "wins": 7,
+        "losses": 0,
+        "ties": 1,
+        "rank_p": 0.0078125,
+        "calibrated": {
+          "tp": 8,
+          "fp": 4,
+          "both": 4,
+          "neither": 0,
+          "accuracy": 0.75,
+          "p_vs_wait": 0.0625
+        },
+        "native": {
+          "tp": 8,
+          "fp": 8,
+          "both": 0,
+          "neither": 0,
+          "accuracy": 0.5,
+          "p_vs_wait": 1.0
+        }
+      }
+    }
+  }
+}

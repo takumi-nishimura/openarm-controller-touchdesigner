@@ -1,0 +1,63 @@
+{
+  "rule": {
+    "by_image": {
+      "original": {
+        "accept_success": 28,
+        "accept_failure": 27,
+        "win": 16,
+        "loss": 10,
+        "tie": 6
+      },
+      "overlay": {
+        "accept_success": 21,
+        "accept_failure": 6,
+        "win": 24,
+        "loss": 6,
+        "tie": 2
+      }
+    },
+    "transitions": {
+      "win_to_win": 13,
+      "win_to_loss": 2,
+      "loss_to_win": 6,
+      "win_to_tie": 1,
+      "tie_to_win": 5,
+      "loss_to_loss": 3,
+      "tie_to_loss": 1,
+      "loss_to_tie": 1
+    }
+  },
+  "explained": {
+    "by_image": {
+      "original": {
+        "accept_failure": 30,
+        "accept_success": 29,
+        "win": 13,
+        "loss": 12,
+        "tie": 7
+      },
+      "overlay": {
+        "accept_success": 21,
+        "accept_failure": 11,
+        "tie": 9,
+        "win": 19,
+        "loss": 4
+      }
+    },
+    "transitions": {
+      "win_to_tie": 3,
+      "loss_to_tie": 5,
+      "tie_to_win": 6,
+      "win_to_win": 9,
+      "loss_to_win": 4,
+      "loss_to_loss": 3,
+      "win_to_loss": 1,
+      "tie_to_tie": 1
+    }
+  },
+  "original_rule_exact_probability_replication_of_64": 64,
+  "mask_pixels_range": [
+    65177,
+    65179
+  ]
+}

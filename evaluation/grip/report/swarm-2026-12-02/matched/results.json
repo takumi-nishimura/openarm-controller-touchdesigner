@@ -1,0 +1,809 @@
+{
+  "counts": {
+    "pilot_short_near_miss": {
+      "single_success": {
+        "loss": 20,
+        "win": 6,
+        "tie": 4
+      },
+      "single_close": {
+        "win": 26,
+        "tie": 3,
+        "loss": 1
+      },
+      "forced": {
+        "inconsistent": 30
+      }
+    },
+    "all": {
+      "single_success": {
+        "loss": 22,
+        "win": 14,
+        "tie": 4
+      },
+      "single_close": {
+        "win": 36,
+        "tie": 3,
+        "loss": 1
+      },
+      "forced": {
+        "inconsistent": 30,
+        "win": 10
+      }
+    },
+    "pilot_high_near_miss": {
+      "single_success": {
+        "win": 8,
+        "loss": 2
+      },
+      "single_close": {
+        "win": 10
+      },
+      "forced": {
+        "win": 10
+      }
+    }
+  },
+  "pairs": [
+    {
+      "block": "grp_0015+grp_0018",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_03e7787e0a83",
+      "negative": "smp_e24c2023967f",
+      "success_scores": [
+        0.24571823842906892,
+        0.2634496285166696
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0013+grp_0014",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_05a275d6552a",
+      "negative": "smp_8826b9950a49",
+      "success_scores": [
+        0.2544822299746939,
+        0.23716005280164998
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0034+grp_0038",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_106ee322d1dd",
+      "negative": "smp_a1d4d36c8bc0",
+      "success_scores": [
+        0.27261746829512074,
+        0.25448222997469383
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5465969131922935
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0022+grp_0023",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_10be3935d3a9",
+      "negative": "smp_278863029acb",
+      "success_scores": [
+        0.27261746829512074,
+        0.24571823842906892
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0003+grp_0005",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_15f8ec1215af",
+      "negative": "smp_19c279c08a6e",
+      "success_scores": [
+        0.27261746829512074,
+        0.2544822299746939
+      ],
+      "close_scores": [
+        0.6036250642845559,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0015+grp_0018",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_161abe4544d9",
+      "negative": "smp_c3a60e76d740",
+      "success_scores": [
+        0.24571823842906892,
+        0.27261746829512074
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0010+grp_0011",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_8de0071d33d0",
+      "negative": "smp_169f9ce4ae59",
+      "success_scores": [
+        0.23716005280164998,
+        0.23716005280164998
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5465969131922935
+      ],
+      "outcomes": {
+        "single_success": "tie",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0029+grp_0030",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_18aaf74cb999",
+      "negative": "smp_3d966d5e2150",
+      "success_scores": [
+        0.25448222997469383,
+        0.26344962851666953
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5465969131922935
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0045+grp_0046",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_2385807b64ea",
+      "negative": "smp_1e9895da2e57",
+      "success_scores": [
+        0.23716005280164998,
+        0.26344962851666953
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0001+grp_0002",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_d634d054d6ba",
+      "negative": "smp_2496c029148b",
+      "success_scores": [
+        0.26344962851666953,
+        0.26344962851666953
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "tie",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0036+grp_0040",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_28d9fae9c2a4",
+      "negative": "smp_fe94f36dfd8c",
+      "success_scores": [
+        0.22066796438600825,
+        0.11820925664965301
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.3213182344459272
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0029+grp_0030",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_f41e39b77b9c",
+      "negative": "smp_2ea6cb8ba9a7",
+      "success_scores": [
+        0.24571823842906892,
+        0.30128519222155964
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0036+grp_0040",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_e2370c40250f",
+      "negative": "smp_320c309dd2c0",
+      "success_scores": [
+        0.2050145141967262,
+        0.10007167517526983
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.2544822299746939
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0006+grp_0007",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_32cdacf0a4e5",
+      "negative": "smp_d24f8b9bbea2",
+      "success_scores": [
+        0.24571823842906892,
+        0.26344962851666953
+      ],
+      "close_scores": [
+        0.5696430902105154,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "tie",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0041+grp_0043",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_57a6d7ae7275",
+      "negative": "smp_358056c6ed6d",
+      "success_scores": [
+        0.2544822299746939,
+        0.2544822299746939
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "tie",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0041+grp_0043",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_f1862a143639",
+      "negative": "smp_3986a4385964",
+      "success_scores": [
+        0.22880952207337427,
+        0.2634496285166696
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0001+grp_0002",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_3986de983a00",
+      "negative": "smp_75debfd8ca02",
+      "success_scores": [
+        0.23716005280164998,
+        0.30128519222155964
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0047+grp_0049",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_8a9f87163571",
+      "negative": "smp_40970a68dc26",
+      "success_scores": [
+        0.24571823842906892,
+        0.2915396907117257
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0019+grp_0021",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_eacc30cdfc3a",
+      "negative": "smp_43d2b8de4ef8",
+      "success_scores": [
+        0.25448222997469383,
+        0.2819822023117673
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5810603237231081
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "tie",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0047+grp_0049",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_fa8ab2b2a536",
+      "negative": "smp_46947bd0447d",
+      "success_scores": [
+        0.2634496285166696,
+        0.2634496285166696
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "tie",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0000+grp_0004",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_471e9fb455ce",
+      "negative": "smp_c31cc8429a0f",
+      "success_scores": [
+        0.22066796438600825,
+        0.10880912787587028
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.35262449673315943
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0008+grp_0016",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_49f2bed27b02",
+      "negative": "smp_6166817d5ed7",
+      "success_scores": [
+        0.22066796438600825,
+        0.16953791579070762
+      ],
+      "close_scores": [
+        0.5696430902105154,
+        0.5
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0031+grp_0033",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_ba402faed5e7",
+      "negative": "smp_4e5a7de57c05",
+      "success_scores": [
+        0.27261746829512074,
+        0.24571823842906892
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0022+grp_0023",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_963af38a1c11",
+      "negative": "smp_4eb339fdbf8b",
+      "success_scores": [
+        0.23716005280164998,
+        0.27261746829512074
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0010+grp_0011",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_9a6873bff87c",
+      "negative": "smp_50ce9889d755",
+      "success_scores": [
+        0.23716005280164998,
+        0.2544822299746939
+      ],
+      "close_scores": [
+        0.5696430902105154,
+        0.5696430902105155
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "loss",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0044+grp_0048",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_7f97188c64d1",
+      "negative": "smp_57e50b0c75e3",
+      "success_scores": [
+        0.22066796438600825,
+        0.10656393334589653
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.30128519222155964
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0045+grp_0046",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_6948da54e9cb",
+      "negative": "smp_eea51c376940",
+      "success_scores": [
+        0.23716005280164998,
+        0.2915396907117257
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0020+grp_0028",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_6c5a01abd24b",
+      "negative": "smp_82a5a8a382ac",
+      "success_scores": [
+        0.2288095220733742,
+        0.1975028006972901
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.534992093597296
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0008+grp_0016",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_6cdc0bdbef99",
+      "negative": "smp_c835604c9763",
+      "success_scores": [
+        0.19020046722272982,
+        0.1975028006972901
+      ],
+      "close_scores": [
+        0.5696430902105154,
+        0.5233492647673591
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0034+grp_0038",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_70d214a571e9",
+      "negative": "smp_f7b8e75e055d",
+      "success_scores": [
+        0.22880952207337427,
+        0.23716005280164998
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0025+grp_0026",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_ca4a0e4ec697",
+      "negative": "smp_76d363fc4a71",
+      "success_scores": [
+        0.26344962851666953,
+        0.2819822023117673
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0020+grp_0028",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_7c0630697b23",
+      "negative": "smp_c216025f830c",
+      "success_scores": [
+        0.22066796438600825,
+        0.1134242979626445
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.35262449673315943
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0003+grp_0005",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_7d14429ef1d5",
+      "negative": "smp_85dbdf151a82",
+      "success_scores": [
+        0.2288095220733743,
+        0.2544822299746939
+      ],
+      "close_scores": [
+        0.5581513106567313,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "tie",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0006+grp_0007",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_a8a84e5ca12f",
+      "negative": "smp_824359ccf871",
+      "success_scores": [
+        0.23716005280164998,
+        0.29153969071172575
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0013+grp_0014",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_a55832b43fbc",
+      "negative": "smp_96fd80084228",
+      "success_scores": [
+        0.24571823842906892,
+        0.27261746829512074
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5696430902105154
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0031+grp_0033",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_a3dd0addef83",
+      "negative": "smp_c4952ffc0bcb",
+      "success_scores": [
+        0.26344962851666953,
+        0.24571823842906892
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5465969131922935
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0000+grp_0004",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_a993754bc4c3",
+      "negative": "smp_b18e5cb491b1",
+      "success_scores": [
+        0.21273618805435204,
+        0.22066796438600825
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.534992093597296
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0019+grp_0021",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_abaed5c28d27",
+      "negative": "smp_db0a3170f772",
+      "success_scores": [
+        0.24571823842906892,
+        0.2544822299746939
+      ],
+      "close_scores": [
+        0.5923913988373317,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    },
+    {
+      "block": "grp_0044+grp_0048",
+      "family": "pilot_high_near_miss",
+      "positive": "smp_d555f6ce2a62",
+      "negative": "smp_caa737d324ca",
+      "success_scores": [
+        0.22880952207337427,
+        0.11579529997487611
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.36336463315018025
+      ],
+      "outcomes": {
+        "single_success": "win",
+        "single_close": "win",
+        "forced": "win"
+      }
+    },
+    {
+      "block": "grp_0025+grp_0026",
+      "family": "pilot_short_near_miss",
+      "positive": "smp_fc999ef5b1aa",
+      "negative": "smp_deb292ee01ab",
+      "success_scores": [
+        0.25448222997469383,
+        0.27261746829512074
+      ],
+      "close_scores": [
+        0.5810603237231081,
+        0.5581513106567313
+      ],
+      "outcomes": {
+        "single_success": "loss",
+        "single_close": "win",
+        "forced": "inconsistent"
+      }
+    }
+  ]
+}

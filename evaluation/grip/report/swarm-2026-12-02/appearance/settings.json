@@ -1,0 +1,16 @@
+{
+  "runtime": {
+    "revision": "a6bce774e6dde338dcc3036ceb5d91f78bf4c19e",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "dtype": "bfloat16",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.19.0",
+    "flash_linear_attention": "0.4.2"
+  },
+  "question": "Look at the robot's wrist-camera image. Suppose the robot closes its gripper now while keeping the arm in its current pose, then raises its hand. Will the object lift off the support and stay held between the two fingers? Choose close if you predict this will succeed. Judge whether the two fingers will contact opposite sides of the object as they close. Choose wait if the fingers are too high or do not reach far enough forward to grip both sides.",
+  "choices": {
+    "close": "Close now. The jaws are positioned to grasp the object.",
+    "wait": "Keep the jaws open. They are not positioned to grasp the object now, or the image evidence is insufficient to decide."
+  }
+}

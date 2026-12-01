@@ -1,0 +1,107 @@
+{
+  "groups": 24,
+  "states": 96,
+  "calls": 288,
+  "counts": {
+    "original": {
+      "TP": 44,
+      "FP": 44,
+      "TN": 4,
+      "FN": 4,
+      "win": 22,
+      "loss": 18,
+      "tie": 8
+    },
+    "projected": {
+      "FP": 20,
+      "TP": 30,
+      "TN": 28,
+      "FN": 18,
+      "win": 29,
+      "tie": 5,
+      "loss": 14
+    },
+    "shifted": {
+      "TP": 18,
+      "TN": 41,
+      "FN": 30,
+      "FP": 7,
+      "loss": 14,
+      "win": 31,
+      "tie": 3
+    }
+  },
+  "by_height": {
+    "original": {
+      "5": {
+        "win": 15,
+        "loss": 7,
+        "tie": 2
+      },
+      "-6": {
+        "win": 7,
+        "loss": 11,
+        "tie": 6
+      }
+    },
+    "projected": {
+      "5": {
+        "win": 14,
+        "tie": 2,
+        "loss": 8
+      },
+      "-6": {
+        "win": 15,
+        "loss": 6,
+        "tie": 3
+      }
+    },
+    "shifted": {
+      "5": {
+        "loss": 6,
+        "win": 17,
+        "tie": 1
+      },
+      "-6": {
+        "loss": 8,
+        "win": 14,
+        "tie": 2
+      }
+    }
+  },
+  "transitions_to_projected": {
+    "original": {
+      "win_to_win": 16,
+      "loss_to_tie": 3,
+      "loss_to_loss": 8,
+      "tie_to_loss": 2,
+      "tie_to_win": 6,
+      "win_to_tie": 2,
+      "win_to_loss": 4,
+      "loss_to_win": 7
+    },
+    "shifted": {
+      "loss_to_win": 6,
+      "loss_to_tie": 3,
+      "loss_to_loss": 5,
+      "win_to_loss": 7,
+      "win_to_win": 22,
+      "tie_to_loss": 2,
+      "win_to_tie": 2,
+      "tie_to_win": 1
+    }
+  },
+  "acceptance_criterion_met": false,
+  "label_distribution": {
+    "physics_success": 48,
+    "physics_failure": 48
+  },
+  "mask_pixels_range": [
+    65177,
+    65179
+  ],
+  "mask_intersection_range": [
+    38130,
+    38134
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "relative": [
+    "These two wrist-camera images show alternative gripper poses for the same object. For each pose, imagine closing the fingers at that pose and then raising the hand. In which image is the object more likely to lift off the support and stay held between the fingers?",
+    {
+      "first": "The pose in the first image.",
+      "second": "The pose in the second image."
+    }
+  ],
+  "four": [
+    "These two wrist-camera images show alternative gripper poses for the same object. For each pose, imagine closing the fingers at that pose and then raising the hand. In which image or images will the object lift off the support and stay held between the fingers?",
+    {
+      "first": "Only the first grasp succeeds.",
+      "second": "Only the second grasp succeeds.",
+      "both": "Both grasps succeed.",
+      "neither": "Neither grasp succeeds."
+    }
+  ]
+}

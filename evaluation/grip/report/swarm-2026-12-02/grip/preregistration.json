@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-12-01T18:27:08.216710+00:00",
+  "source_commit": "eba4598b7fd4691514f731bc8e1e9df96b5fff1f",
+  "sha256": {
+    "evaluation/grip/report/swarm-2026-12-02/grip/design.md": "abdcaf5557a1be53a214dcaa53fa0d9ffb74ff8c07b5ef5a7ea84a546fec37d5",
+    "evaluation/grip/report/swarm-2026-12-02/grip/run.py": "896669b4ab9500999ed84b4ff297eaee88d68d457b06c4c77ee3c6aedc9fd6cf",
+    "evaluation/grip/report/swarm-2026-12-02/grip/trials.jsonl": "f3b8dca0ad95ef8a88ca21a91e34e21c10d95fececfd5f3bfe9233967926c828",
+    "evaluation/grip/fixtures/pilot-113/SHA256SUMS": "592d06ae82a51f0c333970d43ebc07abb8b12fcdba11333de3d40a241218e013",
+    "evaluation/grip/fixtures/pilot-113/evaluator/labels.jsonl": "8d307d8a8e4f2d25ffb5e466593456301ed1e277a1ce399fff8d7d662c754692",
+    "evaluation/grip/fixtures/pilot-113/evaluator/splits.json": "adf4179071aaf912701d9c18d5d30b32282e05b8652c66bcb39820ac6a0821d8"
+  }
+}

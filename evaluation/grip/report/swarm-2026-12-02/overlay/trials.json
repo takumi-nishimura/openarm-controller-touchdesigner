@@ -1,0 +1,1794 @@
+[
+  {
+    "sample": "smp_308e1a1a438a",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "1f034419e55d410e5852c70b49213e143b8c0fd45f35b696d582262d6936f926",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "ef5cff8b10ac4db2fb57b97e30655ced97bfc45a820fd2d76f8d95c905460bc3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "90afd4bb8ab08a7bc3e5e0f003552138d482d545e702ba073475e0f9f18fb9b6",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d28a2734e517742c97067b22a94f3c589afcf627b79d48a06d38fc1b2aed751a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "cb9cd71d9af5b175271659bc1f22f3f47a3f49419c9105bbbd4c072cb5b70dbe",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "20867c37909b022b6a19dc36858d4951db36e1b5528d3f55beb9b9e723cc26df",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "eb1d78e85dfff78d93118778e3e6a39753fdea768f23ae99aec9002b46eb0c4f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "9aa6f403e7a0e129c64e14b408031cc5dbec27c95f9598b027bf0ca5ccc64677",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "24115c44902bbe5d29da8fac08e7629f3551b3f17aeb55b54970815695d25635",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "0d6efd9b371cb123c1d1653524159007f10902c00990f24e08bb9f729dee67b0",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "799bb0cb9ba2aafb673b97b23277fd6bbf8687c495602b2499facd6d310c3537",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "00657364c4fa698a05effb6f90d2e3880f24ba1b780a52906bcd9c10f998fe03",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "617d34a207cc4e1e2f3f82eb6d097892946d06a543ec8af0e54521eba43714b9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "b2857b87a30859cf6bb36c9e81c1b5c07acb279d9374e3fb59f1b21aecd75fdf",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "b2857b87a30859cf6bb36c9e81c1b5c07acb279d9374e3fb59f1b21aecd75fdf",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "5c5a9a9588c42fc845cd94804e2b9dc67d81715ceb182d13ae4144c18901623f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "7f14962dae37ce961a67f89dc3bf971b412a4e00847eed96784baf1fbf0e5b10",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "a93db5b4a4315f8e5dc76afbbea16abb804baa3c6c376e922a1741423b960e2e",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "61fba18734ed6faf5f9c5e58d5f8d2ec45e59c94950463de25078f7f912ccd7a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "a206b896e9a1c3ebef776f862511b38b26e1d2829efef3dfe2e1c6852a7735d7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "576b81f81f858a0811a7ebd05da295ef5ec54ca65df151debbf84a85e4892c6f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "57ca17e7a7a59ed56393ac265171bfab80ab3017e73077d2f918d1cfd7dcb297",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "823f26516294219d4f86d70412456ade1f1d02d85b3941aa4a26609c5e99262c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "1e93dedb440f15f270638e15658feb962b239f74836d2885e07a35cc331f580a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "eb1d78e85dfff78d93118778e3e6a39753fdea768f23ae99aec9002b46eb0c4f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "0ffb1a3a11dfaaff089bb78840b846f65d84f56f4e86c7d48d10efd38ecc09e2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "81f234e7538e47d2a0ef04b9cac3d3523518dbafdc08eccde6bb6eeab57a1174",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "45d3a47391bef1a91302a30e6dfe245d6f90b57fbb75c9b646df3e40e746ba32",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "745592b6f214245ceffb38365c8446a800578795c4a1da536b40fd27a1830d46",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "85782d48329550bae0fd8edae785eceedaab6ed97f926fc85ddf6dbe9b07dfbb",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "13df8e64a3facf00d57c66805a1195ad0e1b94567ebb7851ce789bf13d22cfb2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "bf39c9b30ac14ebc9f13d8ab62deee6285b30fabf2744534beac94567324264a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "823f26516294219d4f86d70412456ade1f1d02d85b3941aa4a26609c5e99262c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "1ae5dbadf165ff966819e29a4399e97e0cf7049a6fa356c9f85ac825f93df270",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "74bea05fd45b36d53111bb5be481f48f26e790878c06a2bab5621a3dbef9208f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "731224357d1e01746689f4693fa1c50227603e7396ed20eec2ab7e7932b391ee",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "f223dcca4e7e66eefce4e86b8612badf2cc733ef99f401614f5b5cd1f287ffff",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "cb9cd71d9af5b175271659bc1f22f3f47a3f49419c9105bbbd4c072cb5b70dbe",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "270bcdbb8998accdd9b606f49cb2ce2503904010aeaea9f57bb28199f4837cd7",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "6d5c61421cc8abe685515caa8df376e94fd86d5ab124dff767b17143ac388bcb",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d512073293a72c4e19382f3e673f46dde4fe94f89a6a4063698792eb27f18901",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "9af3df96bd72f62f332fb0ab865c75f159d10a0ab87972a55e9f1653fe1d7cd9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "2a90e796e83275d7168f0b87018641d6e28bc3c4597f8a72f4abaa1b46acaa15",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "bbd12fed0070970acbeb9ef0ddfd218f273b494f6ed7755466eef05dd7a97cf0",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "8f08dba461c1f9aa4127ee5bf4bef412421b9ea2824b1eafe1a52c26c93d101a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "f216256494123e8fa1d5e782d0fa4043b70257d7e3d658ea14a97ab69cd676c5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "66b8f6943a08208adda8303bbea637f84e33a9f1e64e4d35e450ea85c9da813c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "cc5aae48568aeefc42752121e3525772825ee1832f69d38234c3bd88461b8b34",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "2c650e6358b891d674a27ec37ead8c6cf9bb8db6bf7f12288f0aa948fdaa5e5c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fb1038da270e",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "bf39c9b30ac14ebc9f13d8ab62deee6285b30fabf2744534beac94567324264a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d784c7ea513c853e533502c5d6e7524c11446c7a84ffcc95d4ac07f0329ec929",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "617d34a207cc4e1e2f3f82eb6d097892946d06a543ec8af0e54521eba43714b9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "91e448e3075e8e791e99e946c3e4fed6135e13fb963a70ce1cf79bb9be47969b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "4cd911f0e97ceaf13ae3f017c5ace6660e0475b446e9594bf4c79a85ef1b7f6f",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "62e72fa507f79333453ca90f2213adfcd9b7749c3706b460af61bc57dedb26c3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "8f08dba461c1f9aa4127ee5bf4bef412421b9ea2824b1eafe1a52c26c93d101a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "ee8744fb73b90f4b575079b5ab21c2d499635a3489830fd3d34dfbc059f3042c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "bd3b144c1dec91eba64509db3e8ea44922d26b7d3b1cc541a2f745680deabd1e",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "799bb0cb9ba2aafb673b97b23277fd6bbf8687c495602b2499facd6d310c3537",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "a206b896e9a1c3ebef776f862511b38b26e1d2829efef3dfe2e1c6852a7735d7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d5e2a40634b70692b7cc8ad58ae5b1010d012a4b388fb00d108214f786f90412",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "3746415f8b20eab7ac2a27871265fecacb65ce95c551daccdca4a9f35a318d79",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "ba4059a5dd228680719f415f385ffd261d83754d427f40daf73d6b5e1e19c05b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "7dedb42beccef4517c74460b7a12118b1a9906ab1afa4b7c776c751287920b55",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "65781b94ff1c5cca526c7818da0d272962727bd33f9a17c2dce970e3d35e8387",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "150282e5bca783c13a47f43d5bc8db9d053f6b0cc994848da345616dece7ffca",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "f558c7fcc7fb636e88181fde6d8cfb86c90d1c2715256334f35d439eca18deb3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d0aa8bb56cd53d6e15a029d8d2a7d6270426956fa0562d318b6cdf05a8006324",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "e2181aaef51c6bde0e77c247a2b63b0b62b9b57921df473b1a114d9c5c8de329",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "ed021eb7371c85ecee700016fcb8df678d7b504f4f430dcca905142d9a688c03",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "dac4daa6a42fb5396949f77bbc708eef9b5e59b79d70f5873c0d913b7117d1c9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "375b0627da661a4d927e47e7802c6dfe7f94737eb4d8192d79ac74a5af2ad8a8",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "91e448e3075e8e791e99e946c3e4fed6135e13fb963a70ce1cf79bb9be47969b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "7059c39f01364d3637810a75145d7e4f3ac3acc576d7e3148b08980569129c53",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "eafc23a466886973b84e3d711516da0535ef58b91bb8509e7428b41f142023f6",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "7059c39f01364d3637810a75145d7e4f3ac3acc576d7e3148b08980569129c53",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "25a6bb8ce67395e5eda0117e53fb9cb790c2c22fa9fafbfeaff0e906bb471799",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "e5639a46c61b212e40865b33c49331dcb337bde1ca75814ea391cfdfa046d166",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "d359f9a6d128b82c33825a499e12c77472471dca56fdc66c7755ba98f79f706d",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "07bf49725607ba08382d6b657749578690021e1406eb00b9791565551add0593",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "cff42f811021fbad0d0ccb9d0caf2415e41c18758c01dc7cdf26a5c038a9fa14",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "1a873ef181e6e077af85e6ee3477400a209f3ca44e645127a173d2053b0fffdf",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "b750fa89dac9552579513011511bd8dba50226908ed730c52edc45058bd35bd5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d77e64b14795cb8efa7db0f27e44bd5686be89dca89f34cbcae68c609905a106",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "2f5456a03095c996a28249e486f5e588fe6e22bcbfa8e72a4b0df17f5d955eee",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "2f295132f9c344ff0b11ddbd023e982bc627859ba6ab18c0cc4a32e6e10ae983",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "0f851989ea4bae2444c7d1c4add84b969a4f119b122dccddca4a4c0862ff070c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "7dedb42beccef4517c74460b7a12118b1a9906ab1afa4b7c776c751287920b55",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "61fba18734ed6faf5f9c5e58d5f8d2ec45e59c94950463de25078f7f912ccd7a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d512073293a72c4e19382f3e673f46dde4fe94f89a6a4063698792eb27f18901",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "ad011f33d5192f2caece60a86977778e87f51172153b5700a1789ecee2a79341",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "550c02d7be849dd2229b5e9e21c00d95a6ec4e5c2896b7c28352b1de8f28d3ec",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "cf390a7965adad25f765d3efadcea25933e9951ed84efc1661048fd627bbf65a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "d359f9a6d128b82c33825a499e12c77472471dca56fdc66c7755ba98f79f706d",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "4bb6a02d8c6a8d26731a06bfcad27fd2537dcb8f4b59c9bd996eadadf064b2a5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "375b0627da661a4d927e47e7802c6dfe7f94737eb4d8192d79ac74a5af2ad8a8",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "22f944ba3f45aff05d8daa5a575bd0e712e5cdcf5d8aac055a28281cb862d127",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d77e64b14795cb8efa7db0f27e44bd5686be89dca89f34cbcae68c609905a106",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "66b8f6943a08208adda8303bbea637f84e33a9f1e64e4d35e450ea85c9da813c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "e7d319df156c5c8d1e20d789703279935222ea00de152dae42caeda889045ad7",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "eea754283b3e4b8670169911ae4efc55b213e4135813fcdbe7d54e92ae4c0525",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_f9bb3a366125",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "ad011f33d5192f2caece60a86977778e87f51172153b5700a1789ecee2a79341",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "9aa6f403e7a0e129c64e14b408031cc5dbec27c95f9598b027bf0ca5ccc64677",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "5cb9c86c0ed58eec6ffbc720ec19ab1159c92530630c5ef1f10f2ee7b3dea0db",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "8cb00bc8c94d411a58f4e6d673a9d306d121af7e60bcc704b29b96b70da62f35",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "07d49dff6120d3b5dc89fb8e0b3db1bcd321edbe732efdfaedc93e8e259ae201",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "07d49dff6120d3b5dc89fb8e0b3db1bcd321edbe732efdfaedc93e8e259ae201",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "1e93dedb440f15f270638e15658feb962b239f74836d2885e07a35cc331f580a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "0410bd622e1a4c67dd068de4a67c221ee55da6869d4ebb7b4796e1db438f20ae",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "2e338c2d24db2fa3815c11eb958780a2268a537f73345c8a8776322a2f13280d",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "81f234e7538e47d2a0ef04b9cac3d3523518dbafdc08eccde6bb6eeab57a1174",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "61e5400485a1e06c9fc531233d4060ec7fe76dde66e8abf128e1535720c7136d",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "446e373acec66e07b8dfa596e9e4d273102d2ddcbb18916102d45989c2dfc0f9",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "eea754283b3e4b8670169911ae4efc55b213e4135813fcdbe7d54e92ae4c0525",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "e6c0eb3d7ea644807f48190e9a53d98979e2419e78b2f45e1f808e9d5c85bc62",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d1e3f7eef8e5ea36241c26891a22e61540d5f2c3e9681ff6a160a0bf7c191d99",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "be272f0d1091b8716b8f1e5f081a7004551e79acf5fc539786be1f7072a86c48",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "b8a53a69742d3ee7c8a0dfccb54d546906232c7d98f4475b4c193d5b4c50b55b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "ee8744fb73b90f4b575079b5ab21c2d499635a3489830fd3d34dfbc059f3042c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "cff42f811021fbad0d0ccb9d0caf2415e41c18758c01dc7cdf26a5c038a9fa14",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "607232ab0e4f276d90f49905c630dadcd28c6fe239895aafb16a2c7fd7bb11fd",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "fdeec3c923056fa81b6672062e4bb6c1dfe3ce2a7576cacc3d2d3fa44a6ecea4",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "5636b060801e0a7515aac705654fe07c337009319febfafb20b81d25c40ae3a2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "b83d1d0421e3a45a41605374b8a00ccc335dc5f72a0c0c7dafa8d336f0ca5d65",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "8cb00bc8c94d411a58f4e6d673a9d306d121af7e60bcc704b29b96b70da62f35",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "25a6bb8ce67395e5eda0117e53fb9cb790c2c22fa9fafbfeaff0e906bb471799",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "2264daae4eae02dbe5826ffe9cc1a73fd7431a646291bff4ec71525180624fe3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "b9e631cf3ccd7d7d3ba1769c3a870111d81afc5f0625ef672228f9fc79a4be8b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "90afd4bb8ab08a7bc3e5e0f003552138d482d545e702ba073475e0f9f18fb9b6",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "75bedc489d9ad89e37a9a1dee541f4a844209f0fcdfde27a881d175abd93945c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "f223dcca4e7e66eefce4e86b8612badf2cc733ef99f401614f5b5cd1f287ffff",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "70a8102151a46457f253ecc6ab22634b2803b223c8c05d7913c3da1104632861",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "e2181aaef51c6bde0e77c247a2b63b0b62b9b57921df473b1a114d9c5c8de329",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "b83d1d0421e3a45a41605374b8a00ccc335dc5f72a0c0c7dafa8d336f0ca5d65",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "e5639a46c61b212e40865b33c49331dcb337bde1ca75814ea391cfdfa046d166",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "b6c7c9dc7cc4fed9e1d74b86a7ce9461d1ea0ac61b5ddf8104d754f8a7db6640",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_310d01c888d5",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "bd3b144c1dec91eba64509db3e8ea44922d26b7d3b1cc541a2f745680deabd1e",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_43de48e22e9b",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "07bf49725607ba08382d6b657749578690021e1406eb00b9791565551add0593",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "4262945821aa481639fe31bc74ba8c6e30d725d7fa074d005607ab55ed21b252",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "1966cc978c0ab7c39ba620b0b8ad3c1e079027373c6974f2ee5eb385b60f2097",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "c42a19729e84f5c8c94eb3c73cf0c7eed108a0665852ee52500b49414810b8d9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "550c02d7be849dd2229b5e9e21c00d95a6ec4e5c2896b7c28352b1de8f28d3ec",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "1966cc978c0ab7c39ba620b0b8ad3c1e079027373c6974f2ee5eb385b60f2097",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "2e338c2d24db2fa3815c11eb958780a2268a537f73345c8a8776322a2f13280d",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "db82d0f485c8bd643e1f5e876b6e0d1186b078e6721b7c0243e10098b486d48a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "1ea1011d3512d641db595d03f6f7607bd4684288569141799cf50161ccbd0a19",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "0f851989ea4bae2444c7d1c4add84b969a4f119b122dccddca4a4c0862ff070c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "cf390a7965adad25f765d3efadcea25933e9951ed84efc1661048fd627bbf65a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0044b0a19b5c",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "c42a19729e84f5c8c94eb3c73cf0c7eed108a0665852ee52500b49414810b8d9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d784c7ea513c853e533502c5d6e7524c11446c7a84ffcc95d4ac07f0329ec929",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "b750fa89dac9552579513011511bd8dba50226908ed730c52edc45058bd35bd5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_1c79d67c82d9",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "3746415f8b20eab7ac2a27871265fecacb65ce95c551daccdca4a9f35a318d79",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "1ea1011d3512d641db595d03f6f7607bd4684288569141799cf50161ccbd0a19",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "2c650e6358b891d674a27ec37ead8c6cf9bb8db6bf7f12288f0aa948fdaa5e5c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "62e72fa507f79333453ca90f2213adfcd9b7749c3706b460af61bc57dedb26c3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "70a8102151a46457f253ecc6ab22634b2803b223c8c05d7913c3da1104632861",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_30f3b50f5a3c",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "2f5456a03095c996a28249e486f5e588fe6e22bcbfa8e72a4b0df17f5d955eee",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "ed021eb7371c85ecee700016fcb8df678d7b504f4f430dcca905142d9a688c03",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "02384758ebf2b7a15463dabd5601ae5f14a9fbcfdbd7768f6738a9bf6f0ecb8c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "4cf997d90e9546f59c3027ff614b03127b2ef1c3af710a09ba5fa4d1a380eaea",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "e21db80849e7e465897e15061ed1c9a5e9413157de62f3ac4683e5d30100687a",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "dd1ccf22c5756287d487820793cb79c14dcd3ca6d71d59c1cfe20c8ceffabcb5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_bcbc4028915f",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "576b81f81f858a0811a7ebd05da295ef5ec54ca65df151debbf84a85e4892c6f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ca07848f62bc",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "20867c37909b022b6a19dc36858d4951db36e1b5528d3f55beb9b9e723cc26df",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "65781b94ff1c5cca526c7818da0d272962727bd33f9a17c2dce970e3d35e8387",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "00657364c4fa698a05effb6f90d2e3880f24ba1b780a52906bcd9c10f998fe03",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_bfd138bbed66",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "731224357d1e01746689f4693fa1c50227603e7396ed20eec2ab7e7932b391ee",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "085e2364aead4adfac1573ce5fb76d1fd5a9ced7c0930a6880bb50aeda53ecb9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_9824a055c2f4",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "b6c7c9dc7cc4fed9e1d74b86a7ce9461d1ea0ac61b5ddf8104d754f8a7db6640",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "9657d1599a46dc2879ec90ae1ff34ffa4f5226efaefa00e612479ae52ae00111",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "396d42dc234a812c90d72b10ae3bcfc3367de3135ae51c238c50ae61bcf474a7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "00b926465f0105654c4f68916cee27cca7206f29549745268173441b7e387669",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "1f034419e55d410e5852c70b49213e143b8c0fd45f35b696d582262d6936f926",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "affc64e1795c5da380b251a572fd99bd8e2dbbc94607aaac7d5cf53c9c820918",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "fdeec3c923056fa81b6672062e4bb6c1dfe3ce2a7576cacc3d2d3fa44a6ecea4",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "b8a53a69742d3ee7c8a0dfccb54d546906232c7d98f4475b4c193d5b4c50b55b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_2f9753758713",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "446e373acec66e07b8dfa596e9e4d273102d2ddcbb18916102d45989c2dfc0f9",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b1b330a0dbf1",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "2264daae4eae02dbe5826ffe9cc1a73fd7431a646291bff4ec71525180624fe3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "66d0f2005c5880b9cbb0a1393f1482b01260bb18ff023cc296ee963d613de3be",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "167ce616174f94ae6fd56bcf61a2aa063f2deb9be94e3b16e1e91a338c32f38c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "0ffb1a3a11dfaaff089bb78840b846f65d84f56f4e86c7d48d10efd38ecc09e2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_eef31a8a5b85",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "9af3df96bd72f62f332fb0ab865c75f159d10a0ab87972a55e9f1653fe1d7cd9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_82092a8b986c",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "745592b6f214245ceffb38365c8446a800578795c4a1da536b40fd27a1830d46",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "a55b3a285cd107e6633a3928dc4d7d447c123f8dc18b663ff1c6282ac34eddc4",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "85782d48329550bae0fd8edae785eceedaab6ed97f926fc85ddf6dbe9b07dfbb",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_9ea5dcf86d60",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "5c5a9a9588c42fc845cd94804e2b9dc67d81715ceb182d13ae4144c18901623f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "0d6efd9b371cb123c1d1653524159007f10902c00990f24e08bb9f729dee67b0",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "00b926465f0105654c4f68916cee27cca7206f29549745268173441b7e387669",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c6c5a3081aa3",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "e6c0eb3d7ea644807f48190e9a53d98979e2419e78b2f45e1f808e9d5c85bc62",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_8bd3dfa3f4d6",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d0aa8bb56cd53d6e15a029d8d2a7d6270426956fa0562d318b6cdf05a8006324",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "e7ecace28237ac0ac3c2f0034cda6682993f158c53983ee040904f5b5c3b59a7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_4211c199b41d",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "270bcdbb8998accdd9b606f49cb2ce2503904010aeaea9f57bb28199f4837cd7",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "68c06b382972f72258d20712dff013c6713f63a5ea42d7294c96c3a7d6c13c05",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fc11af998825",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "68c06b382972f72258d20712dff013c6713f63a5ea42d7294c96c3a7d6c13c05",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_2e940c143aae",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "1ae5dbadf165ff966819e29a4399e97e0cf7049a6fa356c9f85ac825f93df270",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "da5dfb799cec61a828a72a416a30ebd44a7f37373489963e6469c7fdaa67e3f2",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_e3ebb27a9a6e",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "66d0f2005c5880b9cbb0a1393f1482b01260bb18ff023cc296ee963d613de3be",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5cf412c5ef4",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "e21db80849e7e465897e15061ed1c9a5e9413157de62f3ac4683e5d30100687a",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_4fb0897e8a13",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "b9e631cf3ccd7d7d3ba1769c3a870111d81afc5f0625ef672228f9fc79a4be8b",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c0e7f485e3f5",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "a93db5b4a4315f8e5dc76afbbea16abb804baa3c6c376e922a1741423b960e2e",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "74bea05fd45b36d53111bb5be481f48f26e790878c06a2bab5621a3dbef9208f",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_d7cbe0275418",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "61e5400485a1e06c9fc531233d4060ec7fe76dde66e8abf128e1535720c7136d",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_d45fb8d652cc",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "02384758ebf2b7a15463dabd5601ae5f14a9fbcfdbd7768f6738a9bf6f0ecb8c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e5c49937e520",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "cc5aae48568aeefc42752121e3525772825ee1832f69d38234c3bd88461b8b34",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_1bfad12ab2d6",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "da5dfb799cec61a828a72a416a30ebd44a7f37373489963e6469c7fdaa67e3f2",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_cb96a389989c",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "24115c44902bbe5d29da8fac08e7629f3551b3f17aeb55b54970815695d25635",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "76fb7a17efe98ee6d3410d5e149cf66a634e6936154540293772d231be2421fe",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d1e3f7eef8e5ea36241c26891a22e61540d5f2c3e9681ff6a160a0bf7c191d99",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_a7d8d3db2f2f",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "affc64e1795c5da380b251a572fd99bd8e2dbbc94607aaac7d5cf53c9c820918",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_57509b214bc3",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "2a90e796e83275d7168f0b87018641d6e28bc3c4597f8a72f4abaa1b46acaa15",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c160436041ff",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "4bb6a02d8c6a8d26731a06bfcad27fd2537dcb8f4b59c9bd996eadadf064b2a5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_8b2665134ba3",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "2f295132f9c344ff0b11ddbd023e982bc627859ba6ab18c0cc4a32e6e10ae983",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_dfb9c20bf676",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "75bedc489d9ad89e37a9a1dee541f4a844209f0fcdfde27a881d175abd93945c",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "5636b060801e0a7515aac705654fe07c337009319febfafb20b81d25c40ae3a2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_aac1f66447a8",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "7f14962dae37ce961a67f89dc3bf971b412a4e00847eed96784baf1fbf0e5b10",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_7c073125bc4e",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "45d3a47391bef1a91302a30e6dfe245d6f90b57fbb75c9b646df3e40e746ba32",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "150282e5bca783c13a47f43d5bc8db9d053f6b0cc994848da345616dece7ffca",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0fbcd72914b0",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "a55b3a285cd107e6633a3928dc4d7d447c123f8dc18b663ff1c6282ac34eddc4",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "db82d0f485c8bd643e1f5e876b6e0d1186b078e6721b7c0243e10098b486d48a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f6f0fc51c915",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "167ce616174f94ae6fd56bcf61a2aa063f2deb9be94e3b16e1e91a338c32f38c",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "93bd1e33641953f774614b99eb1b98ee70a9e09f90d58fe8d4cdb8ec0eb3f11a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "4cd911f0e97ceaf13ae3f017c5ace6660e0475b446e9594bf4c79a85ef1b7f6f",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6c27b95c4cb9",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "607232ab0e4f276d90f49905c630dadcd28c6fe239895aafb16a2c7fd7bb11fd",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_6d0566cf7366",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "e7d319df156c5c8d1e20d789703279935222ea00de152dae42caeda889045ad7",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "f46752468968c858890d7231db2d30c5ea1ad694411143e99bca03fd3c24bd65",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_9312b8bee279",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "0410bd622e1a4c67dd068de4a67c221ee55da6869d4ebb7b4796e1db438f20ae",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "0752edb703c4182b3de8924cd8c01e891bdcc7ce27acb4c5fb14bc5b0b662bc8",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "4262945821aa481639fe31bc74ba8c6e30d725d7fa074d005607ab55ed21b252",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e93e3a94e07f",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "13df8e64a3facf00d57c66805a1195ad0e1b94567ebb7851ce789bf13d22cfb2",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ca3ae0e84d6e",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "57ca17e7a7a59ed56393ac265171bfab80ab3017e73077d2f918d1cfd7dcb297",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_300b7737865a",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "eafc23a466886973b84e3d711516da0535ef58b91bb8509e7428b41f142023f6",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_f830e299d887",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "5cb9c86c0ed58eec6ffbc720ec19ab1159c92530630c5ef1f10f2ee7b3dea0db",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "f558c7fcc7fb636e88181fde6d8cfb86c90d1c2715256334f35d439eca18deb3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_e5594023da49",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "6d5c61421cc8abe685515caa8df376e94fd86d5ab124dff767b17143ac388bcb",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_7f816e62b6c3",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "085e2364aead4adfac1573ce5fb76d1fd5a9ced7c0930a6880bb50aeda53ecb9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "dd1ccf22c5756287d487820793cb79c14dcd3ca6d71d59c1cfe20c8ceffabcb5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_b431a5ed1f36",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "9657d1599a46dc2879ec90ae1ff34ffa4f5226efaefa00e612479ae52ae00111",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "ebed22fb1ce0d6f19f37c4defa37bc67ca36683d24177b48c1acd2e43b77ec67",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0deb5cc42344",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "f216256494123e8fa1d5e782d0fa4043b70257d7e3d658ea14a97ab69cd676c5",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_05b245909c54",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "0752edb703c4182b3de8924cd8c01e891bdcc7ce27acb4c5fb14bc5b0b662bc8",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_308e1a1a438a",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "396d42dc234a812c90d72b10ae3bcfc3367de3135ae51c238c50ae61bcf474a7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_e79037ea154f",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "93bd1e33641953f774614b99eb1b98ee70a9e09f90d58fe8d4cdb8ec0eb3f11a",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_c6821c6bdccc",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "f46752468968c858890d7231db2d30c5ea1ad694411143e99bca03fd3c24bd65",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "dac4daa6a42fb5396949f77bbc708eef9b5e59b79d70f5873c0d913b7117d1c9",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_a5dcb5a03aed",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "4cf997d90e9546f59c3027ff614b03127b2ef1c3af710a09ba5fa4d1a380eaea",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_7f049a4d2627",
+    "image": "overlay",
+    "prompt": "explained",
+    "sha256": "76fb7a17efe98ee6d3410d5e149cf66a634e6936154540293772d231be2421fe",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_15770591d3a7",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "e7ecace28237ac0ac3c2f0034cda6682993f158c53983ee040904f5b5c3b59a7",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "bbd12fed0070970acbeb9ef0ddfd218f273b494f6ed7755466eef05dd7a97cf0",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "ebed22fb1ce0d6f19f37c4defa37bc67ca36683d24177b48c1acd2e43b77ec67",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_ac6bcf5c78bf",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "d28a2734e517742c97067b22a94f3c589afcf627b79d48a06d38fc1b2aed751a",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_fdd5821344cf",
+    "image": "overlay",
+    "prompt": "rule",
+    "sha256": "be272f0d1091b8716b8f1e5f081a7004551e79acf5fc539786be1f7072a86c48",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_0122912879d0",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "d5e2a40634b70692b7cc8ad58ae5b1010d012a4b388fb00d108214f786f90412",
+    "mask_pixels": 65178
+  },
+  {
+    "sample": "smp_fea946f88127",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "ef5cff8b10ac4db2fb57b97e30655ced97bfc45a820fd2d76f8d95c905460bc3",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_96f169d35576",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "1a873ef181e6e077af85e6ee3477400a209f3ca44e645127a173d2053b0fffdf",
+    "mask_pixels": 65177
+  },
+  {
+    "sample": "smp_0d085057bf1a",
+    "image": "original",
+    "prompt": "explained",
+    "sha256": "22f944ba3f45aff05d8daa5a575bd0e712e5cdcf5d8aac055a28281cb862d127",
+    "mask_pixels": 65179
+  },
+  {
+    "sample": "smp_eba9b53a3f14",
+    "image": "original",
+    "prompt": "rule",
+    "sha256": "ba4059a5dd228680719f415f385ffd261d83754d427f40daf73d6b5e1e19c05b",
+    "mask_pixels": 65179
+  }
+]

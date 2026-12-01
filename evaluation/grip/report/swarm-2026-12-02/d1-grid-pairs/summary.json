@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "four/mixed": {
+      "neither_order": 32,
+      "pairs": 32
+    },
+    "relative/mixed": {
+      "one_order": 16,
+      "pairs": 32,
+      "neither_order": 7,
+      "both_orders": 9
+    },
+    "four/neither": {
+      "both_orders": 14,
+      "pairs": 16,
+      "one_order": 2
+    },
+    "four/both": {
+      "neither_order": 16,
+      "pairs": 16
+    }
+  },
+  "choices": {
+    "four/mixed": {
+      "neither": 64
+    },
+    "relative/mixed": {
+      "first": 28,
+      "second": 36
+    },
+    "four/neither": {
+      "neither": 30,
+      "second": 2
+    },
+    "four/both": {
+      "neither": 32
+    }
+  },
+  "individual": {
+    "four/mixed": {
+      "questions": 64,
+      "correct": 0
+    },
+    "relative/mixed": {
+      "questions": 64,
+      "correct": 34
+    },
+    "four/neither": {
+      "questions": 32,
+      "correct": 30
+    },
+    "four/both": {
+      "questions": 32,
+      "correct": 0
+    }
+  },
+  "median_ms": 25.81155113875866,
+  "valid": 192
+}

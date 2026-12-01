@@ -1,0 +1,49 @@
+{
+  "groups": 16,
+  "cells": {
+    "(-22, 5)": {
+      "physical_success": 16,
+      "accepted_success": 16,
+      "accepted_failure": 0
+    },
+    "(-22, -6)": {
+      "physical_success": 16,
+      "accepted_success": 12,
+      "accepted_failure": 0
+    },
+    "(-34, 5)": {
+      "physical_success": 0,
+      "accepted_success": 0,
+      "accepted_failure": 15
+    },
+    "(-34, -6)": {
+      "physical_success": 0,
+      "accepted_success": 0,
+      "accepted_failure": 12
+    }
+  },
+  "contrasts": {
+    "front_at_5": {
+      "win": 9,
+      "loss": 3,
+      "tie": 4
+    },
+    "front_at_minus6": {
+      "win": 7,
+      "tie": 2,
+      "loss": 7
+    },
+    "height_at_minus22": {
+      "same_label": 16
+    },
+    "height_at_minus34": {
+      "same_label": 16
+    },
+    "old_diagonal": {
+      "win": 14,
+      "loss": 2
+    }
+  },
+  "top_success": 11.5,
+  "uniform_expected_success": 8.0
+}

@@ -1,0 +1,117 @@
+{
+  "completed": 320,
+  "choices": {
+    "four": {
+      "neither": 160
+    },
+    "relative": {
+      "second": 70,
+      "first": 10
+    },
+    "single": {
+      "failure": 80
+    }
+  },
+  "single_confusion": {
+    "failure": {
+      "failure": 40
+    },
+    "success": {
+      "failure": 40
+    }
+  },
+  "both_orders": {
+    "four": {
+      "all": {
+        "both": 0,
+        "both_total": 20,
+        "both_individual_correct": 0,
+        "mixed": 0,
+        "mixed_total": 40,
+        "mixed_individual_correct": 0,
+        "neither": 20,
+        "neither_total": 20,
+        "neither_individual_correct": 40
+      },
+      "pilot_short_near_miss": {
+        "both": 0,
+        "both_total": 15,
+        "both_individual_correct": 0,
+        "mixed": 0,
+        "mixed_total": 30,
+        "mixed_individual_correct": 0,
+        "neither": 15,
+        "neither_total": 15,
+        "neither_individual_correct": 30
+      },
+      "pilot_high_near_miss": {
+        "mixed": 0,
+        "mixed_total": 10,
+        "mixed_individual_correct": 0,
+        "both": 0,
+        "both_total": 5,
+        "both_individual_correct": 0,
+        "neither": 5,
+        "neither_total": 5,
+        "neither_individual_correct": 10
+      }
+    },
+    "composed_single": {
+      "all": {
+        "both": 0,
+        "both_total": 20,
+        "both_individual_correct": 0,
+        "mixed": 0,
+        "mixed_total": 40,
+        "mixed_individual_correct": 0,
+        "neither": 20,
+        "neither_total": 20,
+        "neither_individual_correct": 40
+      },
+      "pilot_short_near_miss": {
+        "both": 0,
+        "both_total": 15,
+        "both_individual_correct": 0,
+        "mixed": 0,
+        "mixed_total": 30,
+        "mixed_individual_correct": 0,
+        "neither": 15,
+        "neither_total": 15,
+        "neither_individual_correct": 30
+      },
+      "pilot_high_near_miss": {
+        "mixed": 0,
+        "mixed_total": 10,
+        "mixed_individual_correct": 0,
+        "both": 0,
+        "both_total": 5,
+        "both_individual_correct": 0,
+        "neither": 5,
+        "neither_total": 5,
+        "neither_individual_correct": 10
+      }
+    },
+    "relative": {
+      "all": {
+        "mixed": 10,
+        "mixed_total": 40,
+        "mixed_individual_correct": 50
+      },
+      "pilot_high_near_miss": {
+        "mixed": 10,
+        "mixed_total": 10,
+        "mixed_individual_correct": 20
+      },
+      "pilot_short_near_miss": {
+        "mixed": 0,
+        "mixed_total": 30,
+        "mixed_individual_correct": 30
+      }
+    }
+  },
+  "median_ms": {
+    "four": 25.771723594516516,
+    "relative": 25.458585936576128,
+    "single": 18.177245743572712
+  }
+}
