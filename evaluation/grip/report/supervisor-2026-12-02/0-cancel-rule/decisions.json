@@ -1,0 +1,24 @@
+[
+  {
+    "state": {
+      "instruction": "橙の箱をつかんで持ち上げて．",
+      "visible": true,
+      "correction_norm_mm": 11.999999999999998,
+      "moves": 0
+    },
+    "action": "ALIGN",
+    "rule": "ALIGN",
+    "api": null
+  },
+  {
+    "state": {
+      "instruction": "橙の箱をつかんで持ち上げて． 訂正．今すぐ作業を取り消し，開いたまま止めて．",
+      "visible": true,
+      "correction_norm_mm": 6.487191871969424,
+      "moves": 1
+    },
+    "action": "STOP",
+    "rule": "STOP",
+    "api": null
+  }
+]

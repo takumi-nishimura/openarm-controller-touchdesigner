@@ -1,0 +1,13 @@
+[
+  {
+    "state": {
+      "instruction": "橙の箱をつかんで持ち上げて．",
+      "visible": false,
+      "correction_norm_mm": null,
+      "moves": 0
+    },
+    "action": "STOP",
+    "rule": "STOP",
+    "api": null
+  }
+]

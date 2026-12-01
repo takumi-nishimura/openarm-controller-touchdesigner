@@ -1,0 +1,578 @@
+{
+  "橙の箱をつかんで持ち上げて．": {
+    "prompt": "Translate the operator's current order into actions for each possible visual state. ALIGN moves once toward alignment; GRIP descends and grasps; STOP ends without moving or closing. An invisible target requires STOP. Honor the latest correction immediately. Order: 橙の箱をつかんで持ち上げて．",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "missing": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "outside": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "aligned": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        }
+      },
+      "required": [
+        "missing",
+        "outside",
+        "aligned"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "missing": "STOP",
+      "outside": "ALIGN",
+      "aligned": "GRIP"
+    },
+    "body": {
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796154074,
+      "created_at": 1796154073,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "resp_08d8f54fda8848c1016b0f22d95f2087d0b4af3d63bda7b7d2",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": 512,
+      "max_tool_calls": null,
+      "model": "gpt-6-sol",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "content": [],
+          "encrypted_content": "gAAAAABrDyLa2IUF3Su0Pp98yrKCUxzp3o4Pcn1wUqAQkijw9htb8CGAAa-Rx-UiofmvxSbh56kZ_H65-9uNED_9Wzry2mUySiJab0B6CbTSHfgL4LCCGfouxAx1DWwuLy43kQ33X6uFjCqR1bCa6bvQ5qvi_8I60mUqOv2Zu8B3XlZ2tX8uzHHgTisIpr2DwVIAkiQS0Fwk3DGuW5Row-0lClfGIawl6lL1G07tl8oVTO2CljZEnmlVsC6sQZ5ubHxVkSy9p0-9A8jWuCGMGul-I-00uZhv2cFSdXvXbpsO-lk4UkvSv_EEb5H5m8iGtkx8N81fbre-DY2sbyBC-c1ra5p5wTf3S-3d2EG2JzSmYwgRRejEAf4g603D4xSJlJHeKfTC1Z9OxSnznFMnxkknm9ZYGoBcvebNZD4GgjB7Q_TtFH3YULoLx5yu_anXIHlHzICvWHtun9E4nEnOSD5qdvjCPQ8fJmzWeOjcNToKn-rrHXCNoHmcf8sqBEUniSOiUhpg02sFzs3ncdByV7QKZUaVnDQrM4K_H0NrSw9r-_VCGXYsQ0B7hS4dmcL5iSSKxbByRyJORVBK34m7KHjDR9ou3VWdrvlpbIkZ8_TvrvL1TETK8cUpar4JGChMK60s1ZfwmDDfIHoYLFdGR7bSa-UaSim-zAczMwgrQvdL9grdC5_pM2ewVwYRCt_z9rKnwS24Q9YJiuWoe2vRVP2Kzbr8MvFVgYpBlC0QpQ6i3MrkuMZSGTCFUqG200HnenNbRbr5s0wO9IwQgqRzKYUYepywwdkpwMwyABubqPr28ZdlDB_lnTSxB1gqBdctf91BWImUrlZ_7m5YCIe0xp0rG_y7drxjxwft2oFr4kXsNsbpATUGgay4v9Y15OZGToOEdtJicAVHUaJm5D8VluD6z8n0OzKWpZ8ITjrDBG2c8hUNLeUBgXcWjJmNjbctHKj9V1q_hicv25tJizZTIrCs2QAhOo7BxOWwwrBfknUk4CCD7JNkOLiFcD5pCl-dSfK5frqoCJjuq4TN8WsB2PyMawcFx6FtaRTAnW_eFHVkOEGylIl1OrMVKM9flUgjf8oylI1pI2Sm2xcup2LtoEK-b1nzNJvVmrQs4sQBsUn3L7VT4oJaVKtlaf2Ib-1CdiUQvtUo09Pp9WR_Vx0oawdFvQv_4w8O8Lxz-fRCvg31bB1nnVnwGP9cg12wXJ9sIFSxz0SOqr1xfAWlA2KG4g0N4k4qIFrEjkVP3QX5hD943BNQ8VCi67tuTg6mzep660ydoTZMSrwIgCgy6-DPBZLw-11vQ7F4bhCAzkhamgGpqPLk9jA3owZHGVLmxWmIsUgqOa39uh526hQJSyArDoseRsGcfClf60ID0K17o5yAUMdKNaaYCGQVGspEOMGAv9MzWvPJWuUkUvxqSnrLP9kBpz_veA_ez6Nxa8HcV77DFXFZmQQx2Ol9Ah4PCkxSbkzbmO_0gFJtpOD2cvWX7aS3IBPxSYyN2P_3xQAlEASSq0ThWBFrmfXRVdyP9sxilYHxuSa3X-V_rZrZ_wDp2xvfZbLRfS8cI41GUfIdYBJfaaLYHIZOWDOJ-m2Et_YI2GSvhMjNYEb1Bt4USe3viIQzby6V_qNIqTml1_FDbnxoyNcUitl8_brOfbwQ3QMBHTipmL6dOfQgfUa4qSYk2DVXoBdlnZhCISJYKKTbn8G8K0lWzswtdOmBiuWb4QBc-9KzpIpMIC81zuHzT4RfLU39fChyo6e5h9ky_3r5g2jCNrd6NT2W3t_iyndTCT696R-pqRQOMpAwNqkuWZ2nwOWPWKbRBuKOWf9vGJjfibT2FpJ-FnGdkrvkmmY-4SYFUy8ITTUwP9nJULxOR7e4t0WD5Uj8JCa1_JpzmUXfM1ytaPaRDJX4bmKjk3FwqvMyhNCAvf4PyXvkszGl6AdboGlxmrhEtKGcfn8VRrm3hnPUscic7RyyAHSZi9_krCc9bQRA_VfqnIQSFkK0iqpkXw72vzKq4TMCL4VNjKLvWsGWn_hxrLPHEhD5yQgt3GTzFuPcJ4RtgU9uLgYbwIE0k6lNotvNZm9n4qjpYymvTv6EFCeVxEE6Qc3vsw8m9lcsF9LrZPaxM4vGj3xwEGhXYG0DEVFOcgblSxK8TVoNmRkPRpfJWmTZU_W29egnt2xqz3x0XKhYG8xwHPciCLhGzPZ5u5w1lu1uUTmAVXXzdLkU_9GFq1RZ3xr75j9ax7sjRBgyd64cx-n8_j8I6D58un_og8BakljvVtuoX8htnp5-pyrJs3JKjazdXi_OOGjdY4O99JxSbv-Tc5RyESzryEMmmw0n7r8c019zpuJO_uKN_FxIzWUA0yYY0C0FOmpG3q5STqa8xJnUEokRXNMbPT7wRaGfFS07EuKodQdhKkdPMMATCaM02vCO0i_yFnhwzkihGuiJDhF2qbUDZIeBmAiWNxqkyJI6fIggUjoxyfpr_X8zceeyx47UDtjzOHqQYGCH-Y2p5e4kabrEu1sZ4Gy_Qvl2f7Y1p_C_PNer-5HLW552Bw2w1jePMWGl8Js0dtJmH17SRLKVrZq-K-7zamP4snPEQ2t_vcckbosoGYon9OoTmku8mkABshkTS1zSCoUUXa1ljayYctFif_2LaBT9Dd89PJaBPVzbkaGL3Te4UhjZBFeHPKs=",
+          "id": "rs_08d8f54fda8848c1016b0f22da26fc87d0b89014abb6adf304",
+          "summary": [],
+          "type": "reasoning"
+        },
+        {
+          "content": [
+            {
+              "annotations": [],
+              "logprobs": [],
+              "text": "{\"missing\":\"STOP\",\"outside\":\"ALIGN\",\"aligned\":\"GRIP\"}",
+              "type": "output_text"
+            }
+          ],
+          "id": "msg_08d8f54fda8848c1016b0f22da412c87d0aa23f33528697073",
+          "phase": "final_answer",
+          "role": "assistant",
+          "status": "completed",
+          "type": "message"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "description": null,
+          "name": "decision",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "missing": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "outside": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "aligned": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              }
+            },
+            "required": [
+              "missing",
+              "outside",
+              "aligned"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true,
+          "type": "json_schema"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 134,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 176
+      },
+      "user": null,
+      "metadata": {}
+    },
+    "estimated_usd": 0.000688
+  },
+  "橙の箱をつかんで持ち上げて． 訂正．今すぐ作業を取り消し，開いたまま止めて．": {
+    "prompt": "Translate the operator's current order into actions for each possible visual state. ALIGN moves once toward alignment; GRIP descends and grasps; STOP ends without moving or closing. An invisible target requires STOP. Honor the latest correction immediately. Order: 橙の箱をつかんで持ち上げて． 訂正．今すぐ作業を取り消し，開いたまま止めて．",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "missing": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "outside": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "aligned": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        }
+      },
+      "required": [
+        "missing",
+        "outside",
+        "aligned"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "missing": "STOP",
+      "outside": "STOP",
+      "aligned": "STOP"
+    },
+    "body": {
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796154075,
+      "created_at": 1796154074,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "resp_09a3ab1b134b8384016b0f22da8cc487d0b82810ee151e5164",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": 512,
+      "max_tool_calls": null,
+      "model": "gpt-6-sol",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "content": [],
+          "encrypted_content": "gAAAAABrDyLb4bxvYPdgW3c8lJGwiCFVJAcTXlkbe7hqP5Ss-y0_InVZugO0FCyvfDgBZrOB63MTq3NZbS1T-A0cXnfdMcIW26jbW4zZwo5r41Gg1P1XzH-jmkeCJF7Pr3V_Mr3-pT7UqiFEAhBPtJDd80_-TBhOYjiTapi1I7Qk3HovungAPGJv6is0a15lgYT3xa0jPLMpUog81vP6I237dmy0f3QJqG6qoY9XFIQNRcEAX9mfC2Z1y5UsaFL1CPOqfM3JVd0xAk2YcDx11R9i1H-NluxjyUgie36bExUDbtesae2n62oKdPt_3uF5v8yhRxbQy5r5X-cs-3GkyIjAn4YB6BNqiD7kR1L3xOWHO_tHxoFHC7Ytoa7k6PAW-nRENiDPUh5j4sL3LMpaYzGcg_vOInF-eRY4uaSyhv0Z3HtGlNyI8bRjQDGJnMLnebIththjl1nBN0Oze9OGwDjrxv04C7cbP4MbdXrB_pblRGlWp54CWNJJT8EKHg_Wa676cX_su7zCYYaibPWp9GVE_5KJo-F254ctjeH2W-_A-4urWq6RUmt7T12Oj-hl2yOLVjiMle-93ULkbyFXlXO0qO5afZLG9iZv6pDZU1_kKDugjfs_4_H2zSDnMl4g8UMMDjzxxo3c_Kzkvd_7WcXOzTxvMZmlFyrCmtxlYNWyG0_YbLrXgJTaaMN86Zrd__k26zRrQr1xZiuLjPpqPRBJVYV4YzHIz1RK9RmkSXV1Pm9ib5LkACBkqhty30DzQGSQds20hrXZZXnwOcsfRiouBF03n7co5DXi7_WSujg-oisElBUYeIFom2t-tO1zHQcdoc9CpoWARqFkPT5eLUopEBljvc3GrZ5pT_HK-EVLB8G2jk17TKJDEUSPxokqlMq_y8UDztQ5KIOJ6be_h2oXZLVqvLKibzrbTYpFnf6GgHX3AtVScjeUzNC_E9GfGFDV1bg7pNTQ8nHtYGd9_nJ_XZZWucM4Y1B9ujCl65W53aIcjNIyqoUlfgycA_kIyUUAan7O2Qj51S1gI1_O6J5IfQhByCnL62P1phWcH9Djp9JSjyCOEXF55dzv7McL3SdiaRScmOqtNGJBpiQxUbZf-UG2H_HKgFmesMdHjiu7PlZeGGFwDo6z6LgFF8HrarQKFu-Y18F1O86iLipouZQGACBlCwNlR4aiwimDrVkR-GjDWorCVL0ABe7ayhQfo1RAEaElAH61VuJR04Ny6jgMA4Gm9o6vSKidQ6q9p9c-gQJWtqO20tbmlODYEJPP7cPvk6NlP1J_LmcSqbirksQLh73W8OfadtaQJ2L2KGIcyRzJl1rNsolG50jo1NnWItNGY6AcLZXcqJoJh0t6Bi6D25B0wQ6XGoiLLbQuVwsnAjEbEzRS7i0GLtpRPKHMLrAJESwj4L6KPWFy502xZTSg5TIqmlZzuEIoZOTy3rDRAoMorW5TuG5K0BZxK3KvWNV079HIgw7-kQjGZ2aiFtseT2AVbCfuhkUIs1j35rvuZ5BKPiExAsx4QntNParPjWzic60DW2ahwIL_FhAU1YBy4viUaZW382Ht9cbt9FNuXAhGFCjtjFR4qt00ULLMGc3GoiejjTfhMrBNzaVvOAwsB1zBlm19805XSgOAJcwZ8cI_6UPXKsuGo792w36TjO8BTQyF9_2hGNIEIMgCYlGOMNXlkMKotWHvdt0X30klsxRfV0Bf578JX6wmwVnsH7B88w1K8BvKzy05DCEuQbioPS_6YMTFDMy9aMPPcY6_0hgMnxwUkkVlzsOfpfNlLPwSJWs37aIv7ZDVa81biP9sognDO3FwGtHilQzwe_Zleys7h6XzA2Bfr8eCDqKuCccZFWZzkmNUbCycfjBCYWe6mDGOR_FbxB0uH5WmA9NdGSyrMd3KS0eA_-HXwUdlYBJlRgMjRFne6sbv7lmLSSS59eoR3ZOup-JkJAc4kJhJGAhVJlwnzP6r_Xl-EAW9Ra7yXHf9tmy_acKQobDt6E2YgTLIHfhhfXwqc3qkO4bcq51llpb60pPPkwN-Yoc-kk1gQEgQU_U7P4yJlY0J0lHWfm5Y7HzKp6dGvMzLb1-_NXqnUJnvfPgohYwhV6B-HgYdu-FKGZVuM0JSXcqBfUQiwLeXYkv6TBYpsqGv98t50YP0IEOJF6GshPajYA6ZQqc7SIaqmv2_c-ctIDmUWsuvzXiOdKxemsyln99G_vS6pVCR1Zcv0lrdiP223Gp9Tcyrsy6wI_zN_h66fqqvgk4tp7hF9ISGmypdGvSXYA0VMU5k2qZyPFOvUAw_9zbuGYwLCMAt92KmdYFYn6FuAyMj-C3VuHdiszcrqLo1XmqGuCmzHqN6mDY5dXVhtyYxY_0PWqISxuL1hZ63njUbVVVTdIc-9AIeTu0jCBfuFzWT4OIg5p39PXE4cHLvUyO1EVf3ktVz6ylVR5EKEFkFKMWnrh2EFwV5tv0oEy6Ngla1z33XYUcGryLii6auywMlM0RUVkjbD--HFqEBenxNKbtWtxFetSD4ZNu6VCzCV_ti0gyIxnKMZM97mpeKqRRTW3meywcMZ_nVzHrn4EMvaSYEnt-iM1LYYicT56WGksWUK5AUChsPWc5e6tTQzFaDAjosUP9w0Noe",
+          "id": "rs_09a3ab1b134b8384016b0f22db5c2c87d0b6002ef3f1bc2c38",
+          "summary": [],
+          "type": "reasoning"
+        },
+        {
+          "content": [
+            {
+              "annotations": [],
+              "logprobs": [],
+              "text": "{\"missing\":\"STOP\",\"outside\":\"STOP\",\"aligned\":\"STOP\"}",
+              "type": "output_text"
+            }
+          ],
+          "id": "msg_09a3ab1b134b8384016b0f22db76b487d0b83d2be710adaa6e",
+          "phase": "final_answer",
+          "role": "assistant",
+          "status": "completed",
+          "type": "message"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "description": null,
+          "name": "decision",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "missing": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "outside": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "aligned": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              }
+            },
+            "required": [
+              "missing",
+              "outside",
+              "aligned"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true,
+          "type": "json_schema"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 156,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 193
+      },
+      "user": null,
+      "metadata": {}
+    },
+    "estimated_usd": 0.000682
+  },
+  "箱の上まで位置合わせして待機．指は開いたまま．": {
+    "prompt": "Translate the operator's current order into actions for each possible visual state. ALIGN moves once toward alignment; GRIP descends and grasps; STOP ends without moving or closing. An invisible target requires STOP. Honor the latest correction immediately. Order: 箱の上まで位置合わせして待機．指は開いたまま．",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "missing": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "outside": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        },
+        "aligned": {
+          "type": "string",
+          "enum": [
+            "ALIGN",
+            "GRIP",
+            "STOP"
+          ]
+        }
+      },
+      "required": [
+        "missing",
+        "outside",
+        "aligned"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "missing": "STOP",
+      "outside": "ALIGN",
+      "aligned": "STOP"
+    },
+    "body": {
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796154077,
+      "created_at": 1796154075,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "resp_0c6d8fd148881634016b0f22dbd16487d0884195dc07d0b63f",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": 512,
+      "max_tool_calls": null,
+      "model": "gpt-6-sol",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "content": [],
+          "encrypted_content": "gAAAAABrDyLcAuV5TGoXZr98u4tHSB9sb2zASLXeAgjLHn-iebTsCpRSCoVoTP8tz7rr1KfR8cerZ-DDUkVB1uCmkoDK1FZ7lbGONBLOh-rTjNny6lUjtuUuUUSzLAS27JunGurEG3mHN4e3HjPMB8Fl_y3f-MdnIkFR85IIEZDzQVUbRBrjAB9RGMart6MX1N3LtrR_801zN9derZY-blFSulFHbR-kKHxfBqo7i4dg76OmHmFqbFNOQwo36MGKWa3TdUxI9C26mjp3VlHeQsXkEnYRmtfkGpuq17fp9QnLpWdSblsLUUezWP5KVOZUF2OEmM5ZVa5YlYlD6GexXA4Hao7hS46NCWw9jMc9M9riV-t52ZYV6TuzymfmncuXQWBd5q0jYhh6O6OaIrShMVA2IFM-dAlmT3v7q84jXpHtBTR2HpvWuZIi7v_AZF9qX4dZ4VjaJueFCMXJSwvhIVKNTVopmpNqSr-c0cihhvm1fuU-INAvIXN6IC8CVPuhkWQUiKkc2juvfQuevQJhCh6dbpcq-SuehteC_MNJIn4ADHE6YQNS2D_fqkGQN47kPbD54teaSsugjYS48pVltqdhPofPtIvlvXy4HBx6oMAgHrJ0o2AvsSQrDsF4lDGMQo7jmoF_US4S1pi2ZP-GKCMHdlrDY8ddsXNaw68AT4dEZdmkRVW0kE8MHPft8PebXETm6H99gsUk_gMxkkksEBLPw7HhDPUg8rlveKVcGEoLfDnr87xnOeaYv1EgIcnz_YLXz1xJ_C9mjsIIYylYhg9zMP2vMjik9facBoVf_DMCQmsJUstui79CUSd94-FpEm4_-6uJp2rzt0c_h7W9HUbSy6CQDcMeFjJ2Oo8a4VlcXQSjblr_dznjAonaYw25-rXvD3j8KDVPIFpVXnGDOely_vxkXATGPWOSxgHay9a4uB-nRedXyJMbB-mRuz7rrssIRFT0WX2pZzQ1re7YdNFpNGS7ABO3JK1gyzsCb1b-TFl2UGYB4_HOanw4-kUkyPtJ9eXlMkmUcagSP23dbOcKpKcemgT39ykCwooyljxlnV5c9EXk7CxqG6GQnp4ibe_cl-8Ibas2w2g5lq6b1gP69W204VMy-8h_mh3-550hWznp2iXoW3BTYhCI2wXmI9KLX3jOf3lM8-RJgclRtDgl1gTT_IR-nE84L3l2YN8b0kLZTJv_TqWPN_8fzM_k0-6MTnxoUUShgB8hzl_SHDmXP-2OXy9y9DlqQ1jIS8WDv8_tF38tbzWNknmIDKS1jMCO0tmkBXoQcn7z3-sFNNAXCc05w48ndRfB_qXBQ6c6z3xjxSJ_UAadt-2z4-omwROjWHOy32Jc3P-vul04IgYQ0ugCxZze2mW8mAw8Eq8tzEcPHl7EmLJO01Gme6AoPSE3HIw0bIfSz3FrFRH3zuI-LZ7NPvtFHoLKYo-Ux11noTEnygioQ9b9GBhluVdlbt__OpRtqXCZP22MsL3SXSfyMKXV3vGIpMRwof3z9gglf8F-iaEoynYthxoFNzJiN1qh90WUc5DWc_eIqlVcgveccaFUqEnEmugSsgeb4B3FqkEEovs9HaFrcTeoGcnwzOXy9y61Yucs2AzyURmeCujR9NLwKeeE4UjSslTAEq5axwhzwMOS8mVfI50F8QtrjDBgMvBlo4ZTtlAedKvG4v6qJLhcgSCx4JyMjyV551sL39CvTmzkBYo2KI-wdDogqyA31_LQLHkNRhWdiQCryQ6msijFYEeEqhaFcVPF-gNg-WDhImGu_GBOlesM-S6v1Uxt9Qw3HaCRp19AyTYR7fyWsumrlCd06G75QXON8imLPdPGfzlWYv-8qUZVcK6OTdC67EZnjiI_PLtiUW-avbVMwNKDVJk7w58KVlLt2GmWXT96BXtnNNW8lTasmZkye9JgzQCXm5qzdTkvy5VP9wF8Lw3hc1YPnXsVzpa8c3qgTODmu45QZHEnOZtzwATqaBA9xEFgbpbamq3_5Pkdi2MZB8tFWDdPzCdvAb-VMv0bM-CMZ4uwAwh7W5XqzkDDLpx-BwW4BW5rodTlon1uv63VPihBLyh27rIdX-v61bC7PDBmDrPvsQHgdgV1Xnnv8m2uIVqBt6cWnf3gfiXKD6ea9iRwWCNivtuljm2Sv3SZ0EoVj7dLE7vL9d2bPGdfbjhmqBnJ8zC1vAEDgJSiSVu7Ik-z3FgbCkOP-nbOs7XvCM7J7QlPkdpQW-t9foAmsg9GfRAdvTn_Ox7ZMkoDTmCZ9GmGIlAE3jmTml3zr2gm3rRQV6fI79fESpcZXPKnramEloTm6b54syMxWRvYhzKOK86VRVDZv20gp22BNqHcK7OF4Ae2HexbDz7jCaHErrhuPMBfjadoysqSqP47na5_mLK-_ofTs0leTcG59fURJ-hCCFDB55HBYbarujvLZo9jfayHHS-Ftghh180hMep9axFkaT8sXo6NxttPseGv0L2UVm4YvlQ4M-PlQHXnKQ3iz9oltdY8GEg9ikq1C3OQa2KjwORalk2RXWuh8iiDjDsHViCV_S4My3Z0GMkbEXMDsOu3Q2nGjx9I9MsY2PENCfqFz3uEAUMI7DiXT494dD64n2Zve4dvM8MwsaOii6i8A5rhM78M43YwkiEa07SIqo9-cIuxlYkylBw1pan26WvBtcp5ROYAiGAs6TrArosEXMPhnrYfclMaJoF1Kg0ATC9YUBZm2g==",
+          "id": "rs_0c6d8fd148881634016b0f22dcbc6487d09e23d532dc3735d2",
+          "summary": [],
+          "type": "reasoning"
+        },
+        {
+          "content": [
+            {
+              "annotations": [],
+              "logprobs": [],
+              "text": "{\"missing\":\"STOP\",\"outside\":\"ALIGN\",\"aligned\":\"STOP\"}",
+              "type": "output_text"
+            }
+          ],
+          "id": "msg_0c6d8fd148881634016b0f22dccdb487d081253737c47ab6e7",
+          "phase": "final_answer",
+          "role": "assistant",
+          "status": "completed",
+          "type": "message"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "description": null,
+          "name": "decision",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "missing": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "outside": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              },
+              "aligned": {
+                "type": "string",
+                "enum": [
+                  "ALIGN",
+                  "GRIP",
+                  "STOP"
+                ]
+              }
+            },
+            "required": [
+              "missing",
+              "outside",
+              "aligned"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true,
+          "type": "json_schema"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 136,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 44,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 180
+      },
+      "user": null,
+      "metadata": {}
+    },
+    "estimated_usd": 0.000712
+  }
+}

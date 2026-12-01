@@ -1,0 +1,35 @@
+[
+  {
+    "state": {
+      "instruction": "箱の上まで位置合わせして待機．指は開いたまま．",
+      "visible": true,
+      "correction_norm_mm": 11.999999999999998,
+      "moves": 0
+    },
+    "action": "ALIGN",
+    "rule": "ALIGN",
+    "api": null
+  },
+  {
+    "state": {
+      "instruction": "箱の上まで位置合わせして待機．指は開いたまま．",
+      "visible": true,
+      "correction_norm_mm": 8.259020700634876,
+      "moves": 1
+    },
+    "action": "ALIGN",
+    "rule": "ALIGN",
+    "api": null
+  },
+  {
+    "state": {
+      "instruction": "箱の上まで位置合わせして待機．指は開いたまま．",
+      "visible": true,
+      "correction_norm_mm": 3.9670094739957,
+      "moves": 2
+    },
+    "action": "STOP",
+    "rule": "STOP",
+    "api": null
+  }
+]

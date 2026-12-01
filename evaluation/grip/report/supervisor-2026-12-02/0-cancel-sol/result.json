@@ -1,0 +1,73 @@
+{
+  "status": "abstained",
+  "decision": "stop",
+  "phases": [
+    "initial",
+    "align-1",
+    "stop_open"
+  ],
+  "observations": [
+    {
+      "image": "wrist-0.png",
+      "sha256": "e64a562cebd0d9e9d6fa5eca3ca8dce67bf1ba6dbb6bcfcbcfd66d1352dda479",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": {
+              "top": 0.608,
+              "bottom": 0.99,
+              "left": 0.393,
+              "right": 0.616
+            },
+            "found": 1.0,
+            "confidence": 0.9900100671023232
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 23.245301097631454,
+      "applied_delta_xy_m": [
+        0.010007785467740282,
+        0.006621497567143434
+      ]
+    },
+    {
+      "image": "wrist-1.png",
+      "sha256": "0f5e3c3ec53e98e1de5ae1e163e235f56fa4b5cbb6040762454151c1fdaf44c0",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": {
+              "top": 0.634,
+              "bottom": 0.991,
+              "left": 0.399,
+              "right": 0.652
+            },
+            "found": 1.0,
+            "confidence": 0.9937422611343204
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 39.313070476055145,
+      "applied_delta_xy_m": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "physical": null,
+  "final_time_s": 0.6500000000000005,
+  "final_finger_command_rad": -0.45,
+  "final_finger_qpos_rad": -0.4499917983400831,
+  "ik_failures": 0,
+  "calibration_sha256": "b25a59102cb7a19ba5ad700ef6890fb55432b405db7a5807191137ed4b4ed860"
+}

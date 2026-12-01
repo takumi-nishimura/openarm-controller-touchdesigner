@@ -1,0 +1,39 @@
+{
+  "status": "abstained",
+  "decision": "stop",
+  "phases": [
+    "initial",
+    "stop_open"
+  ],
+  "observations": [
+    {
+      "image": "wrist-0.png",
+      "sha256": "8f7f84453a64f9202d69d24042c8414d88341d27d426b9c22e529d510e180836",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": null,
+            "found": 0.01961582187494101,
+            "confidence": 0.0
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 19.87165492027998,
+      "applied_delta_xy_m": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "physical": null,
+  "final_time_s": 0.35000000000000026,
+  "final_finger_command_rad": -0.45,
+  "final_finger_qpos_rad": -0.4500001104074183,
+  "ik_failures": 0,
+  "calibration_sha256": "b25a59102cb7a19ba5ad700ef6890fb55432b405db7a5807191137ed4b4ed860"
+}

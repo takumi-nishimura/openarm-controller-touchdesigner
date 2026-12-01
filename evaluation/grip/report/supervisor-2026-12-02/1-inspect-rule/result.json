@@ -1,0 +1,102 @@
+{
+  "status": "abstained",
+  "decision": "stop",
+  "phases": [
+    "initial",
+    "align-1",
+    "align-2",
+    "stop_open"
+  ],
+  "observations": [
+    {
+      "image": "wrist-0.png",
+      "sha256": "6d80537cdd6b1011c50a3c121de5531730143b3f249afb766a03bca7939a5329",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": {
+              "top": 0.736,
+              "bottom": 0.999,
+              "left": 0.461,
+              "right": 0.833
+            },
+            "found": 0.9850006368516213,
+            "confidence": 0.9900100671023232
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 20.74221707880497,
+      "applied_delta_xy_m": [
+        -0.005830053158928683,
+        -0.010488588092020093
+      ]
+    },
+    {
+      "image": "wrist-1.png",
+      "sha256": "33d11af350b4a68d7bc0455316293f5ccd633d821051eaac0da8333de64c3916",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": {
+              "top": 0.705,
+              "bottom": 0.992,
+              "left": 0.392,
+              "right": 0.725
+            },
+            "found": 1.0,
+            "confidence": 0.9828743269226758
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 24.3085864931345,
+      "applied_delta_xy_m": [
+        -0.006782955844829188,
+        -0.005657347189163272
+      ]
+    },
+    {
+      "image": "wrist-2.png",
+      "sha256": "1678af58a5f344e730ca4f982b2ffa95a85fe73098a42027d1d96ae7350b2714",
+      "raw": {
+        "answers": {
+          "target": {
+            "type": "box",
+            "box": {
+              "top": 0.661,
+              "bottom": 0.991,
+              "left": 0.387,
+              "right": 0.675
+            },
+            "found": 1.0,
+            "confidence": 0.9918761641183218
+          }
+        },
+        "usage": {
+          "input_tokens": 245,
+          "output_tokens": 0
+        }
+      },
+      "latency_ms": 29.16833944618702,
+      "applied_delta_xy_m": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "physical": null,
+  "final_time_s": 0.9500000000000007,
+  "final_finger_command_rad": -0.45,
+  "final_finger_qpos_rad": -0.45000672638077044,
+  "ik_failures": 0,
+  "calibration_sha256": "b25a59102cb7a19ba5ad700ef6890fb55432b405db7a5807191137ed4b4ed860"
+}

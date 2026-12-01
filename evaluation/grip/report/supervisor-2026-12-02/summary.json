@@ -1,0 +1,371 @@
+{
+  "cases": [
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "pick",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "pick",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "inspect",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "inspect",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "cancel",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "cancel",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "absent",
+      "method": "sol",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 0,
+      "offset": [
+        21,
+        13
+      ],
+      "task": "absent",
+      "method": "rule",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "pick",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "pick",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "inspect",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "inspect",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "cancel",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "cancel",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "absent",
+      "method": "sol",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "offset": [
+        -11,
+        -16
+      ],
+      "task": "absent",
+      "method": "rule",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "pick",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "pick",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "GRIP"
+      ],
+      "status": "held",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "inspect",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "inspect",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "cancel",
+      "method": "sol",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "cancel",
+      "method": "rule",
+      "actions": [
+        "ALIGN",
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "absent",
+      "method": "sol",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "offset": [
+        25,
+        -8
+      ],
+      "task": "absent",
+      "method": "rule",
+      "actions": [
+        "STOP"
+      ],
+      "status": "abstained",
+      "ok": true
+    }
+  ],
+  "cost": 0.015359999999999995
+}

@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "compiled_step_match": 27,
+    "calls": 27,
+    "rule_step_match": 27,
+    "compiled_trace_match": 12,
+    "sol_pick_ok": 3,
+    "rule_pick_ok": 3,
+    "sol_inspect_ok": 3,
+    "rule_inspect_ok": 3,
+    "sol_cancel_ok": 3,
+    "rule_cancel_ok": 3,
+    "sol_absent_ok": 3,
+    "rule_absent_ok": 3
+  },
+  "step_cost": 0.015359999999999995,
+  "compiled_cost": 0.002082
+}
