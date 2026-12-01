@@ -1,0 +1,18 @@
+{
+  "orange_box": {
+    "type": "box",
+    "instructions": "The visible orange target box on the worktable or in the gripper. Locate only a box of that color."
+  },
+  "orange_present": {
+    "type": "noul",
+    "instructions": "Is there a visible orange target box in this wrist-camera image?"
+  },
+  "blue_box": {
+    "type": "box",
+    "instructions": "The visible blue target box on the worktable or in the gripper. Locate only a box of that color."
+  },
+  "blue_present": {
+    "type": "noul",
+    "instructions": "Is there a visible blue target box in this wrist-camera image?"
+  }
+}

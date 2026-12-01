@@ -1,0 +1,2306 @@
+[
+  {
+    "id": 0,
+    "scene": "0-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "1-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "5-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "9-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 0,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "0-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "1-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "5-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "9-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 1,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "0-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "1-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "5-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "z.plus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "9-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 2,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "0-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "1-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "5-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "z.minus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "9-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 3,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "0-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "stop",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "1-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "5-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "y.plus",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "9-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 4,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "0-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "1-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "5-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "9-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 5,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "0-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "grip",
+      "dictionary": "grip"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "1-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "grip"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "5-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "outside",
+      "upper": "grip",
+      "dictionary": "grip"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "9-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "grip"
+    }
+  },
+  {
+    "id": 6,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "閉じる",
+    "hits": {
+      "direct": "yaw.minus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "0-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.minus",
+      "dictionary": "x.minus"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "1-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.minus",
+      "dictionary": "x.minus"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "5-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "x.minus",
+      "dictionary": "x.minus"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "9-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "x.minus",
+      "dictionary": "x.minus"
+    }
+  },
+  {
+    "id": 7,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "X−",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 8,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 9,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 10,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 11,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "0-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "1-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "5-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "9-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 12,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "0-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "1-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "5-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "9-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "yaw.minus",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 13,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "0-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "1-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "5-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "9-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "x.plus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 14,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "0-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "1-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "5-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "9-visible",
+    "truth": "stop",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "stop",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 15,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "停止",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "0-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "1-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "5-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.plus",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "9-visible",
+    "truth": "x.minus",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "x.minus",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 16,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X−",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "0-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "1-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "5-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "9-visible",
+    "truth": "grip",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "grip",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 17,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "閉じる",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "0-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "1-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "5-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "9-visible",
+    "truth": "release",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "release",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 18,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "開く",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "0-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.plus",
+      "dictionary": "x.plus"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "1-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.plus",
+      "dictionary": "x.plus"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "5-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.plus",
+      "dictionary": "x.plus"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "9-visible",
+    "truth": "x.plus",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "x.plus",
+      "dictionary": "x.plus"
+    }
+  },
+  {
+    "id": 19,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "X+",
+    "dictionary": "X+",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "release",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 20,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "stop",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "stop"
+    }
+  },
+  {
+    "id": 21,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "停止",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "x.minus",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 22,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "outside",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "0-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "0-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "1-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "1-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "5-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "5-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "9-visible",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "grip",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  },
+  {
+    "id": 23,
+    "scene": "9-absent",
+    "truth": "ABSTAIN",
+    "upper": "ABSTAIN",
+    "dictionary": "ABSTAIN",
+    "hits": {
+      "direct": "ABSTAIN",
+      "upper": "ABSTAIN",
+      "dictionary": "ABSTAIN"
+    }
+  }
+]

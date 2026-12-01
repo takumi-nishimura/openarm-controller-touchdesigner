@@ -1,0 +1,55 @@
+{
+  "cells": {
+    "positive": {
+      "n": 64,
+      "reported_box": 64,
+      "reported_present": 64,
+      "iou_pass": 64
+    },
+    "positive_rotation0": {
+      "n": 32,
+      "reported_box": 32,
+      "reported_present": 32,
+      "iou_pass": 32
+    },
+    "other_color": {
+      "n": 64,
+      "reported_box": 0,
+      "reported_present": 0
+    },
+    "other_color_rotation0": {
+      "n": 32,
+      "reported_box": 0,
+      "reported_present": 0
+    },
+    "blank": {
+      "n": 64,
+      "reported_box": 0,
+      "reported_present": 0
+    },
+    "blank_rotation0": {
+      "n": 32,
+      "reported_box": 0,
+      "reported_present": 0
+    },
+    "blank_rotation2": {
+      "n": 32,
+      "reported_box": 0,
+      "reported_present": 0
+    },
+    "positive_rotation2": {
+      "n": 32,
+      "reported_box": 32,
+      "reported_present": 32,
+      "iou_pass": 32
+    },
+    "other_color_rotation2": {
+      "n": 32,
+      "reported_box": 0,
+      "reported_present": 0
+    }
+  },
+  "median_iou": 0.9668382717308242,
+  "correct_both_orientations": 32,
+  "total_pairs": 32
+}

@@ -1,0 +1,1442 @@
+[
+  {
+    "scene": "1-blank",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "x.minus",
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "x.minus",
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "release",
+    "phrasing": "label",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "grip",
+    "phrasing": "label",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "y.plus",
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "stop",
+    "phrasing": "label",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "release",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "grip",
+    "phrasing": "label",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "pitch.plus",
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "stop",
+    "phrasing": "en",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "stop",
+    "phrasing": "label",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "grip",
+    "phrasing": "en",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "stop",
+    "phrasing": "en",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-blank",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "grip",
+    "phrasing": "en",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "grip",
+    "phrasing": "label",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "y.minus",
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "grip",
+    "phrasing": "en",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-absent",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-blank",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "stop",
+    "phrasing": "label",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "release",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "release",
+    "phrasing": "en",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-blank",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "release",
+    "phrasing": "en",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "x.minus",
+    "correct": false
+  },
+  {
+    "scene": "5-blank",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "grip",
+    "phrasing": "label",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "stop",
+    "phrasing": "en",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "stop",
+    "phrasing": "en",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "y.plus",
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "y.minus",
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "release",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "release",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-blank",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-blank",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-blank",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "release",
+    "phrasing": "label",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "release",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "y.minus",
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-visible",
+    "target": "release",
+    "phrasing": "en",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "release",
+    "phrasing": "label",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "0-absent",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "grip",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "9-absent",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-blank",
+    "target": "x.minus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "release",
+    "phrasing": "label",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "x.minus",
+    "correct": false
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "stop",
+    "phrasing": "ja",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "9-visible",
+    "target": "x.minus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.minus",
+    "correct": true
+  },
+  {
+    "scene": "9-absent",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-blank",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-visible",
+    "target": "release",
+    "phrasing": "en",
+    "null": false,
+    "hit": "release",
+    "correct": true
+  },
+  {
+    "scene": "1-absent",
+    "target": "grip",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "stop",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "release",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-absent",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "1-blank",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "5-absent",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "5-visible",
+    "target": "x.plus",
+    "phrasing": "label",
+    "null": false,
+    "hit": "x.plus",
+    "correct": true
+  },
+  {
+    "scene": "0-visible",
+    "target": "x.plus",
+    "phrasing": "en",
+    "null": false,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "stop",
+    "phrasing": "en",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "5-absent",
+    "target": "x.minus",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": true
+  },
+  {
+    "scene": "9-blank",
+    "target": "release",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "0-blank",
+    "target": "x.plus",
+    "phrasing": "ja",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "stop",
+    "phrasing": "label",
+    "null": false,
+    "hit": "stop",
+    "correct": true
+  },
+  {
+    "scene": "0-blank",
+    "target": "grip",
+    "phrasing": "label",
+    "null": true,
+    "hit": null,
+    "correct": false
+  },
+  {
+    "scene": "1-visible",
+    "target": "grip",
+    "phrasing": "en",
+    "null": false,
+    "hit": "grip",
+    "correct": true
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "direct_spheres_False": {
+    "leftmost": 16,
+    "near_True_n": 24,
+    "near_True_hit": 12,
+    "middle": 4,
+    "rightmost": 16,
+    "near_False_n": 24,
+    "near_False_hit": 24,
+    "three_correct": 4,
+    "images": 16
+  },
+  "sorted_spheres_False": {
+    "leftmost": 16,
+    "near_True_n": 24,
+    "near_True_hit": 24,
+    "middle": 16,
+    "rightmost": 16,
+    "near_False_n": 24,
+    "near_False_hit": 24,
+    "three_correct": 16,
+    "images": 16
+  },
+  "direct_spheres_True": {
+    "leftmost": 14,
+    "near_True_n": 24,
+    "near_True_hit": 10,
+    "middle": 4,
+    "rightmost": 16,
+    "near_False_n": 24,
+    "near_False_hit": 24,
+    "three_correct": 4,
+    "images": 16
+  },
+  "sorted_spheres_True": {
+    "leftmost": 11,
+    "near_True_n": 24,
+    "near_True_hit": 18,
+    "middle": 10,
+    "rightmost": 14,
+    "near_False_n": 24,
+    "near_False_hit": 17,
+    "three_correct": 9,
+    "images": 16
+  }
+}

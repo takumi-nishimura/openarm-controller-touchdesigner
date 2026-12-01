@@ -1,0 +1,39 @@
+{
+  "settings": {
+    "revision": "a6bce774e6dde338dcc3036ceb5d91f78bf4c19e",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "dtype": "bfloat16",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.19.0",
+    "flash_linear_attention": "0.4.2"
+  },
+  "questions": {
+    "red": {
+      "motion": {
+        "type": "choice",
+        "instructions": "These are two successive frames from a fixed camera. From the first image to the second image, in which direction on the screen did the red square move? Track only the red square.",
+        "criteria": {
+          "left": "Moved left.",
+          "right": "Moved right.",
+          "up": "Moved up.",
+          "down": "Moved down.",
+          "still": "Stayed in the same position."
+        }
+      }
+    },
+    "blue": {
+      "motion": {
+        "type": "choice",
+        "instructions": "These are two successive frames from a fixed camera. From the first image to the second image, in which direction on the screen did the blue square move? Track only the blue square.",
+        "criteria": {
+          "left": "Moved left.",
+          "right": "Moved right.",
+          "up": "Moved up.",
+          "down": "Moved down.",
+          "still": "Stayed in the same position."
+        }
+      }
+    }
+  }
+}

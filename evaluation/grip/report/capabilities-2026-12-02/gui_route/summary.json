@@ -1,0 +1,53 @@
+{
+  "scores": {
+    "upper": {
+      "intent_correct": 24,
+      "visible": 96,
+      "visible_correction": 32,
+      "visible_en": 48,
+      "absent": 96,
+      "absent_correction": 32,
+      "absent_en": 48,
+      "visible_negation": 32,
+      "absent_negation": 32,
+      "visible_abstain": 32,
+      "absent_abstain": 32,
+      "visible_ja": 48,
+      "absent_ja": 48
+    },
+    "dictionary": {
+      "intent_correct": 10,
+      "visible": 40,
+      "visible_correction": 4,
+      "visible_en": 20,
+      "absent": 96,
+      "absent_correction": 32,
+      "absent_en": 48,
+      "visible_negation": 12,
+      "absent_negation": 32,
+      "visible_abstain": 24,
+      "absent_abstain": 32,
+      "visible_ja": 20,
+      "absent_ja": 48
+    },
+    "direct": {
+      "visible": 31,
+      "visible_correction": 12,
+      "visible_en": 19,
+      "absent": 82,
+      "absent_correction": 26,
+      "absent_en": 40,
+      "visible_negation": 9,
+      "absent_negation": 31,
+      "visible_abstain": 10,
+      "absent_abstain": 25,
+      "visible_ja": 12,
+      "absent_ja": 42
+    }
+  },
+  "estimated_usd": 0.012734000000000002,
+  "usage": {
+    "input_tokens": 3627,
+    "output_tokens": 548
+  }
+}

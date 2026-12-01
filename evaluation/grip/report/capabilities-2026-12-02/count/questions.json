@@ -1,0 +1,32 @@
+{
+  "blue": {
+    "type": "boxes",
+    "instructions": "Every blue cube on the table. Exclude spheres. Return separate boxes.",
+    "max": 4
+  },
+  "blue_count": {
+    "type": "choice",
+    "instructions": "How many blue cubes are on the table? Exclude spheres.",
+    "criteria": {
+      "zero": "0 cubes",
+      "one": "1 cubes",
+      "two": "2 cubes",
+      "three": "3 cubes"
+    }
+  },
+  "orange": {
+    "type": "boxes",
+    "instructions": "Every orange cube on the table. Exclude spheres. Return separate boxes.",
+    "max": 4
+  },
+  "orange_count": {
+    "type": "choice",
+    "instructions": "How many orange cubes are on the table? Exclude spheres.",
+    "criteria": {
+      "zero": "0 cubes",
+      "one": "1 cubes",
+      "two": "2 cubes",
+      "three": "3 cubes"
+    }
+  }
+}

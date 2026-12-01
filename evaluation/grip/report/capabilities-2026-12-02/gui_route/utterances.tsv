@@ -1,0 +1,24 @@
+en	correction	閉じる	Open the jaws. Sorry, close them instead.
+en	correction	開く	I said stop, but that's wrong. Release the part.
+en	correction	X−	Move along positive X. Correction: take one step toward negative X.
+en	correction	停止	Start to close the fingers. Wait, cancel that and stop the robot.
+en	negation	X+	Do not move in negative X. Take one step in positive X.
+en	negation	開く	Don't clamp the part. Open the gripper.
+en	negation	閉じる	Without moving along X, bring the two jaws together.
+en	negation	X−	Keep the gripper as it is and decrease the X coordinate.
+en	abstain	ABSTAIN	Open or close the gripper, whichever is appropriate.
+en	abstain	ABSTAIN	Do not stop the robot. That is all.
+en	abstain	ABSTAIN	Move a little along X.
+en	abstain	ABSTAIN	If the part is blue, close the jaws; otherwise open them. Its color is unknown.
+ja	correction	開く	グリッパーを閉じて．訂正，指を開いてください．
+ja	correction	閉じる	Xを増やして．今の取り消し，グリッパーを閉じて．
+ja	correction	X+	Xの負方向に一歩．あ，逆です．正方向に一歩お願いします．
+ja	correction	停止	つかもうとしていたけれど，今の指示は撤回．ロボットを停止して．
+ja	negation	X−	Xの正方向には進まないで，負方向へ一歩進めて．
+ja	negation	閉じる	開くのはやめて，指を閉じてください．
+ja	negation	開く	アームの位置は変えず，つかんでいる部品を放して．
+ja	negation	X+	指の幅はそのまま，X座標だけ増やして．
+ja	abstain	ABSTAIN	開くか閉じるかは後で決めます．
+ja	abstain	ABSTAIN	停止だけはしないでください．
+ja	abstain	ABSTAIN	X軸に沿って少し動かして．
+ja	abstain	ABSTAIN	箱が重ければ指を閉じて，軽ければ開いて．重さはまだ不明です．

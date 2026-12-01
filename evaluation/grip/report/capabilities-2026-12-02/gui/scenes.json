@@ -1,0 +1,3710 @@
+[
+  {
+    "id": "0-visible",
+    "shift": 0,
+    "condition": "visible",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "X+",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "X−",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "閉じる",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "開く",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "停止",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/0-visible.png",
+    "sha256": "e84343c962ea00d17494f33fa122a485dedee15f92f652434cd28185431d4ffd"
+  },
+  {
+    "id": "0-blank",
+    "shift": 0,
+    "condition": "blank",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/0-blank.png",
+    "sha256": "bc2577603da7986c57363819be682fca4069c35fa7cce68d2116e7cd8f32a41c"
+  },
+  {
+    "id": "0-absent",
+    "shift": 0,
+    "condition": "absent",
+    "buttons": [
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      }
+    ],
+    "filename": "images/0-absent.png",
+    "sha256": "5d21ab132cb115385e79172fef529c7ef9d14779e574bda676e393a84eeece25"
+  },
+  {
+    "id": "1-visible",
+    "shift": 1,
+    "condition": "visible",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "X+",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "X−",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "閉じる",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "開く",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "停止",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/1-visible.png",
+    "sha256": "78256fd013b81d6076546365ad4fbff6446195e1ab12ad3e33a6a96738197ca9"
+  },
+  {
+    "id": "1-blank",
+    "shift": 1,
+    "condition": "blank",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/1-blank.png",
+    "sha256": "573250d9be06f58428dc4bedfcf5a31338cfce98f170dabea2ff5d70d5ebf3c8"
+  },
+  {
+    "id": "1-absent",
+    "shift": 1,
+    "condition": "absent",
+    "buttons": [
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      }
+    ],
+    "filename": "images/1-absent.png",
+    "sha256": "16fd9bebfb4edff58b6d9163e115540d0bd9cd2fadc56680d59d0e13de6b390e"
+  },
+  {
+    "id": "5-visible",
+    "shift": 5,
+    "condition": "visible",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "X+",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "X−",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "閉じる",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "開く",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "停止",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/5-visible.png",
+    "sha256": "06757d6baa31bb67e950f82555761070ffad0437fd285d22a92552e3599358a9"
+  },
+  {
+    "id": "5-blank",
+    "shift": 5,
+    "condition": "blank",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/5-blank.png",
+    "sha256": "bba9b079d9aae70b984c96334ebd6f49c6c2f4913931fe9c4f751527e812be73"
+  },
+  {
+    "id": "5-absent",
+    "shift": 5,
+    "condition": "absent",
+    "buttons": [
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      }
+    ],
+    "filename": "images/5-absent.png",
+    "sha256": "f09e1c8de4ec71ace373fcd81b92d4adfc39c37358ae296952d4e6bb5bfb45c2"
+  },
+  {
+    "id": "9-visible",
+    "shift": 9,
+    "condition": "visible",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "X+",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "X−",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "閉じる",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "開く",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "停止",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/9-visible.png",
+    "sha256": "9bb5b1c77010936967e212aaf4c8d867a7c339f63f595a8567463b2815a65f11"
+  },
+  {
+    "id": "9-blank",
+    "shift": 9,
+    "condition": "blank",
+    "buttons": [
+      {
+        "button_id": "x.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "x.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": -0.005,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.plus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "grip",
+        "label": "",
+        "rectangle": [
+          0.52,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.0
+        }
+      },
+      {
+        "button_id": "release",
+        "label": "",
+        "rectangle": [
+          0.765,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "gripper_target",
+          "aperture_m": 0.075
+        }
+      },
+      {
+        "button_id": "stop",
+        "label": "",
+        "rectangle": [
+          0.03,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "stop",
+          "hold_gripper": true
+        }
+      }
+    ],
+    "filename": "images/9-blank.png",
+    "sha256": "1747f98b6bd80297180d24bff8e8db7005feee8b479e86560971174b567d9350"
+  },
+  {
+    "id": "9-absent",
+    "shift": 9,
+    "condition": "absent",
+    "buttons": [
+      {
+        "button_id": "y.plus",
+        "label": "Y+",
+        "rectangle": [
+          0.765,
+          0.52,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "y.minus",
+        "label": "Y−",
+        "rectangle": [
+          0.03,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": -0.005,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.plus",
+        "label": "Z+",
+        "rectangle": [
+          0.275,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "z.minus",
+        "label": "Z−",
+        "rectangle": [
+          0.52,
+          0.76,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.005
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.plus",
+        "label": "roll+",
+        "rectangle": [
+          0.03,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "roll.minus",
+        "label": "roll−",
+        "rectangle": [
+          0.275,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": -0.05,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.plus",
+        "label": "pitch+",
+        "rectangle": [
+          0.52,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "pitch.minus",
+        "label": "pitch−",
+        "rectangle": [
+          0.765,
+          0.04,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": -0.05,
+            "z": 0.0
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.plus",
+        "label": "yaw+",
+        "rectangle": [
+          0.03,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.05
+          },
+          "reference": "base"
+        }
+      },
+      {
+        "button_id": "yaw.minus",
+        "label": "yaw−",
+        "rectangle": [
+          0.275,
+          0.27999999999999997,
+          0.205,
+          0.19
+        ],
+        "payload": {
+          "kind": "pose_delta",
+          "translation_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation_vector_rad": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.05
+          },
+          "reference": "base"
+        }
+      }
+    ],
+    "filename": "images/9-absent.png",
+    "sha256": "d001db58ce14ac915fa4abf5869863837c5d0f5f7c1c6930f04634d4204959af"
+  }
+]

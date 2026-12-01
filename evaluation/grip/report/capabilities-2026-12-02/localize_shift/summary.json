@@ -1,0 +1,38 @@
+{
+  "jev": {
+    "positive_n": 64,
+    "missed": 0,
+    "iou_ge_05": 64,
+    "median_iou": 0.9661546609700059,
+    "median_center_error_detected_px": 1.5100900418196517,
+    "negative_n": 96,
+    "false_alarms": 0,
+    "paired_n": 32,
+    "paired_success": 32,
+    "median_gain_detected_pairs": 1.0002409638554215
+  },
+  "static": {
+    "positive_n": 64,
+    "missed": 0,
+    "iou_ge_05": 0,
+    "median_iou": 0.16297935103244837,
+    "median_center_error_detected_px": 98.5,
+    "negative_n": 96,
+    "false_alarms": 0,
+    "paired_n": 32,
+    "paired_success": 0,
+    "median_gain_detected_pairs": 0.0
+  },
+  "color": {
+    "positive_n": 64,
+    "missed": 0,
+    "iou_ge_05": 32,
+    "median_iou": 0.5996944444444444,
+    "median_center_error_detected_px": 36.4159992311072,
+    "negative_n": 96,
+    "false_alarms": 48,
+    "paired_n": 32,
+    "paired_success": 16,
+    "median_gain_detected_pairs": 0.5
+  }
+}

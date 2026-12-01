@@ -1,0 +1,42 @@
+{
+  "spheres": {
+    "True": {
+      "n": 64,
+      "locations": 55,
+      "box_count": 62,
+      "choice": 63
+    },
+    "False": {
+      "n": 64,
+      "locations": 62,
+      "box_count": 63,
+      "choice": 64
+    }
+  },
+  "by_true_count": {
+    "1": {
+      "n": 32,
+      "locations": 32,
+      "box_count": 32,
+      "choice": 32
+    },
+    "2": {
+      "n": 32,
+      "locations": 28,
+      "box_count": 30,
+      "choice": 31
+    },
+    "3": {
+      "n": 32,
+      "locations": 25,
+      "box_count": 31,
+      "choice": 32
+    },
+    "0": {
+      "n": 32,
+      "locations": 32,
+      "box_count": 32,
+      "choice": 32
+    }
+  }
+}

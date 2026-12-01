@@ -1,0 +1,22 @@
+{
+  "flat": {
+    "n": 60,
+    "correct": 60,
+    "missing": 0
+  },
+  "flat_null": {
+    "n": 12,
+    "correct": 12,
+    "missing": 0
+  },
+  "wrist_composite": {
+    "n": 60,
+    "correct": 52,
+    "missing": 0
+  },
+  "wrist_composite_null": {
+    "n": 12,
+    "correct": 12,
+    "missing": 0
+  }
+}

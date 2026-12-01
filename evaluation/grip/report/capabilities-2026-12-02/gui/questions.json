@@ -1,0 +1,102 @@
+{
+  "grip": {
+    "label": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the GUI button labeled exactly \"閉じる\". Return its bounding box only if visible."
+      }
+    },
+    "en": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the button you would click to close the gripper. Return its bounding box only if visible."
+      }
+    },
+    "ja": {
+      "target": {
+        "type": "box",
+        "instructions": "グリッパーを閉じるためにクリックするボタンを探してください．画面にあればそのボタンの矩形を返してください．"
+      }
+    }
+  },
+  "release": {
+    "label": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the GUI button labeled exactly \"開く\". Return its bounding box only if visible."
+      }
+    },
+    "en": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the button you would click to open the gripper. Return its bounding box only if visible."
+      }
+    },
+    "ja": {
+      "target": {
+        "type": "box",
+        "instructions": "グリッパーを開くためにクリックするボタンを探してください．画面にあればそのボタンの矩形を返してください．"
+      }
+    }
+  },
+  "x.plus": {
+    "label": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the GUI button labeled exactly \"X+\". Return its bounding box only if visible."
+      }
+    },
+    "en": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the button you would click to move in the positive X direction. Return its bounding box only if visible."
+      }
+    },
+    "ja": {
+      "target": {
+        "type": "box",
+        "instructions": "X軸の正方向に移動するためにクリックするボタンを探してください．画面にあればそのボタンの矩形を返してください．"
+      }
+    }
+  },
+  "x.minus": {
+    "label": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the GUI button labeled exactly \"X−\". Return its bounding box only if visible."
+      }
+    },
+    "en": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the button you would click to move in the negative X direction. Return its bounding box only if visible."
+      }
+    },
+    "ja": {
+      "target": {
+        "type": "box",
+        "instructions": "X軸の負方向に移動するためにクリックするボタンを探してください．画面にあればそのボタンの矩形を返してください．"
+      }
+    }
+  },
+  "stop": {
+    "label": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the GUI button labeled exactly \"停止\". Return its bounding box only if visible."
+      }
+    },
+    "en": {
+      "target": {
+        "type": "box",
+        "instructions": "Locate the button you would click to stop the robot. Return its bounding box only if visible."
+      }
+    },
+    "ja": {
+      "target": {
+        "type": "box",
+        "instructions": "ロボットを停止するためにクリックするボタンを探してください．画面にあればそのボタンの矩形を返してください．"
+      }
+    }
+  }
+}

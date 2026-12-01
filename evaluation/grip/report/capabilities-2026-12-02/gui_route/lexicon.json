@@ -1,0 +1,7 @@
+{
+  "閉じる":["close","clamp","bring the two jaws together","閉じ","つかんで"],
+  "開く":["open","release","開く","開いて","放して"],
+  "X+":["positive x","increase the x","正方向","増やして"],
+  "X−":["negative x","decrease the x","負方向","減らして"],
+  "停止":["stop","停止"]
+}
