@@ -1,0 +1,39 @@
+{
+  "commands_verified": 161,
+  "phase_order": [
+    "approach",
+    "descend",
+    "close",
+    "lift",
+    "transfer",
+    "lower",
+    "release",
+    "retreat",
+    "settled"
+  ],
+  "pick_from_rgb_xy_m": [
+    0.3970834289004246,
+    -0.12081106346229174
+  ],
+  "initial_rgb_xy_error_m": 0.0015386086989674181,
+  "transport_samples": 70,
+  "transport_duration_s": 13.719999999999999,
+  "transport_min_rise_m": 0.09745109193164034,
+  "transport_min_bilateral_force_n": 48.68200017853535,
+  "transport_max_floor_force_n": 0.0,
+  "settled_samples": 6,
+  "settled_duration_s": 1.0,
+  "settled_min_floor_force_n": 0.4904999999999999,
+  "settled_max_finger_force_n": 0.0,
+  "settled_min_tcp_separation_m": 0.09947529461420646,
+  "settled_min_aperture_m": 0.07487558164715323,
+  "settled_max_xy_error_m": 0.0032541879824690284,
+  "settled_max_xyz_range_m": 2.790406794517253e-13,
+  "settled_max_height_m": 0.024892244579783868,
+  "orientation_final_wxyz": [
+    0.9999957968709661,
+    -1.0173319577960428e-13,
+    1.922058048407638e-16,
+    -0.0028993517209305792
+  ]
+}

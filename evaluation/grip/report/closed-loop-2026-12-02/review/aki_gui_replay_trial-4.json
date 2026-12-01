@@ -1,0 +1,8 @@
+{
+  "trial": "trial-4",
+  "seed": 1,
+  "num_commands": 161,
+  "samples": 800,
+  "max_position_delta_m": 0.0,
+  "max_summed_contact_error_n": 0.0
+}
