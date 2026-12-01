@@ -91,6 +91,8 @@ uv sync --extra sim --extra hardware
 
 詳しくは [docs/mujoco.md](docs/mujoco.md) と [docs/td-sender.md](docs/td-sender.md) を見てください。
 
+手首カメラとJevで箱を自動把持する単発デモは，Linuxと対応CUDA GPUで実行できます．デモは12配置の試験で固定した制御・採点コードと収録済み較正を共有するため，このリポジトリのチェックアウトから実行します．試験コードのハッシュを保ったまま同じ動作を再利用できるよう，デモの起動時に日付付きの試験ディレクトリから `run.py` を読み込みます．[実行手順と検出不能時の動作](docs/jev-camera-grasp.md)
+
 ## 実機で動かす
 
 [docs/hardware.md](docs/hardware.md) の準備の後、Ubuntu PC で起動します。

@@ -14,7 +14,15 @@
 
 """Run the Grip benchmark with the CUDA decision runtime dependencies."""
 
-from evaluation.grip.benchmark import main
+import os
+import sys
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["demo"]:
+        os.environ.setdefault("MUJOCO_GL", "osmesa")
+        from evaluation.grip.demo import main
+
+        raise SystemExit(main(sys.argv[2:]))
+    from evaluation.grip.benchmark import main
+
     raise SystemExit(main())
