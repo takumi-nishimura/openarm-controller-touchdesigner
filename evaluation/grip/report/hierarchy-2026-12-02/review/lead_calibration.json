@@ -1,0 +1,239 @@
+{
+  "verifier": "Aya (OpenAI Codex)",
+  "old_development_rows": 64,
+  "old_group_folds": 16,
+  "rules_from_development_only": {
+    "either": [
+      "decreasing",
+      0.3473275
+    ],
+    "increasing_only": [
+      "always_missed",
+      null
+    ]
+  },
+  "physics_oracle_replays_and_image_hashes": 48,
+  "fresh": {
+    "all": {
+      "conditions": {
+        "either": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 44,
+          "tp": 20,
+          "tn": 24,
+          "false_hold": 0,
+          "missed_hold": 4,
+          "ba": 0.9166666666666667
+        },
+        "increasing_only": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 24,
+          "tp": 0,
+          "tn": 24,
+          "false_hold": 0,
+          "missed_hold": 24,
+          "ba": 0.5
+        },
+        "native": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 23,
+          "tp": 0,
+          "tn": 23,
+          "false_hold": 1,
+          "missed_hold": 24,
+          "ba": 0.4791666666666667
+        },
+        "always_held": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 24,
+          "tp": 24,
+          "tn": 0,
+          "false_hold": 24,
+          "missed_hold": 0,
+          "ba": 0.5
+        },
+        "always_missed": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 24,
+          "tp": 0,
+          "tn": 24,
+          "false_hold": 0,
+          "missed_hold": 24,
+          "ba": 0.5
+        },
+        "sensor": {
+          "n": 48,
+          "pos": 24,
+          "neg": 24,
+          "correct": 48,
+          "tp": 24,
+          "tn": 24,
+          "false_hold": 0,
+          "missed_hold": 0,
+          "ba": 1.0
+        }
+      },
+      "mixed_pair_ranks": {
+        "higher_on_held": 3,
+        "lower_on_held": 21
+      }
+    },
+    "forward": {
+      "conditions": {
+        "either": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 20,
+          "tp": 8,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 4,
+          "ba": 0.8333333333333333
+        },
+        "increasing_only": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 0,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 12,
+          "ba": 0.5
+        },
+        "native": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 11,
+          "tp": 0,
+          "tn": 11,
+          "false_hold": 1,
+          "missed_hold": 12,
+          "ba": 0.4583333333333333
+        },
+        "always_held": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 12,
+          "tn": 0,
+          "false_hold": 12,
+          "missed_hold": 0,
+          "ba": 0.5
+        },
+        "always_missed": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 0,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 12,
+          "ba": 0.5
+        },
+        "sensor": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 24,
+          "tp": 12,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 0,
+          "ba": 1.0
+        }
+      },
+      "mixed_pair_ranks": {
+        "higher_on_held": 3,
+        "lower_on_held": 9
+      }
+    },
+    "height": {
+      "conditions": {
+        "either": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 24,
+          "tp": 12,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 0,
+          "ba": 1.0
+        },
+        "increasing_only": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 0,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 12,
+          "ba": 0.5
+        },
+        "native": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 0,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 12,
+          "ba": 0.5
+        },
+        "always_held": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 12,
+          "tn": 0,
+          "false_hold": 12,
+          "missed_hold": 0,
+          "ba": 0.5
+        },
+        "always_missed": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 12,
+          "tp": 0,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 12,
+          "ba": 0.5
+        },
+        "sensor": {
+          "n": 24,
+          "pos": 12,
+          "neg": 12,
+          "correct": 24,
+          "tp": 12,
+          "tn": 12,
+          "false_hold": 0,
+          "missed_hold": 0,
+          "ba": 1.0
+        }
+      },
+      "mixed_pair_ranks": {
+        "lower_on_held": 12
+      }
+    }
+  }
+}

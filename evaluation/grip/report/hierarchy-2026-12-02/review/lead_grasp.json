@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "raw": 14,
+    "scores": 16,
+    "sham": 12,
+    "raw_rot": 11,
+    "true": 13,
+    "true_rot": 15
+  },
+  "paired_gains": 7,
+  "paired_losses": 8
+}

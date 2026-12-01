@@ -185,6 +185,7 @@ It excludes checkpoint loading and scoring. The RTX 4090 runs are recorded as
 The fixed-image two-choice results for CUDA and Responses are in the
 [pilot evaluation report](report/pilot-2026-11-27/README.md).
 The [December 2 Jev study](report/swarm-2026-12-02/README.md) compares candidate ranking, grasp acceptance and GUI tolerance decisions.
+The [hierarchical Jev study](report/hierarchy-2026-12-02/README.md) tests language-guided candidate selection, active observation and grasp recovery.
 
 Run the focused regression suite:
 

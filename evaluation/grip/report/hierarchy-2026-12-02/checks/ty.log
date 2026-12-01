@@ -1,0 +1,1647 @@
+error[invalid-argument-type]: Argument to bound method `Kinematics.fk` is incorrect
+   --> bridge.py:723:26
+    |
+723 |         self.fk.fk(side, self.arms[side].state)
+    |                          ^^^^^^^^^^^^^^^^^^^^^ Expected `ndarray[tuple[Any, ...], dtype[Any]]`, found `ndarray[tuple[Any, ...], dtype[Any]] | None`
+info: element `None` of union `ndarray[tuple[Any, ...], dtype[Any]] | None` is not assignable to `ndarray[tuple[Any, ...], dtype[Any]]`
+info: Method defined here
+  --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/openarm_control/kinematics.py:79:9
+   |
+79 |     def fk(self, side: str, joints: np.ndarray) -> np.ndarray:
+   |         ^^                  ------------------ Parameter declared here
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+   --> bridge.py:899:53
+    |
+899 |                 float(np.linalg.norm(measured[:3] - arm.target[:3])), 6
+    |                                                     ^^^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1048:42
+     |
+1048 |                 np.abs(arm.command[:7] - arm.state[:7]) >= HARDWARE_ALIGN_THRESHOLD_RAD
+     |                                          ^^^^^^^^^^^^^
+
+error[invalid-argument-type]: Argument to bound method `Kinematics.fk` is incorrect
+    --> bridge.py:1173:60
+     |
+1173 |                     arm.home_start_pose = self.fk.fk(side, initial).copy()
+     |                                                            ^^^^^^^ Expected `ndarray[tuple[Any, ...], dtype[Any]]`, found `Unknown | ndarray[tuple[Any, ...], dtype[Any]] | None`
+info: element `None` of union `Unknown | ndarray[tuple[Any, ...], dtype[Any]] | None` is not assignable to `ndarray[tuple[Any, ...], dtype[Any]]`
+info: Method defined here
+  --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/openarm_control/kinematics.py:79:9
+   |
+79 |     def fk(self, side: str, joints: np.ndarray) -> np.ndarray:
+   |         ^^                  ------------------ Parameter declared here
+
+error[missing-union-attribute]: Attribute `copy` is not defined on `None` in union `ndarray[tuple[Any, ...], dtype[Any]] | None`
+    --> bridge.py:1260:30
+     |
+1260 |                 arm.target = arm.home_start_pose.copy()
+     |                              ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1262:48
+     |
+1262 |                     self.home_pose[side][:3] - arm.home_start_pose[:3]
+     |                                                ^^^^^^^^^^^^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1265:21
+     |
+1265 |                     arm.home_start_pose[3:7], self.home_pose[side][3:7], alpha
+     |                     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[invalid-argument-type]: Argument to bound method `Kinematics.fk` is incorrect
+    --> bridge.py:1268:49
+     |
+1268 |                     measured = self.fk.fk(side, arm.state)
+     |                                                 ^^^^^^^^^ Expected `ndarray[tuple[Any, ...], dtype[Any]]`, found `ndarray[tuple[Any, ...], dtype[Any]] | None`
+info: element `None` of union `ndarray[tuple[Any, ...], dtype[Any]] | None` is not assignable to `ndarray[tuple[Any, ...], dtype[Any]]`
+info: Method defined here
+  --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/openarm_control/kinematics.py:79:9
+   |
+79 |     def fk(self, side: str, joints: np.ndarray) -> np.ndarray:
+   |         ^^                  ------------------ Parameter declared here
+
+error[missing-union-attribute]: Attribute `copy` is not defined on `None` in union `ndarray[tuple[Any, ...], dtype[Any]] | None`
+    --> bridge.py:1297:26
+     |
+1297 |                 target = arm.target.copy()
+     |                          ^^^^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1299:21
+     |
+1299 |                     arm.target[:3], self.home_pose[side][:3] + relative[:3], max_step
+     |                     ^^^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1299:64
+     |
+1299 |                     arm.target[:3], self.home_pose[side][:3] + relative[:3], max_step
+     |                                                                ^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1302:48
+     |
+1302 |                     self.home_pose[side][3:7], relative[3:7]
+     |                                                ^^^^^^^^^^^^^
+
+error[invalid-argument-type]: Argument to bound method `Kinematics.fk` is incorrect
+    --> bridge.py:1306:47
+     |
+1306 |                 arm.target = self.fk.fk(side, arm.state).copy()
+     |                                               ^^^^^^^^^ Expected `ndarray[tuple[Any, ...], dtype[Any]]`, found `ndarray[tuple[Any, ...], dtype[Any]] | None`
+info: element `None` of union `ndarray[tuple[Any, ...], dtype[Any]] | None` is not assignable to `ndarray[tuple[Any, ...], dtype[Any]]`
+info: Method defined here
+  --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/openarm_control/kinematics.py:79:9
+   |
+79 |     def fk(self, side: str, joints: np.ndarray) -> np.ndarray:
+   |         ^^                  ------------------ Parameter declared here
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1333:17
+     |
+1333 |                 arm.state[7] if now - arm.state_at <= timeout else self.home[side][7]
+     |                 ^^^^^^^^^^^^
+
+error[not-subscriptable]: Cannot subscript object of type `None` with no `__getitem__` method
+    --> bridge.py:1336:27
+     |
+1336 |                 gripper = packets[side][0][7] * (1 if side == "right" else -1)
+     |                           ^^^^^^^^^^^^^^^^^^^
+
+error[not-iterable]: Object of type `ndarray[tuple[Any, ...], dtype[Any]] | None` may not be iterable
+    --> bridge.py:1406:34
+     |
+1406 |             + [float(v) for v in arm.target]
+     |                                  ^^^^^^^^^^
+info: It may not have an `__iter__` method or a `__getitem__` method
+info: `None` does not implement `__iter__`
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> evaluation/grip/camera.py:81:12
+   |
+81 |     model: mujoco.MjModel,
+   |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/camera.py:82:11
+   |
+82 |     data: mujoco.MjData,
+   |           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/camera.py:108:16
+    |
+108 |         model: mujoco.MjModel,
+    |                ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/camera.py:147:29
+    |
+147 |     def capture(self, data: mujoco.MjData) -> tuple[np.ndarray, VisibilityEvidence]:
+    |                             ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/camera.py:160:25
+    |
+160 |         geom_type = int(mujoco.mjtObj.mjOBJ_GEOM)
+    |                         ^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `torch`
+  --> evaluation/grip/cuda_decisions.py:44:12
+   |
+44 |     import torch
+   |            ^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `PIL`
+  --> evaluation/grip/cuda_decisions.py:45:10
+   |
+45 |     from PIL import Image
+   |          ^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+  --> evaluation/grip/cuda_decisions.py:46:10
+   |
+46 |     from transformers import AutoModel
+   |          ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:100:25
+    |
+100 | def _box_tilt_deg(data: mujoco.MjData, contract: SceneContract) -> float:
+    |                         ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/oracle.py:107:12
+    |
+107 |     model: mujoco.MjModel, data: mujoco.MjData, site_id: int
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:107:34
+    |
+107 |     model: mujoco.MjModel, data: mujoco.MjData, site_id: int
+    |                                  ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_objectVelocity`
+   --> evaluation/grip/oracle.py:110:5
+    |
+110 |     mujoco.mj_objectVelocity(model, data, mujoco.mjtObj.mjOBJ_SITE, site_id, vel6, 0)
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/oracle.py:110:43
+    |
+110 |     mujoco.mj_objectVelocity(model, data, mujoco.mjtObj.mjOBJ_SITE, site_id, vel6, 0)
+    |                                           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:115:30
+    |
+115 | def _box_in_hand_frame(data: mujoco.MjData, contract: SceneContract) -> np.ndarray:
+    |                              ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/oracle.py:123:12
+    |
+123 |     model: mujoco.MjModel, data: mujoco.MjData, contract: SceneContract
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:123:34
+    |
+123 |     model: mujoco.MjModel, data: mujoco.MjData, contract: SceneContract
+    |                                  ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/oracle.py:135:12
+    |
+135 |     model: mujoco.MjModel,
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:136:11
+    |
+136 |     data: mujoco.MjData,
+    |           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_contactForce`
+   --> evaluation/grip/oracle.py:162:9
+    |
+162 |         mujoco.mj_contactForce(model, data, i, wrench)
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/oracle.py:197:12
+    |
+197 |     model: mujoco.MjModel,
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/oracle.py:198:11
+    |
+198 |     data: mujoco.MjData,
+    |           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_contactForce`
+   --> evaluation/grip/oracle.py:222:13
+    |
+222 |             mujoco.mj_contactForce(model, data, i, wrench)
+    |             ^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/oracle.py:293:12
+    |
+293 |     model: mujoco.MjModel,
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+   --> evaluation/grip/oracle.py:356:9
+    |
+356 |         mujoco.mj_step(model, data)
+    |         ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/oracle.py:367:5
+    |
+367 |     mujoco.mj_forward(model, data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+   --> evaluation/grip/oracle.py:410:13
+    |
+410 |             mujoco.mj_step(model, data)
+    |             ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/oracle.py:412:5
+    |
+412 |     mujoco.mj_forward(model, data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+   --> evaluation/grip/oracle.py:445:13
+    |
+445 |             mujoco.mj_step(model, data)
+    |             ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/oracle.py:446:9
+    |
+446 |         mujoco.mj_forward(model, data)
+    |         ^^^^^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `matplotlib.pyplot`
+ --> evaluation/grip/report/hierarchy-2026-12-02/feedback/figure.py:6:8
+  |
+6 | import matplotlib.pyplot as plt
+  |        ^^^^^^^^^^^^^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `PIL`
+ --> evaluation/grip/report/hierarchy-2026-12-02/feedback/figure.py:7:6
+  |
+7 | from PIL import Image
+  |      ^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `torch`
+ --> evaluation/grip/report/hierarchy-2026-12-02/recovery/decide.py:8:8
+  |
+8 | import torch
+  |        ^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+ --> evaluation/grip/report/hierarchy-2026-12-02/recovery/decide.py:9:8
+  |
+9 | import transformers
+  |        ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `PIL`
+  --> evaluation/grip/report/hierarchy-2026-12-02/recovery/decide.py:10:6
+   |
+10 | from PIL import Image
+   |      ^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+  --> evaluation/grip/report/hierarchy-2026-12-02/recovery/simulate.py:58:9
+   |
+58 |         mujoco.mj_step(model, data)
+   |         ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+  --> evaluation/grip/report/hierarchy-2026-12-02/recovery/simulate.py:63:5
+   |
+63 |     mujoco.mj_forward(model, data)
+   |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+  --> evaluation/grip/report/hierarchy-2026-12-02/recovery/simulate.py:91:5
+   |
+91 |     mujoco.mj_forward(model, data)
+   |     ^^^^^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `torch`
+   --> evaluation/grip/report/hierarchy-2026-12-02/route/run.py:118:12
+    |
+118 |     import torch
+    |            ^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+   --> evaluation/grip/report/hierarchy-2026-12-02/route/run.py:119:12
+    |
+119 |     import transformers
+    |            ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `settings`
+  --> evaluation/grip/report/swarm-2026-12-02/appearance/predict.py:22:25
+   |
+22 |                 runtime=backend.settings,
+   |                         ^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `predict_images`
+  --> evaluation/grip/report/swarm-2026-12-02/appearance/predict.py:33:22
+   |
+33 |             answer = backend.predict_images(
+   |                      ^^^^^^^^^^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `matplotlib.pyplot`
+ --> evaluation/grip/report/swarm-2026-12-02/grid/figure.py:6:8
+  |
+6 | import matplotlib.pyplot as plt
+  |        ^^^^^^^^^^^^^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `PIL`
+ --> evaluation/grip/report/swarm-2026-12-02/grid/figure.py:7:6
+  |
+7 | from PIL import Image
+  |      ^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `torch`
+  --> evaluation/grip/report/swarm-2026-12-02/gui-axis/run.py:10:8
+   |
+10 | import torch
+   |        ^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+  --> evaluation/grip/report/swarm-2026-12-02/gui-axis/run.py:11:6
+   |
+11 | from transformers import AutoModel
+   |      ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[invalid-argument-type]: Argument to function `load` is incorrect
+  --> evaluation/grip/report/swarm-2026-12-02/gui/design.py:18:26
+   |
+18 |         rows = json.load(tar.extractfile("experiment/frozen.json"))["requests"]
+   |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Expected `SupportsRead[str | bytes]`, found `IO[bytes] | None`
+info: element `None` of union `IO[bytes] | None` is not assignable to `SupportsRead[str | bytes]`
+info: └── type `None` is not assignable to protocol `SupportsRead[str | bytes]`
+info:     └── protocol member `read` is not defined on type `None`
+info: Function defined here
+   --> stdlib/json/__init__.pyi:365:9
+    |
+365 |     def load(
+    |         ^^^^
+366 |         fp: SupportsRead[str | bytes],
+    |         ----------------------------- Parameter declared here
+
+error[import-not-found]: Cannot resolve imported module `torch`
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:13:8
+   |
+13 | import torch
+   |        ^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:14:8
+   |
+14 | import transformers
+   |        ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[import-not-found]: Cannot resolve imported module `transformers`
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:15:6
+   |
+15 | from transformers import AutoModel
+   |      ^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[no-matching-overload]: No overload of function `sum` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/gui/score.py:65:23
+   |
+65 |         "correct_20": sum(r["correct"] for r in rows),
+   |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> stdlib/builtins.pyi:4812:1
+     |
+4812 | / @overload
+4813 | | def sum(iterable: Iterable[bool | _LiteralInteger], /, start: int = 0) -> int:
+4814 | |     """Return the sum of a 'start' value (default: 0) plus an iterable of numbers
+4815 | |
+4816 | |     When the iterable is empty, return the start value.
+4817 | |     This function is intended specifically for use with numeric values and
+4818 | |     may reject non-numeric types.
+4819 | |     """
+     | |_______^ First overload defined here
+info: Possible overloads for function `sum`:
+info:   (iterable: Iterable[bool | Literal[1, 2, 3, 4, 5, ... omitted 41 literals]], /, start: int = 0) -> int
+info:   [_SupportsSumNoDefaultT](iterable: Iterable[_SupportsSumNoDefaultT], /) -> _SupportsSumNoDefaultT | Literal[0]
+info:   [_AddableT1, _AddableT2](iterable: Iterable[_AddableT1], /, start: _AddableT2) -> _AddableT1 | _AddableT2
+
+error[no-matching-overload]: No overload of function `sum` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/gui/score.py:67:32
+   |
+67 |         "correct_at_positive": sum(r["correct"] for r in rows if r["expected"]),
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> stdlib/builtins.pyi:4812:1
+     |
+4812 | / @overload
+4813 | | def sum(iterable: Iterable[bool | _LiteralInteger], /, start: int = 0) -> int:
+4814 | |     """Return the sum of a 'start' value (default: 0) plus an iterable of numbers
+4815 | |
+4816 | |     When the iterable is empty, return the start value.
+4817 | |     This function is intended specifically for use with numeric values and
+4818 | |     may reject non-numeric types.
+4819 | |     """
+     | |_______^ First overload defined here
+info: Possible overloads for function `sum`:
+info:   (iterable: Iterable[bool | Literal[1, 2, 3, 4, 5, ... omitted 41 literals]], /, start: int = 0) -> int
+info:   [_SupportsSumNoDefaultT](iterable: Iterable[_SupportsSumNoDefaultT], /) -> _SupportsSumNoDefaultT | Literal[0]
+info:   [_AddableT1, _AddableT2](iterable: Iterable[_AddableT1], /, start: _AddableT2) -> _AddableT1 | _AddableT2
+
+error[no-matching-overload]: No overload of function `sum` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/gui/score.py:68:23
+   |
+68 |         "n_positive": sum(r["expected"] for r in rows),
+   |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> stdlib/builtins.pyi:4812:1
+     |
+4812 | / @overload
+4813 | | def sum(iterable: Iterable[bool | _LiteralInteger], /, start: int = 0) -> int:
+4814 | |     """Return the sum of a 'start' value (default: 0) plus an iterable of numbers
+4815 | |
+4816 | |     When the iterable is empty, return the start value.
+4817 | |     This function is intended specifically for use with numeric values and
+4818 | |     may reject non-numeric types.
+4819 | |     """
+     | |_______^ First overload defined here
+info: Possible overloads for function `sum`:
+info:   (iterable: Iterable[bool | Literal[1, 2, 3, 4, 5, ... omitted 41 literals]], /, start: int = 0) -> int
+info:   [_SupportsSumNoDefaultT](iterable: Iterable[_SupportsSumNoDefaultT], /) -> _SupportsSumNoDefaultT | Literal[0]
+info:   [_AddableT1, _AddableT2](iterable: Iterable[_AddableT1], /, start: _AddableT2) -> _AddableT1 | _AddableT2
+
+error[invalid-assignment]: Cannot assign to a subscript on an object of type `int`
+  --> evaluation/grip/report/swarm-2026-12-02/gui/score.py:74:9
+   |
+74 |         report[arm]["paired_boundaries"] = {
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: The full type of the subscripted object is `dict[str, Unknown | int] | int`
+info: `int` does not have a `__setitem__` method.
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/prepare.py:36:15
+   |
+36 |         raw = cv2.cvtColor(cv2.imread(str(png)), cv2.COLOR_BGR2RGB)
+   |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `settings`
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/run.py:14:5
+   |
+14 |     backend.settings == settings["runtime"]
+   |     ^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `predict_images`
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/run.py:21:18
+   |
+21 |         result = backend.predict_images(
+   |                  ^^^^^^^^^^^^^^^^^^^^^^
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/mask_check.py:17:11
+   |
+17 |       rgb = cv2.cvtColor(
+   |  ___________^
+18 | |         cv2.imread(str(root.parent / "grid" / "original" / (sample + ".png"))),
+19 | |         cv2.COLOR_BGR2RGB,
+20 | |     )
+   | |_____^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/mask_check.py:21:15
+   |
+21 |       overlay = cv2.cvtColor(
+   |  _______________^
+22 | |         cv2.imread(str(root / "images" / (sample + ".png"))), cv2.COLOR_BGR2RGB
+23 | |     )
+   | |_____^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/prepare.py:46:20
+   |
+46 |         original = cv2.cvtColor(cv2.imread(str(orig_path)), cv2.COLOR_BGR2RGB)
+   |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `settings`
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/run.py:15:5
+   |
+15 |     backend.settings == settings["runtime"]
+   |     ^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Object of type `DecisionBackend` has no attribute `predict_images`
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/run.py:27:18
+   |
+27 |         result = backend.predict_images(
+   |                  ^^^^^^^^^^^^^^^^^^^^^^
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/review/kei_grid.py:68:18
+   |
+68 |             rgb, cv2.cvtColor(cv2.imread(str(path)), cv2.COLOR_BGR2RGB)
+   |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[no-matching-overload]: No overload of function `cvtColor` matches arguments
+  --> evaluation/grip/report/swarm-2026-12-02/review/kei_grid_render.py:32:16
+   |
+32 |           orig = cv2.cvtColor(
+   |  ________________^
+33 | |             cv2.imread(str(grid / "original" / (r["sample"] + ".png"))),
+34 | |             cv2.COLOR_BGR2RGB,
+35 | |         ).astype(int)
+   | |_________^
+info: First overload defined here
+    --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/cv2/__init__.pyi:5415:1
+     |
+5415 | / @_typing.overload
+5416 | | def cvtColor(src: cv2.typing.MatLike, code: int, dst: cv2.typing.MatLike | None = ..., dstCn: int = ..., hint: AlgorithmHint = ...) -> cv2.typing.MatLike: ...
+     | |______________________________________________________________________________________________________________________________________________________________^ First overload defined here
+info: Possible overloads for function `cvtColor`:
+info:   (src: ndarray[Any, dtype[integer[Any] | floating[Any]]], code: int, dst: ndarray[Any, dtype[integer[Any] | floating[Any]]] | None = ..., dstCn: int = ..., hint: int = ...) -> ndarray[Any, dtype[integer[Any] | floating[Any]]]
+info:   (src: UMat, code: int, dst: UMat | None = ..., dstCn: int = ..., hint: int = ...) -> UMat
+
+error[import-not-found]: Cannot resolve imported module `PIL`
+  --> evaluation/grip/report/swarm-2026-12-02/review/sora_overlay.py:11:6
+   |
+11 | from PIL import Image
+   |      ^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:124:24
+    |
+124 | def _require_id(model: mujoco.MjModel, obj_type: mujoco.mjtObj, name: str) -> int:
+    |                        ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:124:50
+    |
+124 | def _require_id(model: mujoco.MjModel, obj_type: mujoco.mjtObj, name: str) -> int:
+    |                                                  ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_name2id`
+   --> evaluation/grip/scene.py:125:14
+    |
+125 |     obj_id = mujoco.mj_name2id(model, obj_type, name)
+    |              ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjSpec`
+   --> evaluation/grip/scene.py:131:31
+    |
+131 | def _attach_head_camera(spec: mujoco.MjSpec) -> HeadCameraCalibration:
+    |                               ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:134:18
+    |
+134 |     cell_model = mujoco.MjModel.from_xml_path(str(cell_xml))
+    |                  ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:135:17
+    |
+135 |     cell_data = mujoco.MjData(cell_model)
+    |                 ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/scene.py:136:5
+    |
+136 |     mujoco.mj_forward(cell_model, cell_data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:137:41
+    |
+137 |     camera_id = _require_id(cell_model, mujoco.mjtObj.mjOBJ_CAMERA, CAMERA_HEAD_RIGHT)
+    |                                         ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:138:41
+    |
+138 |     origin_id = _require_id(cell_model, mujoco.mjtObj.mjOBJ_SITE, ARM_ORIGIN_SITE)
+    |                                         ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mju_mat2Quat`
+   --> evaluation/grip/scene.py:145:5
+    |
+145 |     mujoco.mju_mat2Quat(quaternion, rotation.ravel())
+    |     ^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mju_mulPose`
+   --> evaluation/grip/scene.py:154:5
+    |
+154 |     mujoco.mju_mulPose(
+    |     ^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:179:12
+    |
+179 | ) -> tuple[mujoco.MjModel, SceneContract]:
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjSpec`
+   --> evaluation/grip/scene.py:185:12
+    |
+185 |     spec = mujoco.MjSpec.from_file(str(pedestal_xml))
+    |            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtGeom`
+   --> evaluation/grip/scene.py:197:14
+    |
+197 |         type=mujoco.mjtGeom.mjGEOM_BOX,
+    |              ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtGeom`
+   --> evaluation/grip/scene.py:216:14
+    |
+216 |         type=mujoco.mjtGeom.mjGEOM_BOX,
+    |              ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:230:36
+    |
+230 |     camera_id = _require_id(model, mujoco.mjtObj.mjOBJ_CAMERA, CAMERA_WRIST_RIGHT)
+    |                                    ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:231:43
+    |
+231 |     right_ee_site_id = _require_id(model, mujoco.mjtObj.mjOBJ_SITE, RIGHT_EE_SITE)
+    |                                           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:233:28
+    |
+233 |         _require_id(model, mujoco.mjtObj.mjOBJ_GEOM, name)
+    |                            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:237:28
+    |
+237 |         _require_id(model, mujoco.mjtObj.mjOBJ_GEOM, name)
+    |                            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:241:28
+    |
+241 |         _require_id(model, mujoco.mjtObj.mjOBJ_ACTUATOR, name)
+    |                            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:245:28
+    |
+245 |         _require_id(model, mujoco.mjtObj.mjOBJ_ACTUATOR, name)
+    |                            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:249:16
+    |
+249 |         model, mujoco.mjtObj.mjOBJ_ACTUATOR, RIGHT_GRIPPER_ACTUATOR
+    |                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:252:16
+    |
+252 |         model, mujoco.mjtObj.mjOBJ_ACTUATOR, LEFT_GRIPPER_ACTUATOR
+    |                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:257:36
+    |
+257 |                 _require_id(model, mujoco.mjtObj.mjOBJ_JOINT, f"openarm_right_joint{i}")
+    |                                    ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:265:36
+    |
+265 |                 _require_id(model, mujoco.mjtObj.mjOBJ_JOINT, f"openarm_left_joint{i}")
+    |                                    ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:272:32
+    |
+272 |             _require_id(model, mujoco.mjtObj.mjOBJ_JOINT, RIGHT_FINGER_JOINTS[0])
+    |                                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:277:32
+    |
+277 |             _require_id(model, mujoco.mjtObj.mjOBJ_JOINT, RIGHT_FINGER_JOINTS[1])
+    |                                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:281:16
+    |
+281 |         model, mujoco.mjtObj.mjOBJ_EQUALITY, RIGHT_FINGER_MIMIC_EQ
+    |                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:283:42
+    |
+283 |     support_geom_id = _require_id(model, mujoco.mjtObj.mjOBJ_GEOM, SUPPORT_GEOM_NAME)
+    |                                          ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:284:38
+    |
+284 |     box_body_id = _require_id(model, mujoco.mjtObj.mjOBJ_BODY, BOX_BODY_NAME)
+    |                                      ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:285:38
+    |
+285 |     box_geom_id = _require_id(model, mujoco.mjtObj.mjOBJ_GEOM, BOX_GEOM_NAME)
+    |                                      ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:286:39
+    |
+286 |     box_joint_id = _require_id(model, mujoco.mjtObj.mjOBJ_JOINT, BOX_JOINT_NAME)
+    |                                       ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+   --> evaluation/grip/scene.py:287:40
+    |
+287 |     floor_geom_id = _require_id(model, mujoco.mjtObj.mjOBJ_GEOM, "floor")
+    |                                        ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:329:12
+    |
+329 |     model: mujoco.MjModel, contract: SceneContract
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtCone`
+   --> evaluation/grip/scene.py:332:30
+    |
+332 |     if model.opt.cone != int(mujoco.mjtCone.mjCONE_ELLIPTIC):
+    |                              ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:391:16
+    |
+391 |         model: mujoco.MjModel,
+    |                ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:441:17
+    |
+441 |         probe = mujoco.MjData(model)
+    |                 ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_resetDataKeyframe`
+   --> evaluation/grip/scene.py:442:9
+    |
+442 |         mujoco.mj_resetDataKeyframe(model, probe, 0)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/scene.py:446:9
+    |
+446 |         mujoco.mj_forward(model, probe)
+    |         ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:471:41
+    |
+471 |     def read_right_arm_qpos(self, data: mujoco.MjData) -> np.ndarray:
+    |                                         ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:478:40
+    |
+478 |     def read_left_arm_qpos(self, data: mujoco.MjData) -> np.ndarray:
+    |                                        ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:485:46
+    |
+485 |     def read_right_ee_pose_world(self, data: mujoco.MjData) -> np.ndarray:
+    |                                              ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mju_mat2Quat`
+   --> evaluation/grip/scene.py:489:9
+    |
+489 |         mujoco.mju_mat2Quat(quat, data.site_xmat[self.contract.right_ee_site_id])
+    |         ^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:503:15
+    |
+503 |         data: mujoco.MjData,
+    |               ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:561:39
+    |
+561 |     def sync_ik_from_data(self, data: mujoco.MjData) -> None:
+    |                                       ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> evaluation/grip/scene.py:580:12
+    |
+580 |     model: mujoco.MjModel,
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:589:6
+    |
+589 | ) -> mujoco.MjData:
+    |      ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> evaluation/grip/scene.py:595:12
+    |
+595 |     data = mujoco.MjData(model)
+    |            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_resetDataKeyframe`
+   --> evaluation/grip/scene.py:596:5
+    |
+596 |     mujoco.mj_resetDataKeyframe(model, data, 0)
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/scene.py:607:5
+    |
+607 |     mujoco.mj_forward(model, data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+   --> evaluation/grip/scene.py:616:9
+    |
+616 |         mujoco.mj_step(model, data)
+    |         ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> evaluation/grip/scene.py:617:5
+    |
+617 |     mujoco.mj_forward(model, data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtState`
+  --> evaluation/grip/snapshot.py:15:30
+   |
+15 | INTEGRATION_STATE_SPEC = int(mujoco.mjtState.mjSTATE_INTEGRATION)
+   |                              ^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> evaluation/grip/snapshot.py:32:12
+   |
+32 |     model: mujoco.MjModel,
+   |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/snapshot.py:33:11
+   |
+33 |     data: mujoco.MjData,
+   |           ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_stateSize`
+  --> evaluation/grip/snapshot.py:37:12
+   |
+37 |     size = mujoco.mj_stateSize(model, INTEGRATION_STATE_SPEC)
+   |            ^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_getState`
+  --> evaluation/grip/snapshot.py:39:5
+   |
+39 |     mujoco.mj_getState(model, data, state, INTEGRATION_STATE_SPEC)
+   |     ^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> evaluation/grip/snapshot.py:58:12
+   |
+58 |     model: mujoco.MjModel, snapshot: StateSnapshot
+   |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/snapshot.py:59:6
+   |
+59 | ) -> mujoco.MjData:
+   |      ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_stateSize`
+  --> evaluation/grip/snapshot.py:71:21
+   |
+71 |     expected_size = mujoco.mj_stateSize(model, INTEGRATION_STATE_SPEC)
+   |                     ^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/snapshot.py:78:12
+   |
+78 |     data = mujoco.MjData(model)
+   |            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_setState`
+  --> evaluation/grip/snapshot.py:79:5
+   |
+79 |     mujoco.mj_setState(model, data, state, INTEGRATION_STATE_SPEC)
+   |     ^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+  --> evaluation/grip/snapshot.py:80:5
+   |
+80 |     mujoco.mj_forward(model, data)
+   |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> evaluation/grip/views.py:37:28
+   |
+37 | def _finger_visuals(model: mujoco.MjModel, contract: SceneContract) -> list[int]:
+   |                            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjvOption`
+  --> evaluation/grip/views.py:40:22
+   |
+40 |     visible_groups = mujoco.MjvOption().geomgroup
+   |                      ^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> evaluation/grip/views.py:54:12
+   |
+54 |     model: mujoco.MjModel,
+   |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/views.py:57:15
+   |
+57 |     original: mujoco.MjData,
+   |               ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> evaluation/grip/views.py:61:19
+   |
+61 |     empty_close = mujoco.MjData(model)
+   |                   ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_kinematics`
+  --> evaluation/grip/views.py:67:5
+   |
+67 |     mujoco.mj_kinematics(model, empty_close)
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_camlight`
+  --> evaluation/grip/views.py:68:5
+   |
+68 |     mujoco.mj_camlight(model, empty_close)
+   |     ^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjvOption`
+  --> evaluation/grip/views.py:85:14
+   |
+85 |     option = mujoco.MjvOption()
+   |              ^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+  --> evaluation/grip/views.py:97:45
+   |
+97 |         mask = (segmentation[..., 1] == int(mujoco.mjtObj.mjOBJ_GEOM)) & np.isin(
+   |                                             ^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `openarm_driver`
+  --> hardware_node.py:28:10
+   |
+28 |     from openarm_driver import Config, SingleArmDriver
+   |          ^^^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. /tmp/jev-hierarchy-audit-uMV6VfR5 (first-party code)
+info:   2. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   3. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-union-attribute]: Attribute `last_command` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:167:23
+    |
+167 |         self.origin = self.driver.last_command.copy()
+    |                       ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `disable` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:231:13
+    |
+231 |             self.driver.disable()
+    |             ^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `fetch_state` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:252:17
+    |
+252 |                 self.driver.fetch_state()
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `get_health` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:255:33
+    |
+255 |                 statuses, bus = self.driver.get_health()
+    |                                 ^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `start` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:278:20
+    |
+278 |                 if self.driver.start() is False:
+    |                    ^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `safety_stop_reason` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:280:25
+    |
+280 |                         self.driver.safety_stop_reason or "driver rejected startup"
+    |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `fetch_state` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:288:17
+    |
+288 |                 self.driver.fetch_state()
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `get_health` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:289:31
+    |
+289 |                 statuses, _ = self.driver.get_health()
+    |                               ^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `last_command` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:309:36
+    |
+309 |                 if not np.allclose(self.driver.last_command, target, atol=1e-5, rtol=0):
+    |                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `last_command` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:318:31
+    |
+318 |                 self.origin = self.driver.last_command.copy()
+    |                               ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `send_position` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:334:16
+    |
+334 |             if self.driver.send_position(command) is False:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `fetch_position` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:366:28
+    |
+366 |                 measured = self.driver.fetch_position()
+    |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `send_position` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:375:16
+    |
+375 |             if self.driver.send_position(command) is False:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `fetch_state` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:392:37
+    |
+392 |                 for name, values in self.driver.fetch_state().items()
+    |                                     ^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `get_health` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:394:29
+    |
+394 |             statuses, bus = self.driver.get_health()
+    |                             ^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `last_command` is not defined on `None` in union `None | Unknown`
+   --> hardware_node.py:406:30
+    |
+406 |                 command_qpos=self.driver.last_command.tolist(),
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[import-not-found]: Cannot resolve imported module `evaluation.grip.benchmark`
+  --> run-grip-cuda.py:17:6
+   |
+17 | from evaluation.grip.benchmark import main
+   |      ^^^^^^^^^^^^^^^^^^^^^^^^^
+info: Searched in the following paths during module resolution:
+info:   1. vendored://stdlib (stdlib typeshed stubs vendored by ty)
+info:   2. /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages (site-packages)
+info: make sure your Python environment is properly configured: https://docs.astral.sh/ty/modules/#python-environment
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+  --> tests/fake_hardware.py:47:22
+   |
+47 |         self.model = mujoco.MjModel.from_xml_path(om.openarm_pedestal_xml())
+   |                      ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+  --> tests/fake_hardware.py:48:36
+   |
+48 |         self.data, self.resolver = mujoco.MjData(self.model), JointResolver(self.model)
+   |                                    ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+  --> tests/fake_hardware.py:62:9
+   |
+62 |         mujoco.mj_forward(self.model, self.data)
+   |         ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+  --> tests/fake_hardware.py:90:13
+   |
+90 |             mujoco.mj_step(self.model, self.data)
+   |             ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> tests/test_bridge.py:969:17
+    |
+969 |         model = mujoco.MjModel.from_xml_path(openarm_mujoco.openarm_pedestal_xml())
+    |                 ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> tests/test_bridge.py:970:26
+    |
+970 |         data, resolver = mujoco.MjData(model), JointResolver(model)
+    |                          ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> tests/test_bridge.py:983:9
+    |
+983 |         mujoco.mj_forward(model, data)
+    |         ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+   --> tests/test_bridge.py:985:13
+    |
+985 |             mujoco.mj_step(model, data)
+    |             ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_step`
+    --> tests/test_bridge.py:1057:17
+     |
+1057 |                 mujoco.mj_step(model, data)
+     |                 ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+    --> tests/test_bridge.py:1274:13
+     |
+1274 |     model = mujoco.MjModel.from_xml_path(openarm_mujoco.openarm_pedestal_xml())
+     |             ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+    --> tests/test_bridge.py:1275:12
+     |
+1275 |     data = mujoco.MjData(model)
+     |            ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_resetDataKeyframe`
+    --> tests/test_bridge.py:1276:5
+     |
+1276 |     mujoco.mj_resetDataKeyframe(
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_name2id`
+    --> tests/test_bridge.py:1277:22
+     |
+1277 |         model, data, mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_KEY, "home")
+     |                      ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtObj`
+    --> tests/test_bridge.py:1277:47
+     |
+1277 |         model, data, mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_KEY, "home")
+     |                                               ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+    --> tests/test_bridge.py:1279:5
+     |
+1279 |     mujoco.mj_forward(model, data)
+     |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+    --> tests/test_bridge.py:1286:5
+     |
+1286 |     mujoco.mj_forward(model, data)
+     |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+    --> tests/test_bridge.py:1333:9
+     |
+1333 |         mujoco.mj_forward(model, data)
+     |         ^^^^^^^^^^^^^^^^^
+
+error[no-matching-overload]: No overload of `Popen.__init__` matches arguments
+  --> tests/test_dataflow.py:76:19
+   |
+76 |           process = subprocess.Popen(
+   |  ___________________^
+77 | |             [shutil.which("dora"), "run", str(graph_path), "--stop-after", "20s"],
+78 | |             cwd=root,
+79 | |             env=environment,
+80 | |             stdout=log,
+81 | |             stderr=subprocess.STDOUT,
+82 | |         )
+   | |_________^
+info: First overload defined here
+    --> stdlib/subprocess.pyi:1326:9
+     |
+1326 | /         @overload  # encoding is str
+1327 | |         def __init__(
+1328 | |             self: Popen[str],
+1329 | |             args: _CMD,
+1330 | |             bufsize: int = -1,
+1331 | |             executable: StrOrBytesPath | None = None,
+1332 | |             stdin: _FILE | None = None,
+1333 | |             stdout: _FILE | None = None,
+1334 | |             stderr: _FILE | None = None,
+1335 | |             preexec_fn: Callable[[], object] | None = None,
+1336 | |             close_fds: bool = True,
+1337 | |             shell: bool = False,
+1338 | |             cwd: StrOrBytesPath | None = None,
+1339 | |             env: _ENV | None = None,
+1340 | |             universal_newlines: bool | None = None,
+1341 | |             startupinfo: Any | None = None,
+1342 | |             creationflags: int = 0,
+1343 | |             restore_signals: bool = True,
+1344 | |             start_new_session: bool = False,
+1345 | |             pass_fds: Collection[int] = (),
+1346 | |             *,
+1347 | |             text: bool | None = None,
+1348 | |             encoding: str,
+1349 | |             errors: str | None = None,
+1350 | |             user: str | int | None = None,
+1351 | |             group: str | int | None = None,
+1352 | |             extra_groups: Iterable[str | int] | None = None,
+1353 | |             umask: int = -1,
+1354 | |             pipesize: int = -1,
+1355 | |             process_group: int | None = None,
+1356 | |         ) -> None:
+1357 | |             """Create new Popen instance."""
+     | |____________________________________________^ First overload defined here
+info: Possible overloads for bound method `__init__`:
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, *, universal_newlines: Literal[True], startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[True] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[True], encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[bytes], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[False] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[False] | None = None, encoding: None = None, errors: None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[Any], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+
+error[no-matching-overload]: No overload of `Popen.__init__` matches arguments
+   --> tests/test_dataflow.py:205:19
+    |
+205 |           process = subprocess.Popen(
+    |  ___________________^
+206 | |             [shutil.which("dora"), "run", str(graph_path), "--stop-after", "60s"],
+207 | |             cwd=root,
+208 | |             stdout=log,
+209 | |             stderr=subprocess.STDOUT,
+210 | |         )
+    | |_________^
+info: First overload defined here
+    --> stdlib/subprocess.pyi:1326:9
+     |
+1326 | /         @overload  # encoding is str
+1327 | |         def __init__(
+1328 | |             self: Popen[str],
+1329 | |             args: _CMD,
+1330 | |             bufsize: int = -1,
+1331 | |             executable: StrOrBytesPath | None = None,
+1332 | |             stdin: _FILE | None = None,
+1333 | |             stdout: _FILE | None = None,
+1334 | |             stderr: _FILE | None = None,
+1335 | |             preexec_fn: Callable[[], object] | None = None,
+1336 | |             close_fds: bool = True,
+1337 | |             shell: bool = False,
+1338 | |             cwd: StrOrBytesPath | None = None,
+1339 | |             env: _ENV | None = None,
+1340 | |             universal_newlines: bool | None = None,
+1341 | |             startupinfo: Any | None = None,
+1342 | |             creationflags: int = 0,
+1343 | |             restore_signals: bool = True,
+1344 | |             start_new_session: bool = False,
+1345 | |             pass_fds: Collection[int] = (),
+1346 | |             *,
+1347 | |             text: bool | None = None,
+1348 | |             encoding: str,
+1349 | |             errors: str | None = None,
+1350 | |             user: str | int | None = None,
+1351 | |             group: str | int | None = None,
+1352 | |             extra_groups: Iterable[str | int] | None = None,
+1353 | |             umask: int = -1,
+1354 | |             pipesize: int = -1,
+1355 | |             process_group: int | None = None,
+1356 | |         ) -> None:
+1357 | |             """Create new Popen instance."""
+     | |____________________________________________^ First overload defined here
+info: Possible overloads for bound method `__init__`:
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, *, universal_newlines: Literal[True], startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[True] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[True], encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[bytes], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[False] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[False] | None = None, encoding: None = None, errors: None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[Any], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+
+error[missing-attribute]: Module `mujoco` has no member `mjtState`
+   --> tests/test_grip_benchmark.py:107:39
+    |
+107 |     assert snapshot.state_spec == int(mujoco.mjtState.mjSTATE_INTEGRATION)
+    |                                       ^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_stateSize`
+   --> tests/test_grip_benchmark.py:109:35
+    |
+109 |     assert snapshot.state.size == mujoco.mj_stateSize(
+    |                                   ^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mjtState`
+   --> tests/test_grip_benchmark.py:110:16
+    |
+110 |         model, mujoco.mjtState.mjSTATE_INTEGRATION
+    |                ^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> tests/test_grip_benchmark.py:262:21
+    |
+262 |     floating_data = mujoco.MjData(model)
+    |                     ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_resetDataKeyframe`
+   --> tests/test_grip_benchmark.py:263:5
+    |
+263 |     mujoco.mj_resetDataKeyframe(model, floating_data, 0)
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> tests/test_grip_benchmark.py:275:5
+    |
+275 |     mujoco.mj_forward(model, floating_data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjModel`
+   --> tests/test_grip_benchmark.py:508:12
+    |
+508 |     cell = mujoco.MjModel.from_xml_path(openarm_cell_xml())
+    |            ^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> tests/test_grip_benchmark.py:509:32
+    |
+509 |     cell_data, pedestal_data = mujoco.MjData(cell), mujoco.MjData(pedestal)
+    |                                ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `MjData`
+   --> tests/test_grip_benchmark.py:509:53
+    |
+509 |     cell_data, pedestal_data = mujoco.MjData(cell), mujoco.MjData(pedestal)
+    |                                                     ^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> tests/test_grip_benchmark.py:510:5
+    |
+510 |     mujoco.mj_forward(cell, cell_data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[missing-attribute]: Module `mujoco` has no member `mj_forward`
+   --> tests/test_grip_benchmark.py:511:5
+    |
+511 |     mujoco.mj_forward(pedestal, pedestal_data)
+    |     ^^^^^^^^^^^^^^^^^
+
+error[no-matching-overload]: No overload of function `assert_allclose` matches arguments
+   --> tests/test_hardware_workflow.py:242:5
+    |
+242 | /     np.testing.assert_allclose(
+243 | |         w.worker.origin,
+244 | |         held if cause == "disable" else w.driver.last_command,
+245 | |         atol=0.05,
+246 | |     )
+    | |_____^
+info: First overload defined here
+   --> /home/hapticslab/workspaces/nishi/src/openarm-controller-touchdesigner/.venv/lib/python3.11/site-packages/numpy/testing/_private/utils.pyi:325:1
+    |
+325 | / @overload
+326 | | def assert_allclose(
+327 | |     actual: _ArrayLikeTD64_co,
+328 | |     desired: _ArrayLikeTD64_co,
+329 | |     rtol: float = 1e-7,
+330 | |     atol: float = 0,
+331 | |     equal_nan: bool = True,
+332 | |     err_msg: object = "",
+333 | |     verbose: bool = True,
+334 | |     *,
+335 | |     strict: bool = False,
+336 | | ) -> None: ...
+    | |______________^ First overload defined here
+info: Possible overloads for function `assert_allclose`:
+info:   (actual: _SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any] | timedelta64[timedelta | int | None]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any] | timedelta64[timedelta | int | None]]]] | int | _NestedSequence[int], desired: _SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any] | timedelta64[timedelta | int | None]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any] | timedelta64[timedelta | int | None]]]] | int | _NestedSequence[int], rtol: float = ..., atol: float = 0, equal_nan: builtins.bool = True, err_msg: object = "", verbose: builtins.bool = True, *, strict: builtins.bool = False) -> None
+info:   (actual: _SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, complex]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, complex]]]] | complex | ... omitted 3 union elements, desired: _SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, complex]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, complex]]]] | complex | ... omitted 3 union elements, rtol: float = ..., atol: float = 0, equal_nan: builtins.bool = True, err_msg: object = "", verbose: builtins.bool = True, *, strict: builtins.bool = False) -> None
+
+error[missing-attribute]: Module `mujoco` has no member `mju_mulQuat`
+   --> tests/test_hardware_workflow.py:484:13
+    |
+484 |             mujoco.mju_mulQuat(
+    |             ^^^^^^^^^^^^^^^^^^
+
+error[missing-union-attribute]: Attribute `copy` is not defined on `None` in union `None | Unknown`
+   --> tests/test_hardware_workflow.py:522:14
+    |
+522 |     origin = w.worker.origin.copy()
+    |              ^^^^^^^^^^^^^^^^^^^^
+
+error[no-matching-overload]: No overload of `Popen.__init__` matches arguments
+   --> tests/test_physics.py:125:19
+    |
+125 |           process = subprocess.Popen(
+    |  ___________________^
+126 | |             [shutil.which("dora"), "run", str(graph_path), "--stop-after", "30s"],
+127 | |             cwd=root,
+128 | |             env=environment,
+129 | |             stdout=log,
+130 | |             stderr=subprocess.STDOUT,
+131 | |         )
+    | |_________^
+info: First overload defined here
+    --> stdlib/subprocess.pyi:1326:9
+     |
+1326 | /         @overload  # encoding is str
+1327 | |         def __init__(
+1328 | |             self: Popen[str],
+1329 | |             args: _CMD,
+1330 | |             bufsize: int = -1,
+1331 | |             executable: StrOrBytesPath | None = None,
+1332 | |             stdin: _FILE | None = None,
+1333 | |             stdout: _FILE | None = None,
+1334 | |             stderr: _FILE | None = None,
+1335 | |             preexec_fn: Callable[[], object] | None = None,
+1336 | |             close_fds: bool = True,
+1337 | |             shell: bool = False,
+1338 | |             cwd: StrOrBytesPath | None = None,
+1339 | |             env: _ENV | None = None,
+1340 | |             universal_newlines: bool | None = None,
+1341 | |             startupinfo: Any | None = None,
+1342 | |             creationflags: int = 0,
+1343 | |             restore_signals: bool = True,
+1344 | |             start_new_session: bool = False,
+1345 | |             pass_fds: Collection[int] = (),
+1346 | |             *,
+1347 | |             text: bool | None = None,
+1348 | |             encoding: str,
+1349 | |             errors: str | None = None,
+1350 | |             user: str | int | None = None,
+1351 | |             group: str | int | None = None,
+1352 | |             extra_groups: Iterable[str | int] | None = None,
+1353 | |             umask: int = -1,
+1354 | |             pipesize: int = -1,
+1355 | |             process_group: int | None = None,
+1356 | |         ) -> None:
+1357 | |             """Create new Popen instance."""
+     | |____________________________________________^ First overload defined here
+info: Possible overloads for bound method `__init__`:
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, *, universal_newlines: Literal[True], startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[str], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[True] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[True], encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[bytes], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: Literal[False] | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: Literal[False] | None = None, encoding: None = None, errors: None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+info:   (self: Popen[Any], args: Sequence[str | bytes | PathLike[str] | PathLike[bytes]] | bytes | PathLike[str] | PathLike[bytes], bufsize: int = -1, executable: str | bytes | PathLike[str] | PathLike[bytes] | None = None, stdin: int | IO[Any] | None = None, stdout: int | IO[Any] | None = None, stderr: int | IO[Any] | None = None, preexec_fn: (() -> object) | None = None, close_fds: bool = True, shell: bool = False, cwd: str | bytes | PathLike[str] | PathLike[bytes] | None = None, env: Mapping[bytes, str | bytes | PathLike[str] | PathLike[bytes]] | Mapping[str, str | bytes | PathLike[str] | PathLike[bytes]] | None = None, universal_newlines: bool | None = None, startupinfo: Any | None = None, creationflags: int = 0, restore_signals: bool = True, start_new_session: bool = False, pass_fds: Collection[int] = ..., *, text: bool | None = None, encoding: str | None = None, errors: str | None = None, user: str | int | None = None, group: str | int | None = None, extra_groups: Iterable[str | int] | None = None, umask: int = -1, pipesize: int = -1, process_group: int | None = None) -> None
+
+Found 204 diagnostics

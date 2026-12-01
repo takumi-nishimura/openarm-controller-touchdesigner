@@ -1,0 +1,56 @@
+{
+  "independently_replayed_endpoint_and_retry": 20,
+  "metrics": {
+    "rgb": {
+      "n": 20,
+      "first_held": 10,
+      "final_held": 20,
+      "first_miss_recovered": 10,
+      "empty_advance": 0,
+      "unneeded_retry": 10,
+      "first_held_without_confirmed_final_hold": 0,
+      "invalid_retry": 0,
+      "retries": 20,
+      "median_ms": 21.139706019312143
+    },
+    "tactile": {
+      "n": 20,
+      "first_held": 10,
+      "final_held": 20,
+      "first_miss_recovered": 10,
+      "empty_advance": 0,
+      "unneeded_retry": 0,
+      "first_held_without_confirmed_final_hold": 0,
+      "invalid_retry": 0,
+      "retries": 10,
+      "median_ms": 9.666938334703445
+    },
+    "threshold": {
+      "n": 20,
+      "first_held": 10,
+      "final_held": 20,
+      "first_miss_recovered": 10,
+      "empty_advance": 0,
+      "unneeded_retry": 0,
+      "first_held_without_confirmed_final_hold": 0,
+      "invalid_retry": 0,
+      "retries": 10
+    },
+    "always_advance": {
+      "n": 20,
+      "first_held": 10,
+      "final_held": 10,
+      "first_miss_recovered": 0,
+      "empty_advance": 10,
+      "unneeded_retry": 0,
+      "first_held_without_confirmed_final_hold": 0,
+      "invalid_retry": 0,
+      "retries": 0
+    }
+  },
+  "upper": {
+    "held": "transfer",
+    "missed": "retry",
+    "unavailable": "retry"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "matched_fixed_menus": 16,
+  "hue_correct": 64,
+  "llm_same_as_compiled": 32,
+  "plans": {
+    "warm": {
+      "hue": "orange",
+      "rank": "highest_hold_score"
+    },
+    "cool": {
+      "hue": "blue",
+      "rank": "highest_hold_score"
+    }
+  },
+  "goal_specific_counts": {
+    "compiled": {
+      "warm": 15,
+      "cool": 14,
+      "both": 29,
+      "both_goals_per_menu": 13
+    },
+    "llm": {
+      "warm": 15,
+      "cool": 14,
+      "both": 29,
+      "both_goals_per_menu": 13
+    },
+    "wrong_goal": {
+      "warm": 0,
+      "cool": 0,
+      "both": 0,
+      "both_goals_per_menu": 0
+    },
+    "wrong_scores": {
+      "warm": 1,
+      "cool": 3,
+      "both": 4,
+      "both_goals_per_menu": 0
+    },
+    "oracle_color": {
+      "warm": 15,
+      "cool": 14,
+      "both": 29,
+      "both_goals_per_menu": 13
+    },
+    "ignore_goal": {
+      "warm": 10,
+      "cool": 5,
+      "both": 15,
+      "both_goals_per_menu": 0
+    },
+    "color_only": {
+      "warm": 8.0,
+      "cool": 8.0,
+      "both": 16.0
+    },
+    "oracle": {
+      "warm": 16,
+      "cool": 16,
+      "both": 32
+    }
+  },
+  "verified_usd": 0.016342
+}

@@ -1,0 +1,1736 @@
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/escalate/run.py:26:13
+   |
+24 |       assert hashlib.sha256(image).hexdigest() == row["sha256"]
+25 |       content = [{"type":"input_text","text":row["text"]},{"type":"input_image","image_url":"data:image/png;base64,"+base64.b64encode(…
+26 |       payload=dict(model="gpt-6-sol",service_tier="default",store=False,reasoning={"effort":"low"},
+   |  _____________^
+27 | |                  max_output_tokens=768,input=[{"role":"user","content":content}],
+28 | |                  text={"format":{"type":"json_schema","name":"judgment","strict":True,"schema":SCHEMA}})
+   | |________________________________________________________________________________________________________^
+29 |       req=Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+os.enviro…
+30 |       start=time.monotonic()
+   |
+help: Rewrite as a literal
+   |
+25 |     content = [{"type":"input_text","text":row["text"]},{"type":"input_image","image_url":"data:image/png;base64,"+base64.b64encode(image).decode()}]
+   -     payload=dict(model="gpt-6-sol",service_tier="default",store=False,reasoning={"effort":"low"},
+   -                  max_output_tokens=768,input=[{"role":"user","content":content}],
+   -                  text={"format":{"type":"json_schema","name":"judgment","strict":True,"schema":SCHEMA}})
+26 +     payload={"model": "gpt-6-sol","service_tier": "default","store": False,"reasoning": {"effort":"low"},
+27 +                  "max_output_tokens": 768,"input": [{"role":"user","content":content}],
+28 +                  "text": {"format":{"type":"json_schema","name":"judgment","strict":True,"schema":SCHEMA}}}
+29 |     req=Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+os.environ["OPENAI_API_KEY"],"Content-Type":"application/json"})
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/escalate/run.py:35:12
+   |
+33 |     cost=(2*body["usage"]["input_tokens"]+10*body["usage"]["output_tokens"])/1e6
+34 |     assert cost < .02 and body["service_tier"]=="default"
+35 |     return dict(sample=row["sample"],arm=row["arm"],duration_s=time.monotonic()-start,body=body,estimated_usd=cost)
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+34 |     assert cost < .02 and body["service_tier"]=="default"
+   -     return dict(sample=row["sample"],arm=row["arm"],duration_s=time.monotonic()-start,body=body,estimated_usd=cost)
+35 +     return {"sample": row["sample"],"arm": row["arm"],"duration_s": time.monotonic()-start,"body": body,"estimated_usd": cost}
+36 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/escalate/run.py:47:21
+   |
+45 |         if arm=="advice":
+46 |             text+=f" A local visual monitor estimates {answer['choice']} with held score {answer['probabilities']['held']:.6f} on a ze…
+47 |         rows.append(dict(sample=sid,arm=arm,text=text,sha256=d["sha256"][0]))
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+48 |     assert len(rows)==128
+49 |     random.Random(1207).shuffle(rows)
+   |
+help: Rewrite as a literal
+   |
+46 |             text+=f" A local visual monitor estimates {answer['choice']} with held score {answer['probabilities']['held']:.6f} on a zero-to-one scale; the monitor may be mistaken."
+   -         rows.append(dict(sample=sid,arm=arm,text=text,sha256=d["sha256"][0]))
+47 +         rows.append({"sample": sid,"arm": arm,"text": text,"sha256": d["sha256"][0]})
+48 |     assert len(rows)==128
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/escalate/score.py:33:21
+   |
+31 | …
+32 | …ed in opts.items():
+33 | …ame]=dict(correct=sum(v==labels[s] for s,v in pred.items()),tp=sum(v and labels[s] for s,v in pred.items()),fp=sum(v and not labels[s] for s,v in pred.items()))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+34 | …ary.json").write_text(json.dumps(dict(results=stats,random_expected=(stats["image"]["correct"]+stats["d1"]["correct"])/2,
+35 | …s={arm:median(r["duration_s"] for r in calls if r["arm"]==arm) for arm in ["image","advice"]},estimated_usd=sum(r["estimated_usd"] for r in calls)),indent=2))
+   |
+help: Rewrite as a literal
+   |
+32 |     for name,pred in opts.items():
+   -         stats[name]=dict(correct=sum(v==labels[s] for s,v in pred.items()),tp=sum(v and labels[s] for s,v in pred.items()),fp=sum(v and not labels[s] for s,v in pred.items()))
+33 +         stats[name]={"correct": sum(v==labels[s] for s,v in pred.items()),"tp": sum(v and labels[s] for s,v in pred.items()),"fp": sum(v and not labels[s] for s,v in pred.items())}
+34 |     (ROOT/"summary.json").write_text(json.dumps(dict(results=stats,random_expected=(stats["image"]["correct"]+stats["d1"]["correct"])/2,
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/escalate/score.py:34:49
+   |
+32 |   …
+33 |   …labels[s] for s,v in pred.items()),tp=sum(v and labels[s] for s,v in pred.items()),fp=sum(v and not labels[s] for s,v in pred.items…
+34 |   …n.dumps(dict(results=stats,random_expected=(stats["image"]["correct"]+stats["d1"]["correct"])/2,
+   |  __________^
+35 | | …_s"] for r in calls if r["arm"]==arm) for arm in ["image","advice"]},estimated_usd=sum(r["estimated_usd"] for r in calls)),indent=2…
+   | |___________________________________________________________________________________________________________________________^
+help: Rewrite as a literal
+   |
+33 |         stats[name]=dict(correct=sum(v==labels[s] for s,v in pred.items()),tp=sum(v and labels[s] for s,v in pred.items()),fp=sum(v and not labels[s] for s,v in pred.items()))
+   -     (ROOT/"summary.json").write_text(json.dumps(dict(results=stats,random_expected=(stats["image"]["correct"]+stats["d1"]["correct"])/2,
+   -         median_s={arm:median(r["duration_s"] for r in calls if r["arm"]==arm) for arm in ["image","advice"]},estimated_usd=sum(r["estimated_usd"] for r in calls)),indent=2))
+34 +     (ROOT/"summary.json").write_text(json.dumps({"results": stats,"random_expected": (stats["image"]["correct"]+stats["d1"]["correct"])/2,
+35 +         "median_s": {arm:median(r["duration_s"] for r in calls if r["arm"]==arm) for arm in ["image","advice"]},"estimated_usd": sum(r["estimated_usd"] for r in calls)},indent=2))
+36 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/detect.py:32:34
+   |
+30 |               media = [ImageInput(p.read_bytes()) for p in paths]
+31 |               result = runtime.predict(question, media)
+32 |               out.write(json.dumps(dict(sample=path.stem, view=view, order=order,
+   |  __________________________________^
+33 | |                                       sha256=[hashlib.sha256(m.rgb_bytes).hexdigest() for m in media],result=result))+"\n")
+   | |____________________________________________________________________________________________________________________^
+help: Rewrite as a literal
+   |
+31 |             result = runtime.predict(question, media)
+   -             out.write(json.dumps(dict(sample=path.stem, view=view, order=order,
+   -                                       sha256=[hashlib.sha256(m.rgb_bytes).hexdigest() for m in media],result=result))+"\n")
+32 +             out.write(json.dumps({"sample": path.stem, "view": view, "order": order,
+33 +                                       "sha256": [hashlib.sha256(m.rgb_bytes).hexdigest() for m in media],"result": result})+"\n")
+34 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/render.py:35:28
+   |
+33 |               rgb, _ = camera.capture(data)
+34 |               path = write_png_rgb(ROOT / "post" / f"{sid}.png", rgb)
+35 |               records.append(dict(sample=sid, group=row["group"], label=result.label,
+   |  ____________________________^
+36 | |                                 end_simulation_s=data.time, sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+   | |_________________________________________________________________________________________________________________^
+37 |       (ROOT / "post.json").write_text(json.dumps(records, indent=2))
+   |
+help: Rewrite as a literal
+   |
+34 |             path = write_png_rgb(ROOT / "post" / f"{sid}.png", rgb)
+   -             records.append(dict(sample=sid, group=row["group"], label=result.label,
+   -                                 end_simulation_s=data.time, sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+35 +             records.append({"sample": sid, "group": row["group"], "label": result.label,
+36 +                                 "end_simulation_s": data.time, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
+37 |     (ROOT / "post.json").write_text(json.dumps(records, indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/score.py:35:49
+   |
+33 |                 summary[name]["empty_transfer"] += not label and action=="transfer"
+34 |                 summary[name]["missed_transfer"] += label and action!="transfer"
+35 |     (ROOT/"summary.json").write_text(json.dumps(dict(results=summary,estimated_usd=sum(r["estimated_usd"] for r in upper_rows)),indent…
+   |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+34 |                 summary[name]["missed_transfer"] += label and action!="transfer"
+   -     (ROOT/"summary.json").write_text(json.dumps(dict(results=summary,estimated_usd=sum(r["estimated_usd"] for r in upper_rows)),indent=2))
+35 +     (ROOT/"summary.json").write_text(json.dumps({"results": summary,"estimated_usd": sum(r["estimated_usd"] for r in upper_rows)},indent=2))
+36 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/upper.py:23:23
+   |
+21 | …[]
+22 | …t, retries in itertools.product(["held", "missed", "unavailable"], [0, 1]):
+23 | …s.append(dict(report=report, retries=retries, prompt=f"{PROMPT}\nMonitor estimate: {report}. Remaining retries: {retries}."))
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+24 | …upper-inputs.json").write_text(json.dumps(trials, indent=2))
+25 | …{"type":"object","properties":{"action":{"type":"string","enum":ACTIONS}},"required":["action"],"additionalProperties":False}
+   |
+help: Rewrite as a literal
+   |
+22 |     for report, retries in itertools.product(["held", "missed", "unavailable"], [0, 1]):
+   -         trials.append(dict(report=report, retries=retries, prompt=f"{PROMPT}\nMonitor estimate: {report}. Remaining retries: {retries}."))
+23 +         trials.append({"report": report, "retries": retries, "prompt": f"{PROMPT}\nMonitor estimate: {report}. Remaining retries: {retries}."})
+24 |     (ROOT / "upper-inputs.json").write_text(json.dumps(trials, indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/upper.py:30:23
+   |
+28 |       with (ROOT / "upper.jsonl").open("x", buffering=1) as out:
+29 |           for trial in trials:
+30 |               payload = dict(model="gpt-6-sol", service_tier="default", store=False, reasoning={"effort":"low"},
+   |  _______________________^
+31 | |                            max_output_tokens=768, input=trial["prompt"],
+32 | |                            text={"format":{"type":"json_schema","name":"next_action","strict":True,"schema":schema}})
+   | |_____________________________________________________________________________________________________________________^
+33 |               request = Request("https://api.openai.com/v1/responses", data=json.dumps(payload).encode(),
+34 |                                 headers={"Authorization":"Bearer "+os.environ["OPENAI_API_KEY"],"Content-Type":"application/json"})
+   |
+help: Rewrite as a literal
+   |
+29 |         for trial in trials:
+   -             payload = dict(model="gpt-6-sol", service_tier="default", store=False, reasoning={"effort":"low"},
+   -                            max_output_tokens=768, input=trial["prompt"],
+   -                            text={"format":{"type":"json_schema","name":"next_action","strict":True,"schema":schema}})
+30 +             payload = {"model": "gpt-6-sol", "service_tier": "default", "store": False, "reasoning": {"effort":"low"},
+31 +                            "max_output_tokens": 768, "input": trial["prompt"],
+32 +                            "text": {"format":{"type":"json_schema","name":"next_action","strict":True,"schema":schema}}}
+33 |             request = Request("https://api.openai.com/v1/responses", data=json.dumps(payload).encode(),
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/feedback/upper.py:39:34
+   |
+37 |             usage=body["usage"]
+38 |             cost=(2*usage["input_tokens"]+10*usage["output_tokens"])/1e6
+39 |             out.write(json.dumps(dict(report=trial["report"],retries=trial["retries"],body=body,estimated_usd=cost))+"\n")
+   |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+40 |             assert cost<reservation and body["status"]=="completed" and body["service_tier"]=="default"
+   |
+help: Rewrite as a literal
+   |
+38 |             cost=(2*usage["input_tokens"]+10*usage["output_tokens"])/1e6
+   -             out.write(json.dumps(dict(report=trial["report"],retries=trial["retries"],body=body,estimated_usd=cost))+"\n")
+39 +             out.write(json.dumps({"report": trial["report"],"retries": trial["retries"],"body": body,"estimated_usd": cost})+"\n")
+40 |             assert cost<reservation and body["status"]=="completed" and body["service_tier"]=="default"
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/grasp/prepare.py:42:13
+   |
+40 |           values = sham if arm == "sham" else true
+41 |           requests.append(
+42 | /             dict(
+43 | |                 group=g,
+44 | |                 arm=arm,
+45 | |                 ids=ids[k:] + ids[:k],
+46 | |                 digests=digests[k:] + digests[:k],
+47 | |                 scores=None if arm.startswith("raw") else values[k:] + values[:k],
+48 | |             )
+   | |_____________^
+49 |           )
+50 |   rng.shuffle(requests)
+   |
+help: Rewrite as a literal
+   |
+41 |         requests.append(
+   -             dict(
+   -                 group=g,
+   -                 arm=arm,
+   -                 ids=ids[k:] + ids[:k],
+   -                 digests=digests[k:] + digests[:k],
+   -                 scores=None if arm.startswith("raw") else values[k:] + values[:k],
+   -             )
+42 +             {
+43 +                 "group": g,
+44 +                 "arm": arm,
+45 +                 "ids": ids[k:] + ids[:k],
+46 +                 "digests": digests[k:] + digests[:k],
+47 +                 "scores": None if arm.startswith("raw") else values[k:] + values[:k],
+48 +             }
+49 |         )
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/grasp/run.py:89:12
+   |
+87 |           else None
+88 |       )
+89 |       return dict(
+   |  ____________^
+90 | |         index=index,
+91 | |         ms=1000 * (perf_counter() - start),
+92 | |         http=status,
+93 | |         error=error,
+94 | |         detail=detail,
+95 | |         refusal=refusal,
+96 | |         choice=choice,
+97 | |         body=body,
+98 | |         estimated_usd=price,
+99 | |     )
+   | |_____^
+help: Rewrite as a literal
+    |
+88  |     )
+    -     return dict(
+    -         index=index,
+    -         ms=1000 * (perf_counter() - start),
+    -         http=status,
+    -         error=error,
+    -         detail=detail,
+    -         refusal=refusal,
+    -         choice=choice,
+    -         body=body,
+    -         estimated_usd=price,
+    -     )
+89  +     return {
+90  +         "index": index,
+91  +         "ms": 1000 * (perf_counter() - start),
+92  +         "http": status,
+93  +         "error": error,
+94  +         "detail": detail,
+95  +         "refusal": refusal,
+96  +         "choice": choice,
+97  +         "body": body,
+98  +         "estimated_usd": price,
+99  +     }
+100 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+C401 Unnecessary generator (rewrite as a set comprehension)
+  --> evaluation/grip/report/hierarchy-2026-12-02/grasp/score.py:14:24
+   |
+12 | reqs = json.loads((D / "requests.json").read_text())
+13 | raw = list(map(json.loads, (D / "responses.jsonl").read_text().splitlines()))
+14 | assert len(raw) == len(set(r["index"] for r in raw))
+   |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+15 | responses = {r["index"]: r for r in raw}
+16 | cells = defaultdict(dict)
+   |
+help: Rewrite as a set comprehension
+   |
+13 | raw = list(map(json.loads, (D / "responses.jsonl").read_text().splitlines()))
+   - assert len(raw) == len(set(r["index"] for r in raw))
+14 + assert len(raw) == len({r["index"] for r in raw})
+15 | responses = {r["index"]: r for r in raw}
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/grasp/score.py:40:12
+   |
+38 |       losses = sum(x[1] < y[1] for x, y in pairs)
+39 |       n = wins + losses
+40 |       return dict(
+   |  ____________^
+41 | |         gains=wins,
+42 | |         losses=losses,
+43 | |         p_one_sided=sum(math.comb(n, k) for k in range(wins, n + 1)) / 2**n,
+44 | |         same_valid_candidate=sum(x[0] is not None and x[0] == y[0] for x, y in pairs),
+45 | |     )
+   | |_____^
+help: Rewrite as a literal
+   |
+39 |     n = wins + losses
+   -     return dict(
+   -         gains=wins,
+   -         losses=losses,
+   -         p_one_sided=sum(math.comb(n, k) for k in range(wins, n + 1)) / 2**n,
+   -         same_valid_candidate=sum(x[0] is not None and x[0] == y[0] for x, y in pairs),
+   -     )
+40 +     return {
+41 +         "gains": wins,
+42 +         "losses": losses,
+43 +         "p_one_sided": sum(math.comb(n, k) for k in range(wins, n + 1)) / 2**n,
+44 +         "same_valid_candidate": sum(x[0] is not None and x[0] == y[0] for x, y in pairs),
+45 +     }
+46 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/grasp/score.py:61:11
+   |
+61 |   summary = dict(
+   |  ___________^
+62 | |     groups=24,
+63 | |     calls=len(raw),
+64 | |     valid=sum(r["choice"] is not None for r in raw),
+65 | |     cost_usd=sum(r["estimated_usd"] or 0 for r in raw),
+66 | |     model=dict(Counter(r["body"].get("model") for r in raw)),
+67 | |     tier=dict(Counter(r["body"].get("service_tier") for r in raw)),
+68 | |     successes={a: sum(x[1] for x in gs.values()) for a, gs in cells.items()},
+69 | |     positions=positions,
+70 | |     follows_displayed_max={
+71 | |         a: follows(a) for a in ["true", "sham", "scores", "true_rot"]
+72 | |     },
+73 | |     pairs={
+74 | |         f"{a}_vs_{b}": compare(a, b)
+75 | |         for a, b in [
+76 | |             ("true", "raw"),
+77 | |             ("true", "sham"),
+78 | |             ("true", "argmax"),
+79 | |             ("scores", "argmax"),
+80 | |             ("true", "scores"),
+81 | |             ("true_rot", "true"),
+82 | |             ("raw_rot", "raw"),
+83 | |         ]
+84 | |     },
+85 | | )
+   | |_^
+86 |   (D / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+87 |   print(json.dumps(summary, indent=2))
+   |
+help: Rewrite as a literal
+   |
+60 |
+   - summary = dict(
+   -     groups=24,
+   -     calls=len(raw),
+   -     valid=sum(r["choice"] is not None for r in raw),
+   -     cost_usd=sum(r["estimated_usd"] or 0 for r in raw),
+   -     model=dict(Counter(r["body"].get("model") for r in raw)),
+   -     tier=dict(Counter(r["body"].get("service_tier") for r in raw)),
+   -     successes={a: sum(x[1] for x in gs.values()) for a, gs in cells.items()},
+   -     positions=positions,
+   -     follows_displayed_max={
+61 + summary = {
+62 +     "groups": 24,
+63 +     "calls": len(raw),
+64 +     "valid": sum(r["choice"] is not None for r in raw),
+65 +     "cost_usd": sum(r["estimated_usd"] or 0 for r in raw),
+66 +     "model": dict(Counter(r["body"].get("model") for r in raw)),
+67 +     "tier": dict(Counter(r["body"].get("service_tier") for r in raw)),
+68 +     "successes": {a: sum(x[1] for x in gs.values()) for a, gs in cells.items()},
+69 +     "positions": positions,
+70 +     "follows_displayed_max": {
+71 |         a: follows(a) for a in ["true", "sham", "scores", "true_rot"]
+72 |     },
+   -     pairs={
+73 +     "pairs": {
+74 |         f"{a}_vs_{b}": compare(a, b)
+--------------------------------------------------------------------------------
+84 |     },
+   - )
+85 + }
+86 | (D / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/gui/prepare.py:63:13
+   |
+61 |               links[arm] = key
+62 |           trials.append(
+63 | /             dict(
+64 | |                 index=i,
+65 | |                 x=x,
+66 | |                 y=y,
+67 | |                 donor=donor[i],
+68 | |                 actual=actual,
+69 | |                 permuted=permuted,
+70 | |                 requests=links,
+71 | |             )
+   | |_____________^
+72 |           )
+73 |       entries = list(requests.items())
+   |
+help: Rewrite as a literal
+   |
+62 |         trials.append(
+   -             dict(
+   -                 index=i,
+   -                 x=x,
+   -                 y=y,
+   -                 donor=donor[i],
+   -                 actual=actual,
+   -                 permuted=permuted,
+   -                 requests=links,
+   -             )
+63 +             {
+64 +                 "index": i,
+65 +                 "x": x,
+66 +                 "y": y,
+67 +                 "donor": donor[i],
+68 +                 "actual": actual,
+69 +                 "permuted": permuted,
+70 +                 "requests": links,
+71 +             }
+72 |         )
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/gui/run.py:27:15
+   |
+25 |   def run_one(entry):
+26 |       key, prompt = entry
+27 |       payload = dict(
+   |  _______________^
+28 | |         model="gpt-6-sol",
+29 | |         input=prompt,
+30 | |         reasoning={"effort": "low"},
+31 | |         service_tier="default",
+32 | |         max_output_tokens=768,
+33 | |         text={"format": FORMAT},
+34 | |         store=False,
+35 | |     )
+   | |_____^
+36 |       request = urllib.request.Request(
+37 |           "https://api.openai.com/v1/responses",
+   |
+help: Rewrite as a literal
+   |
+26 |     key, prompt = entry
+   -     payload = dict(
+   -         model="gpt-6-sol",
+   -         input=prompt,
+   -         reasoning={"effort": "low"},
+   -         service_tier="default",
+   -         max_output_tokens=768,
+   -         text={"format": FORMAT},
+   -         store=False,
+   -     )
+27 +     payload = {
+28 +         "model": "gpt-6-sol",
+29 +         "input": prompt,
+30 +         "reasoning": {"effort": "low"},
+31 +         "service_tier": "default",
+32 +         "max_output_tokens": 768,
+33 +         "text": {"format": FORMAT},
+34 +         "store": False,
+35 +     }
+36 |     request = urllib.request.Request(
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/gui/run.py:50:16
+   |
+48 |         status, data = exc.code, exc.read()
+49 |     except (TimeoutError, OSError) as exc:
+50 |         return dict(key=key, status=None, body={"error_type": type(exc).__name__})
+   |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+51 |     return dict(key=key, status=status, body=json.loads(data))
+   |
+help: Rewrite as a literal
+   |
+49 |     except (TimeoutError, OSError) as exc:
+   -         return dict(key=key, status=None, body={"error_type": type(exc).__name__})
+50 +         return {"key": key, "status": None, "body": {"error_type": type(exc).__name__}}
+51 |     return dict(key=key, status=status, body=json.loads(data))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/gui/run.py:51:12
+   |
+49 |     except (TimeoutError, OSError) as exc:
+50 |         return dict(key=key, status=None, body={"error_type": type(exc).__name__})
+51 |     return dict(key=key, status=status, body=json.loads(data))
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+50 |         return dict(key=key, status=None, body={"error_type": type(exc).__name__})
+   -     return dict(key=key, status=status, body=json.loads(data))
+51 +     return {"key": key, "status": status, "body": json.loads(data)}
+52 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+  --> evaluation/grip/report/hierarchy-2026-12-02/gui/run.py:62:5
+   |
+60 |           len(text.encode()) < 2500 for _, text in entries
+61 |       )
+62 | /     with (HERE / "responses.jsonl").open("x", buffering=1) as log:
+63 | |         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+   | |__________________________________________________________________________^
+64 |               for row in pool.map(run_one, entries):
+65 |                   print(json.dumps(row), file=log)
+   |
+help: Combine `with` statements
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+   --> evaluation/grip/report/hierarchy-2026-12-02/gui/score.py:104:15
+    |
+102 |               ],
+103 |           }
+104 |       summary = dict(
+    |  _______________^
+105 | |         unique_requests=len(requests),
+106 | |         returned=len(rows),
+107 | |         models=models,
+108 | |         usage=usage,
+109 | |         http_and_response_status={f"{k[0]}_{k[1]}": v for k, v in status.items()},
+110 | |         usd_upper_estimate=(2 * usage["input_tokens"] + 10 * usage["output_tokens"])
+111 | |         / 1e6,
+112 | |         conditions=conditions,
+113 | |         paired=pairs,
+114 | |         moved_judgment_changed=sum(t["actual"] != t["permuted"] for t in trials),
+115 | |     )
+    | |_____^
+116 |       for name, obj in (("summary.json", summary), ("scored.json", scored)):
+117 |           (HERE / name).write_text(json.dumps(obj, indent=2) + "\n")
+    |
+help: Rewrite as a literal
+    |
+103 |         }
+    -     summary = dict(
+    -         unique_requests=len(requests),
+    -         returned=len(rows),
+    -         models=models,
+    -         usage=usage,
+    -         http_and_response_status={f"{k[0]}_{k[1]}": v for k, v in status.items()},
+    -         usd_upper_estimate=(2 * usage["input_tokens"] + 10 * usage["output_tokens"])
+104 +     summary = {
+105 +         "unique_requests": len(requests),
+106 +         "returned": len(rows),
+107 +         "models": models,
+108 +         "usage": usage,
+109 +         "http_and_response_status": {f"{k[0]}_{k[1]}": v for k, v in status.items()},
+110 +         "usd_upper_estimate": (2 * usage["input_tokens"] + 10 * usage["output_tokens"])
+111 |         / 1e6,
+    -         conditions=conditions,
+    -         paired=pairs,
+    -         moved_judgment_changed=sum(t["actual"] != t["permuted"] for t in trials),
+    -     )
+112 +         "conditions": conditions,
+113 +         "paired": pairs,
+114 +         "moved_judgment_changed": sum(t["actual"] != t["permuted"] for t in trials),
+115 +     }
+116 |     for name, obj in (("summary.json", summary), ("scored.json", scored)):
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+B023 Function definition does not bind loop variable `h`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:43:43
+   |
+41 |         def choose(t, swap=False):
+42 |             plan = plans[t]["result"]
+43 |             opt = [i for i in range(4) if h[i] == plan["hue"] or plan["hue"] == "any"]
+   |                                           ^
+44 |             if not opt:
+45 |                 return None
+   |
+
+B023 Function definition does not bind loop variable `p`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:47:17
+   |
+45 |                 return None
+46 |             seq = (
+47 |                 p
+   |                 ^
+48 |                 if not swap
+49 |                 else [
+   |
+
+B023 Function definition does not bind loop variable `p`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:50:21
+   |
+48 |                 if not swap
+49 |                 else [
+50 |                     p[next(j for j in range(4) if j != i and colors[i] == colors[j])]
+   |                     ^
+51 |                     for i in range(4)
+52 |                 ]
+   |
+
+B023 Function definition does not bind loop variable `colors`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:50:62
+   |
+48 |                 if not swap
+49 |                 else [
+50 |                     p[next(j for j in range(4) if j != i and colors[i] == colors[j])]
+   |                                                              ^^^^^^
+51 |                     for i in range(4)
+52 |                 ]
+   |
+
+B023 Function definition does not bind loop variable `colors`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:50:75
+   |
+48 |                 if not swap
+49 |                 else [
+50 |                     p[next(j for j in range(4) if j != i and colors[i] == colors[j])]
+   |                                                                           ^^^^^^
+51 |                     for i in range(4)
+52 |                 ]
+   |
+
+B023 Function definition does not bind loop variable `inds`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:74:45
+   |
+73 |             def avg(pred):
+74 |                 return sum(pred(i) for i in inds if i is not None) / max(1, len(inds))
+   |                                             ^^^^
+75 |
+76 |             both = avg(lambda i: colors[i] == target and y[i])
+   |
+
+B023 Function definition does not bind loop variable `inds`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:74:81
+   |
+73 |             def avg(pred):
+74 |                 return sum(pred(i) for i in inds if i is not None) / max(1, len(inds))
+   |                                                                                 ^^^^
+75 |
+76 |             both = avg(lambda i: colors[i] == target and y[i])
+   |
+
+B023 Function definition does not bind loop variable `colors`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:76:34
+   |
+74 |                 return sum(pred(i) for i in inds if i is not None) / max(1, len(inds))
+75 |
+76 |             both = avg(lambda i: colors[i] == target and y[i])
+   |                                  ^^^^^^
+77 |             for k, val in {
+78 |                 "both": both,
+   |
+
+B023 Function definition does not bind loop variable `target`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:76:47
+   |
+74 |                 return sum(pred(i) for i in inds if i is not None) / max(1, len(inds))
+75 |
+76 |             both = avg(lambda i: colors[i] == target and y[i])
+   |                                               ^^^^^^
+77 |             for k, val in {
+78 |                 "both": both,
+   |
+
+B023 Function definition does not bind loop variable `y`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:76:58
+   |
+74 |                 return sum(pred(i) for i in inds if i is not None) / max(1, len(inds))
+75 |
+76 |             both = avg(lambda i: colors[i] == target and y[i])
+   |                                                          ^
+77 |             for k, val in {
+78 |                 "both": both,
+   |
+
+B023 Function definition does not bind loop variable `colors`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:79:40
+   |
+77 |             for k, val in {
+78 |                 "both": both,
+79 |                 "color": avg(lambda i: colors[i] == target),
+   |                                        ^^^^^^
+80 |                 "physical": avg(lambda i: y[i]),
+81 |                 str(m["height"]): both,
+   |
+
+B023 Function definition does not bind loop variable `target`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:79:53
+   |
+77 |             for k, val in {
+78 |                 "both": both,
+79 |                 "color": avg(lambda i: colors[i] == target),
+   |                                                     ^^^^^^
+80 |                 "physical": avg(lambda i: y[i]),
+81 |                 str(m["height"]): both,
+   |
+
+B023 Function definition does not bind loop variable `y`
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent-transfer/score.py:80:43
+   |
+78 |                 "both": both,
+79 |                 "color": avg(lambda i: colors[i] == target),
+80 |                 "physical": avg(lambda i: y[i]),
+   |                                           ^
+81 |                 str(m["height"]): both,
+82 |                 task: both,
+   |
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/run.py:28:15
+   |
+27 |   def upper(text, schema):
+28 |       payload = dict(model="gpt-6-sol",service_tier="default",store=False,reasoning={"effort":"low"},max_output_tokens=512,
+   |  _______________^
+29 | |                    input=text,text={"format":{"type":"json_schema","name":"decision","strict":True,"schema":schema}})
+   | |_____________________________________________________________________________________________________________________^
+30 |       request = Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+os.…
+31 |       with urlopen(request,timeout=60) as resp:
+   |
+help: Rewrite as a literal
+   |
+27 | def upper(text, schema):
+   -     payload = dict(model="gpt-6-sol",service_tier="default",store=False,reasoning={"effort":"low"},max_output_tokens=512,
+   -                    input=text,text={"format":{"type":"json_schema","name":"decision","strict":True,"schema":schema}})
+28 +     payload = {"model": "gpt-6-sol","service_tier": "default","store": False,"reasoning": {"effort":"low"},"max_output_tokens": 512,
+29 +                    "input": text,"text": {"format":{"type":"json_schema","name":"decision","strict":True,"schema":schema}}}
+30 |     request = Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+os.environ["OPENAI_API_KEY"],"Content-Type":"application/json"})
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/run.py:36:12
+   |
+34 |     assert cost < .02 and body["status"]=="completed" and body["service_tier"]=="default"
+35 |     result = json.loads(next(c["text"] for m in body["output"] if m["type"]=="message" for c in m["content"] if c["type"]=="output_tex…
+36 |     return dict(prompt=text, schema=schema,result=result,body=body,estimated_usd=cost)
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+35 |     result = json.loads(next(c["text"] for m in body["output"] if m["type"]=="message" for c in m["content"] if c["type"]=="output_text"))
+   -     return dict(prompt=text, schema=schema,result=result,body=body,estimated_usd=cost)
+36 +     return {"prompt": text, "schema": schema,"result": result,"body": body,"estimated_usd": cost}
+37 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/run.py:76:38
+   |
+74 |                 assert hashlib.sha256(data).hexdigest()==r["sha256"]
+75 |                 result=model.predict(q,[ImageInput(data)])
+76 |                 out.write(json.dumps(dict(sha256=r["sha256"],result=result))+"\n")
+   |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+75 |                 result=model.predict(q,[ImageInput(data)])
+   -                 out.write(json.dumps(dict(sha256=r["sha256"],result=result))+"\n")
+76 +                 out.write(json.dumps({"sha256": r["sha256"],"result": result})+"\n")
+77 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/run.py:84:16
+   |
+82 |     rows=[]
+83 |     for i,menu in enumerate(json.loads((ROOT/"menus.json").read_bytes())):
+84 |         obs={k:dict(hue=hues[r["sha256"]],hold_score=round(scores[r["sha256"]],8)) for k,r in zip(LETTERS,menu,strict=True)}
+   |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85 |         for key,task in TASKS.items():
+86 |             text=task+" Your task is to lift the requested part. You receive local estimates of hue and relative graspability for four…
+   |
+help: Rewrite as a literal
+   |
+83 |     for i,menu in enumerate(json.loads((ROOT/"menus.json").read_bytes())):
+   -         obs={k:dict(hue=hues[r["sha256"]],hold_score=round(scores[r["sha256"]],8)) for k,r in zip(LETTERS,menu,strict=True)}
+84 +         obs={k:{"hue": hues[r["sha256"]],"hold_score": round(scores[r["sha256"]],8)} for k,r in zip(LETTERS,menu,strict=True)}
+85 |         for key,task in TASKS.items():
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/score.py:40:21
+   |
+38 |                   return max(candidates,key=ranking.__getitem__) if plan["rank"]=="highest_hold_score" else candidates[0]
+39 |               plan=plans[task]["result"]
+40 |               options=dict(compiled=compiled(plan,observed,prob),llm=choices[task,i],
+   |  _____________________^
+41 | |                          wrong_goal=compiled(plans["warm" if task=="cool" else "cool"]["result"],observed,prob),
+42 | |                          wrong_scores=compiled(plan,observed,swap),oracle_color=compiled(plan,truth,prob),
+43 | |                          ignore_goal=max(range(4),key=prob.__getitem__))
+   | |________________________________________________________________________^
+44 |               valid=[j for j in range(4) if observed[j]==plan["hue"]]
+45 |               stats["color_only"]["both"]+=sum(truth[j]==target and physical[j] for j in valid)/len(valid) if valid else 0
+   |
+help: Rewrite as a literal
+   |
+39 |             plan=plans[task]["result"]
+   -             options=dict(compiled=compiled(plan,observed,prob),llm=choices[task,i],
+   -                          wrong_goal=compiled(plans["warm" if task=="cool" else "cool"]["result"],observed,prob),
+   -                          wrong_scores=compiled(plan,observed,swap),oracle_color=compiled(plan,truth,prob),
+   -                          ignore_goal=max(range(4),key=prob.__getitem__))
+40 +             options={"compiled": compiled(plan,observed,prob),"llm": choices[task,i],
+41 +                          "wrong_goal": compiled(plans["warm" if task=="cool" else "cool"]["result"],observed,prob),
+42 +                          "wrong_scores": compiled(plan,observed,swap),"oracle_color": compiled(plan,truth,prob),
+43 +                          "ignore_goal": max(range(4),key=prob.__getitem__)}
+44 |             valid=[j for j in range(4) if observed[j]==plan["hue"]]
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/intent/score.py:56:49
+   |
+54 |         stats[name]["both_goals_per_menu"]+=all(hits)
+55 |     cost=sum(r["estimated_usd"] for r in outputs)+sum(r["estimated_usd"] for r in plans.values())
+56 |     (ROOT/"summary.json").write_text(json.dumps(dict(hue_correct=correct_color,total_images=64,results=stats,estimated_usd=cost),inden…
+   |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+55 |     cost=sum(r["estimated_usd"] for r in outputs)+sum(r["estimated_usd"] for r in plans.values())
+   -     (ROOT/"summary.json").write_text(json.dumps(dict(hue_correct=correct_color,total_images=64,results=stats,estimated_usd=cost),indent=2))
+56 +     (ROOT/"summary.json").write_text(json.dumps({"hue_correct": correct_color,"total_images": 64,"results": stats,"estimated_usd": cost},indent=2))
+57 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/hierarchy-2026-12-02/review/lead_grasp.py:33:52
+   |
+31 |     gains = sum(labels[selected["true",g]] > labels[selected["raw",g]] for g in range(24))
+32 |     losses = sum(labels[selected["true",g]] < labels[selected["raw",g]] for g in range(24))
+33 |     (HERE/"lead_grasp.json").write_text(json.dumps(dict(counts=result, paired_gains=gains,paired_losses=losses), indent=2))
+   |                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+32 |     losses = sum(labels[selected["true",g]] < labels[selected["raw",g]] for g in range(24))
+   -     (HERE/"lead_grasp.json").write_text(json.dumps(dict(counts=result, paired_gains=gains,paired_losses=losses), indent=2))
+33 +     (HERE/"lead_grasp.json").write_text(json.dumps({"counts": result, "paired_gains": gains,"paired_losses": losses}, indent=2))
+34 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/appearance/predict.py:17:50
+   |
+15 |     random.Random(1202).shuffle(images)
+16 |     backend = b.create_backend('d1-2b')
+17 |     (root/'settings.json').write_text(json.dumps(dict(runtime=backend.settings, question=question, choices=b.CHOICE_DESCRIPTIONS), ind…
+   |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+18 |     with (root/'responses.jsonl').open('x', buffering=1) as stream:
+19 |         for item in images:
+   |
+help: Rewrite as a literal
+   |
+16 |     backend = b.create_backend('d1-2b')
+   -     (root/'settings.json').write_text(json.dumps(dict(runtime=backend.settings, question=question, choices=b.CHOICE_DESCRIPTIONS), indent=2))
+17 +     (root/'settings.json').write_text(json.dumps({'runtime': backend.settings, 'question': question, 'choices': b.CHOICE_DESCRIPTIONS}, indent=2))
+18 |     with (root/'responses.jsonl').open('x', buffering=1) as stream:
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/appearance/render.py:36:32
+   |
+34 |                   if name == 'original':
+35 |                       assert data == resolve_rgb_path(dataset, obs['rgb_path']).read_bytes()
+36 |                   records.append(dict(sample=obs['sample_id'], group=obs['group_id'],
+   |  ________________________________^
+37 | |                                     color=name, rgba=np.asarray(rgba).tolist(),
+38 | |                                     sha256=hashlib.sha256(data).hexdigest()))
+   | |____________________________________________________________________________^
+39 |       (output/'images.json').write_text(json.dumps(records, indent=2))
+   |
+help: Rewrite as a literal
+   |
+35 |                     assert data == resolve_rgb_path(dataset, obs['rgb_path']).read_bytes()
+   -                 records.append(dict(sample=obs['sample_id'], group=obs['group_id'],
+   -                                     color=name, rgba=np.asarray(rgba).tolist(),
+   -                                     sha256=hashlib.sha256(data).hexdigest()))
+36 +                 records.append({'sample': obs['sample_id'], 'group': obs['group_id'],
+37 +                                     'color': name, 'rgba': np.asarray(rgba).tolist(),
+38 +                                     'sha256': hashlib.sha256(data).hexdigest()})
+39 |     (output/'images.json').write_text(json.dumps(records, indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/grid/generate.py:45:31
+   |
+43 |                 save_state_snapshot(root/'states'/(sid+'.npz'),state)
+44 |                 oracle = evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+45 |                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+   |                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+46 |                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibi…
+47 |     (root/'oracle.json').write_text(json.dumps(rows,indent=2))
+   |
+help: Rewrite as a literal
+   |
+44 |                 oracle = evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+   -                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+45 +                 images.append({'sample': sid,'group': g,'color': 'original','sha256': hashlib.sha256(image.read_bytes()).hexdigest()})
+46 |                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/grid/generate.py:46:29
+   |
+44 | …= evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+45 | …append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+46 | …pend(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+47 | …).write_text(json.dumps(rows,indent=2))
+48 | …).write_text(json.dumps(images,indent=2))
+   |
+help: Rewrite as a literal
+   |
+45 |                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+   -                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+46 +                 rows.append({'sample': sid,'group': g,'x': x,'z': z,'offset': delta.tolist(),'box': pos.tolist(),'yaw': yaw,'target': pose.tolist(),'visibility': visibility.to_dict(),'oracle': oracle.to_dict()})
+47 |     (root/'oracle.json').write_text(json.dumps(rows,indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/grid/score.py:38:15
+   |
+36 |         top += sum(top_labels)/len(top_labels)
+37 |         chance += sum(label for label,score in block.values())/len(block)
+38 |     summary = dict(groups=len(blocks),cells=cells,contrasts=counts,top_success=top,uniform_expected_success=chance)
+   |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+39 |     print(json.dumps(summary,indent=2))
+   |
+help: Rewrite as a literal
+   |
+37 |         chance += sum(label for label,score in block.values())/len(block)
+   -     summary = dict(groups=len(blocks),cells=cells,contrasts=counts,top_success=top,uniform_expected_success=chance)
+38 +     summary = {'groups': len(blocks),'cells': cells,'contrasts': counts,'top_success': top,'uniform_expected_success': chance}
+39 |     print(json.dumps(summary,indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui-fields/prepare.py:21:21
+   |
+19 | …teria'] = dict(list(question['criteria'].items())[::(-1 if order else 1)])
+20 | …= {f'goal_minus_block_{axis}_mm': value for axis,value in values_by_axis}
+21 | …ppend(dict(id=identifier,arm=arm,order=order,request=dict(state=json.dumps(state,separators=(',',':')),questions={'button':q})))
+   |        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+20 |         state = {f'goal_minus_block_{axis}_mm': value for axis,value in values_by_axis}
+   -         rows.append(dict(id=identifier,arm=arm,order=order,request=dict(state=json.dumps(state,separators=(',',':')),questions={'button':q})))
+21 +         rows.append({'id': identifier,'arm': arm,'order': order,'request': dict(state=json.dumps(state,separators=(',',':')),questions={'button':q})})
+22 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui-fields/prepare.py:21:68
+   |
+19 | …stion['criteria'].items())[::(-1 if order else 1)])
+20 | …axis}_mm': value for axis,value in values_by_axis}
+21 | …r,arm=arm,order=order,request=dict(state=json.dumps(state,separators=(',',':')),questions={'button':q})))
+   |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Rewrite as a literal
+   |
+20 |         state = {f'goal_minus_block_{axis}_mm': value for axis,value in values_by_axis}
+   -         rows.append(dict(id=identifier,arm=arm,order=order,request=dict(state=json.dumps(state,separators=(',',':')),questions={'button':q})))
+21 +         rows.append(dict(id=identifier,arm=arm,order=order,request={'state': json.dumps(state,separators=(',',':')),'questions': {'button':q}}))
+22 |
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/design.py:48:27
+   |
+46 |             state["goal_minus_block_xy_mm"] = xy
+47 |             identical = next((s for s, data in states.items() if data == state), None)
+48 |             scenes.append(dict(id=f"{block}-{h}{o}", block=block, h=h, o=o, synthetic=True, original=identical, state=state))
+   |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+49 | for seq in (1410, 90015):
+50 |     scenes.append(dict(id=str(seq), block="anchor", h=int(seq==90015), o=int(seq==90015), synthetic=seq!=1410, original=seq, state=sta…
+   |
+help: Rewrite as a literal
+   |
+47 |             identical = next((s for s, data in states.items() if data == state), None)
+   -             scenes.append(dict(id=f"{block}-{h}{o}", block=block, h=h, o=o, synthetic=True, original=identical, state=state))
+48 +             scenes.append({"id": f"{block}-{h}{o}", "block": block, "h": h, "o": o, "synthetic": True, "original": identical, "state": state})
+49 | for seq in (1410, 90015):
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/design.py:50:19
+   |
+48 | …cenes.append(dict(id=f"{block}-{h}{o}", block=block, h=h, o=o, synthetic=True, original=identical, state=state))
+49 | …410, 90015):
+50 | …pend(dict(id=str(seq), block="anchor", h=int(seq==90015), o=int(seq==90015), synthetic=seq!=1410, original=seq, state=states[seq]))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+51 | …
+52 | …scenes:
+   |
+help: Rewrite as a literal
+   |
+49 | for seq in (1410, 90015):
+   -     scenes.append(dict(id=str(seq), block="anchor", h=int(seq==90015), o=int(seq==90015), synthetic=seq!=1410, original=seq, state=states[seq]))
+50 +     scenes.append({"id": str(seq), "block": "anchor", "h": int(seq==90015), "o": int(seq==90015), "synthetic": seq!=1410, "original": seq, "state": states[seq]})
+51 | trials = []
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/design.py:60:27
+   |
+58 |             opts = list(q["criteria"])[::(-1 if order else 1)]
+59 |             request = {"state":state,"questions":{"button":dict(q,criteria=dict.fromkeys(opts,""))}}
+60 |             trials.append(dict(id=scene["id"], arm=name, order=order, request=request))
+   |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+61 | random.Random(20261202).shuffle(trials)
+62 | save("scenes.json", scenes)
+   |
+help: Rewrite as a literal
+   |
+59 |             request = {"state":state,"questions":{"button":dict(q,criteria=dict.fromkeys(opts,""))}}
+   -             trials.append(dict(id=scene["id"], arm=name, order=order, request=request))
+60 +             trials.append({"id": scene["id"], "arm": name, "order": order, "request": request})
+61 | random.Random(20261202).shuffle(trials)
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:24:11
+   |
+22 | … = time.time()
+23 | … = AutoModel.from_pretrained(str(checkpoint), trust_remote_code=True, local_files_only=True, dtype=torch.bfloat16).to("cuda:0").eval()
+24 | …me = dict(host=socket.gethostname(), gpu=torch.cud…del.parameters()).dtype), started_unix=start)
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+25 | …torch.inference_mode(), Path("responses.jsonl").open("x") as output:
+26 | …or row in json.loads(Path("requests.json").read_bytes()):
+   |
+help: Rewrite as a literal
+   |
+23 | model = AutoModel.from_pretrained(str(checkpoint), trust_remote_code=True, local_files_only=True, dtype=torch.bfloat16).to("cuda:0").eval()
+   - runtime = dict(host=socket.gethostname(), gpu=torch.cuda.get_device_name(), gpu_uuid=str(torch.cuda.get_device_properties(0).uuid), platform=platform.platform(), python=sys.version, executable=sys.executable, torch=torch.__version__, transformers=transformers.__version__, cuda=torch.version.cuda, revision=weights["revision"], verified_files=len(weights["files"]), dtype=str(next(model.parameters()).dtype), started_unix=start)
+24 + runtime = {"host": socket.gethostname(), "gpu": torch.cuda.get_device_name(), "gpu_uuid": str(torch.cuda.get_device_properties(0).uuid), "platform": platform.platform(), "python": sys.version, "executable": sys.executable, "torch": torch.__version__, "transformers": transformers.__version__, "cuda": torch.version.cuda, "revision": weights["revision"], "verified_files": len(weights["files"]), "dtype": str(next(model.parameters()).dtype), "started_unix": start}
+25 | with torch.inference_mode(), Path("responses.jsonl").open("x") as output:
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+BLE001 Do not catch blind exception: `Exception`
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:42:16
+   |
+40 | …         assert answer["choice"] in probs and not result["usage"].get("truncated")
+41 | …         assert result["usage"]["output_tokens"] == 0
+42 | …     except Exception as exc:
+   |              ^^^^^^^^^
+43 | …         error = repr(exc)
+44 | …     output.write(json.dumps(dict(id=row["id"],arm=row["arm"],order=row["order"],result=result,error=error,elapsed_s=time.perf_counte…
+   |
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/run.py:44:33
+   |
+42 | …ion as exc:
+43 | …epr(exc)
+44 | …json.dumps(dict(id=row["id"],arm=row["arm"],order=row["order"],result=result,error=error,elapsed_s=time.perf_counter()-t0),allow_nan=…
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+45 | …)
+46 | … = time.time()
+   |
+help: Rewrite as a literal
+   |
+43 |             error = repr(exc)
+   -         output.write(json.dumps(dict(id=row["id"],arm=row["arm"],order=row["order"],result=result,error=error,elapsed_s=time.perf_counter()-t0),allow_nan=False)+"\n")
+44 +         output.write(json.dumps({"id": row["id"],"arm": row["arm"],"order": row["order"],"result": result,"error": error,"elapsed_s": time.perf_counter()-t0},allow_nan=False)+"\n")
+45 |         output.flush()
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/gui/score.py:36:27
+   |
+34 |             correct = values[arm] == expected
+35 |             decisions[s["id"], order, arm] = correct
+36 |             scored.append(dict(id=s["id"], arm=arm, order=order, positive=values[arm], expected=expected, correct=correct))
+   |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+37 | with Path("scored.csv").open("w") as out:
+38 |     writer = csv.DictWriter(out, fieldnames=list(scored[0]))
+   |
+help: Rewrite as a literal
+   |
+35 |             decisions[s["id"], order, arm] = correct
+   -             scored.append(dict(id=s["id"], arm=arm, order=order, positive=values[arm], expected=expected, correct=correct))
+36 +             scored.append({"id": s["id"], "arm": arm, "order": order, "positive": values[arm], "expected": expected, "correct": correct})
+37 | with Path("scored.csv").open("w") as out:
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/generate.py:45:31
+   |
+43 |                 save_state_snapshot(root/'states'/(sid+'.npz'),state)
+44 |                 oracle = evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+45 |                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+   |                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+46 |                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibi…
+47 |     (root/'oracle.json').write_text(json.dumps(rows,indent=2))
+   |
+help: Rewrite as a literal
+   |
+44 |                 oracle = evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+   -                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+45 +                 images.append({'sample': sid,'group': g,'color': 'original','sha256': hashlib.sha256(image.read_bytes()).hexdigest()})
+46 |                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/generate.py:46:29
+   |
+44 | …= evaluate_snapshot(model, contract, controller,state,OracleProfile(),expected_hand_pose=pose)
+45 | …append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+46 | …pend(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+47 | …).write_text(json.dumps(rows,indent=2))
+48 | …).write_text(json.dumps(images,indent=2))
+   |
+help: Rewrite as a literal
+   |
+45 |                 images.append(dict(sample=sid,group=g,color='original',sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
+   -                 rows.append(dict(sample=sid,group=g,x=x,z=z,offset=delta.tolist(),box=pos.tolist(),yaw=yaw,target=pose.tolist(),visibility=visibility.to_dict(),oracle=oracle.to_dict()))
+46 +                 rows.append({'sample': sid,'group': g,'x': x,'z': z,'offset': delta.tolist(),'box': pos.tolist(),'yaw': yaw,'target': pose.tolist(),'visibility': visibility.to_dict(),'oracle': oracle.to_dict()})
+47 |     (root/'oracle.json').write_text(json.dumps(rows,indent=2))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/prepare.py:40:16
+   |
+38 |         displaced=np.roll(mask,mask.shape[1]//2,axis=1)
+39 |         assert displaced.sum()==mask.sum()
+40 |         common=dict(sample=sid,mask_pixels=int(mask.sum()),mask_intersection=int((mask&displaced).sum()))
+   |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+41 |         schedule.append(dict(**common,image="original",sha256=r["sha256"]))
+42 |         for image,m in [("projected",mask),("shifted",displaced)]:
+   |
+help: Rewrite as a literal
+   |
+39 |         assert displaced.sum()==mask.sum()
+   -         common=dict(sample=sid,mask_pixels=int(mask.sum()),mask_intersection=int((mask&displaced).sum()))
+40 +         common={"sample": sid,"mask_pixels": int(mask.sum()),"mask_intersection": int((mask&displaced).sum())}
+41 |         schedule.append(dict(**common,image="original",sha256=r["sha256"]))
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay-holdout/score.py:51:5
+   |
+49 | wins={k:v["win"] for k,v in counts.items()}
+50 | met=wins["projected"]>=36 and wins["projected"]>max(wins["original"],wins["shifted"])
+51 | out=dict(groups=24,states=96,calls=288,counts=cou…max(r["mask_intersection"] for r in trials)])
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+52 | (root/"summary.json").write_text(json.dumps(out,indent=2)+"\n")
+53 | with (root/"pairs.csv").open("w") as f:
+   |
+help: Rewrite as a literal
+   |
+50 | met=wins["projected"]>=36 and wins["projected"]>max(wins["original"],wins["shifted"])
+   - out=dict(groups=24,states=96,calls=288,counts=counts,by_height=per_height,transitions_to_projected=transitions,acceptance_criterion_met=met,label_distribution=dict(Counter(r["oracle"]["outcome"] for r in data)),mask_pixels_range=[min(r["mask_pixels"] for r in trials),max(r["mask_pixels"] for r in trials)],mask_intersection_range=[min(r["mask_intersection"] for r in trials),max(r["mask_intersection"] for r in trials)])
+51 + out={"groups": 24,"states": 96,"calls": 288,"counts": counts,"by_height": per_height,"transitions_to_projected": transitions,"acceptance_criterion_met": met,"label_distribution": dict(Counter(r["oracle"]["outcome"] for r in data)),"mask_pixels_range": [min(r["mask_pixels"] for r in trials),max(r["mask_pixels"] for r in trials)],"mask_intersection_range": [min(r["mask_intersection"] for r in trials),max(r["mask_intersection"] for r in trials)]}
+52 | (root/"summary.json").write_text(json.dumps(out,indent=2)+"\n")
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/mask_check.py:22:5
+   |
+20 |     assert np.array_equal(overlay[diff],np.rint((1-OVERLAY_OPACITY)*rgb[diff]+OVERLAY_OPACITY*np.array(OVERLAY_RGB)).astype("uint8"))
+21 |     masks.append(diff)
+22 | out=dict(total_pixels=int(masks[0].size),common=int(np.logical_and.reduce(masks).sum()),union=int(np.logical_or.reduce(masks).sum()),unique_masks=len({hashlib.sha256(m.tobytes()).hexdigest() for m in masks}))
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+23 | (root/"mask_check.json").write_text(json.dumps(out,indent=2)+"\n")
+24 | print(out)
+   |
+help: Rewrite as a literal
+   |
+21 |     masks.append(diff)
+   - out=dict(total_pixels=int(masks[0].size),common=int(np.logical_and.reduce(masks).sum()),union=int(np.logical_or.reduce(masks).sum()),unique_masks=len({hashlib.sha256(m.tobytes()).hexdigest() for m in masks}))
+22 + out={"total_pixels": int(masks[0].size),"common": int(np.logical_and.reduce(masks).sum()),"union": int(np.logical_or.reduce(masks).sum()),"unique_masks": len({hashlib.sha256(m.tobytes()).hexdigest() for m in masks})}
+23 | (root/"mask_check.json").write_text(json.dumps(out,indent=2)+"\n")
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/prepare.py:49:31
+   |
+47 | … [("original",orig_path),("overlay",color_path)]:
+48 | … settings["questions"]:
+49 | …pend(dict(sample=sample,image=image,prompt=prompt,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),mask_pixels=int(mask.sum())))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+50 | …ffle(trials)
+51 | …e_text(json.dumps(trials,indent=2)+"\n")
+   |
+help: Rewrite as a literal
+   |
+48 |             for prompt in settings["questions"]:
+   -                 trials.append(dict(sample=sample,image=image,prompt=prompt,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),mask_pixels=int(mask.sum())))
+49 +                 trials.append({"sample": sample,"image": image,"prompt": prompt,"sha256": hashlib.sha256(path.read_bytes()).hexdigest(),"mask_pixels": int(mask.sum())})
+50 | random.Random(120204).shuffle(trials)
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/overlay/score.py:44:29
+   |
+42 | …arm][direction[image]]+=1
+43 | …[f"{direction['original']}_to_{direction['overlay']}"]+=1
+44 | …pend(dict(group=group,z=z,prompt=prompt,plain_margin=margin["original"],overlay_margin=margin["overlay"],plain_outcome=direction["original"],overlay_outcome=direction["overlay"]))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+45 | …age":{i:counts[i,prompt] for i in ("original","overlay")},"transitions":transitions}
+46 | …t_probability_replication_of_64"]=orig_exact
+   |
+help: Rewrite as a literal
+   |
+43 |             transitions[f"{direction['original']}_to_{direction['overlay']}"]+=1
+   -             per_pair.append(dict(group=group,z=z,prompt=prompt,plain_margin=margin["original"],overlay_margin=margin["overlay"],plain_outcome=direction["original"],overlay_outcome=direction["overlay"]))
+44 +             per_pair.append({"group": group,"z": z,"prompt": prompt,"plain_margin": margin["original"],"overlay_margin": margin["overlay"],"plain_outcome": direction["original"],"overlay_outcome": direction["overlay"]})
+45 |     out[prompt]={"by_image":{i:counts[i,prompt] for i in ("original","overlay")},"transitions":transitions}
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/review/kei_grid.py:75:7
+   |
+73 |     baseline += np.mean([r["label"] for r in group])
+74 | obs = Counter((r["x"],r["z"],r["label"]) for r in rows)
+75 | out = dict(oracle_replayed=64, exact_oracle_traces=trace_match, exact_restored_rasters=raster_match, groups=16, paired=results, best=top, uniform=baseline, labels_by_cell={str(k):v for k,v in obs.items()})
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+76 | (here / "kei_grid.json").write_text(json.dumps(out,indent=2)+"\n")
+77 | print(out)
+   |
+help: Rewrite as a literal
+   |
+74 | obs = Counter((r["x"],r["z"],r["label"]) for r in rows)
+   - out = dict(oracle_replayed=64, exact_oracle_traces=trace_match, exact_restored_rasters=raster_match, groups=16, paired=results, best=top, uniform=baseline, labels_by_cell={str(k):v for k,v in obs.items()})
+75 + out = {"oracle_replayed": 64, "exact_oracle_traces": trace_match, "exact_restored_rasters": raster_match, "groups": 16, "paired": results, "best": top, "uniform": baseline, "labels_by_cell": {str(k):v for k,v in obs.items()}}
+76 | (here / "kei_grid.json").write_text(json.dumps(out,indent=2)+"\n")
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+C408 Unnecessary `dict()` call (rewrite as a literal)
+  --> evaluation/grip/report/swarm-2026-12-02/review/kei_grid_render.py:37:20
+   |
+35 | …ed,_=cam.capture(restore_integration_state(model,saved))
+36 | …= np.abs(restored.astype(int)-orig)
+37 | …pend(dict(sample=r["sample"],fresh_equal=np.array_equal(fresh,orig),state_maxdiff=state_maxdiff,restored_changed_pixels=int((delta.max(axis=2)>0).sum()),restored_max_delta=int(delta.max()),restored_mean_abs=float(delta.mean())))
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+38 | …d_render.json").write_text(json.dumps(out,indent=2)+"\n")
+39 | …resh_equal"] for r in out), max(r["restored_changed_pixels"] for r in out),max(r["restored_mean_abs"] for r in out))
+   |
+help: Rewrite as a literal
+   |
+36 |         delta = np.abs(restored.astype(int)-orig)
+   -         out.append(dict(sample=r["sample"],fresh_equal=np.array_equal(fresh,orig),state_maxdiff=state_maxdiff,restored_changed_pixels=int((delta.max(axis=2)>0).sum()),restored_max_delta=int(delta.max()),restored_mean_abs=float(delta.mean())))
+37 +         out.append({"sample": r["sample"],"fresh_equal": np.array_equal(fresh,orig),"state_maxdiff": state_maxdiff,"restored_changed_pixels": int((delta.max(axis=2)>0).sum()),"restored_max_delta": int(delta.max()),"restored_mean_abs": float(delta.mean())})
+38 | (here/"kei_grid_render.json").write_text(json.dumps(out,indent=2)+"\n")
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:111:16
+    |
+109 |             self.node.send_output("status", pa.array(["heartbeat" if heartbeat else phase]), metadata)
+110 |             self.status_failed = False
+111 |         except Exception as error:
+    |                ^^^^^^^^^
+112 |             if not self.status_failed: print(f"[{self.side}] status channel unavailable: {error}", file=sys.stderr, flush=True)
+113 |             self.status_failed = True
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:142:16
+    |
+140 |             self.enable_pending = True
+141 |             self.due = self.clock.monotonic()+0.02
+142 |         except Exception as error:
+    |                ^^^^^^^^^
+143 |             if self.driver is None: self.status("fault", str(error))
+144 |             else: self.stop(f"startup error: {error}")
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:171:16
+    |
+169 |             self.disable_due = self.clock.monotonic()+1.0
+170 |             self.status("disabling")
+171 |         except Exception as error:
+    |                ^^^^^^^^^
+172 |             self.status("fault", f"disable failed: {error}")
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:192:20
+    |
+190 |                     self.status("stopped")
+191 |                 else: self.status("fault", f"disable unconfirmed; original stop reason: {self.reason}")
+192 |             except Exception as error:
+    |                    ^^^^^^^^^
+193 |                 self.status("fault", f"disable unconfirmed: {error}")
+194 |             return
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:251:16
+    |
+249 |             self.last_step_at = now
+250 |             self.due = now+1.0/move["hz"] if self.step_index >= count-1 else now
+251 |         except Exception as error:
+    |                ^^^^^^^^^
+252 |             if self.phase == "stopping":
+253 |                 self.reason = f"stop trajectory error: {error}"
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:278:16
+    |
+277 |             if self.phase == "started": self.status("aligned", "")
+278 |         except Exception as error: self.stop(f"position command error: {error}")
+    |                ^^^^^^^^^
+279 |
+280 |     def observation(self) -> None:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> hardware_node.py:298:16
+    |
+296 |             self.node.send_output("state", pa.array([state]),
+297 |                                   {"start_epoch": self.epoch, "observation_timestamp": self.clock.time_ns()})
+298 |         except Exception as error: self.stop(f"state read error: {error}")
+    |                ^^^^^^^^^
+299 |
+300 |     def handle(self, event: dict) -> None:
+    |
+
+PIE810 Call `startswith` once with a `tuple`
+   --> tests/test_bridge.py:296:20
+    |
+294 |     control.receive("/openarm/enable_left", 0 if cause == "disable" else 1)
+295 |     control.tick()
+296 |     assert not any(name.startswith("request_state_") or name.startswith("position_") for name, _, _ in control.node.outputs)
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: Merge into a single `startswith` call
+    |
+295 |     control.tick()
+    -     assert not any(name.startswith("request_state_") or name.startswith("position_") for name, _, _ in control.node.outputs)
+296 +     assert not any(name.startswith(("request_state_", "position_")) for name, _, _ in control.node.outputs)
+297 |
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:802:13
+    |
+800 |             nonlocal previous
+801 |             clock[0] += 0.01
+802 |             control.receive(f"/openarm/{side}", offset, 0, 0, 1, 0, 0, 0, -0.4)
+    |             ^^^^^^^
+803 |             control.receive(f"/openarm/enable_{side}", 1)
+804 |             joints, opening = resolver.get_driver(data.qpos, side)
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:803:13
+    |
+801 |             clock[0] += 0.01
+802 |             control.receive(f"/openarm/{side}", offset, 0, 0, 1, 0, 0, 0, -0.4)
+803 |             control.receive(f"/openarm/enable_{side}", 1)
+    |             ^^^^^^^
+804 |             joints, opening = resolver.get_driver(data.qpos, side)
+805 |             control.update_state(side, pa.array(np.r_[joints, opening]),
+    |
+
+B023 Function definition does not bind loop variable `resolver`
+   --> tests/test_bridge.py:804:31
+    |
+802 |             control.receive(f"/openarm/{side}", offset, 0, 0, 1, 0, 0, 0, -0.4)
+803 |             control.receive(f"/openarm/enable_{side}", 1)
+804 |             joints, opening = resolver.get_driver(data.qpos, side)
+    |                               ^^^^^^^^
+805 |             control.update_state(side, pa.array(np.r_[joints, opening]),
+806 |                                  {"start_epoch": 1, "observation_timestamp": time.time_ns()})
+    |
+
+B023 Function definition does not bind loop variable `data`
+   --> tests/test_bridge.py:804:51
+    |
+802 |             control.receive(f"/openarm/{side}", offset, 0, 0, 1, 0, 0, 0, -0.4)
+803 |             control.receive(f"/openarm/enable_{side}", 1)
+804 |             joints, opening = resolver.get_driver(data.qpos, side)
+    |                                                   ^^^^
+805 |             control.update_state(side, pa.array(np.r_[joints, opening]),
+806 |                                  {"start_epoch": 1, "observation_timestamp": time.time_ns()})
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:805:13
+    |
+803 |             control.receive(f"/openarm/enable_{side}", 1)
+804 |             joints, opening = resolver.get_driver(data.qpos, side)
+805 |             control.update_state(side, pa.array(np.r_[joints, opening]),
+    |             ^^^^^^^
+806 |                                  {"start_epoch": 1, "observation_timestamp": time.time_ns()})
+807 |             control.receive("/openarm/home", home)
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:807:13
+    |
+805 |             control.update_state(side, pa.array(np.r_[joints, opening]),
+806 |                                  {"start_epoch": 1, "observation_timestamp": time.time_ns()})
+807 |             control.receive("/openarm/home", home)
+    |             ^^^^^^^
+808 |             control.receive("/openarm/follow", follow)
+809 |             control.tick()
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:808:13
+    |
+806 |                                  {"start_epoch": 1, "observation_timestamp": time.time_ns()})
+807 |             control.receive("/openarm/home", home)
+808 |             control.receive("/openarm/follow", follow)
+    |             ^^^^^^^
+809 |             control.tick()
+810 |             pending, control.node.outputs = control.node.outputs, []
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:809:13
+    |
+807 |             control.receive("/openarm/home", home)
+808 |             control.receive("/openarm/follow", follow)
+809 |             control.tick()
+    |             ^^^^^^^
+810 |             pending, control.node.outputs = control.node.outputs, []
+811 |             for name, value, _ in pending:
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:810:22
+    |
+808 |             control.receive("/openarm/follow", follow)
+809 |             control.tick()
+810 |             pending, control.node.outputs = control.node.outputs, []
+    |                      ^^^^^^^
+811 |             for name, value, _ in pending:
+812 |                 if name == "position": kin.sync(np.array(value.field("qpos")[0].values))
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:810:45
+    |
+808 |             control.receive("/openarm/follow", follow)
+809 |             control.tick()
+810 |             pending, control.node.outputs = control.node.outputs, []
+    |                                             ^^^^^^^
+811 |             for name, value, _ in pending:
+812 |                 if name == "position": kin.sync(np.array(value.field("qpos")[0].values))
+    |
+
+B023 Function definition does not bind loop variable `kin`
+   --> tests/test_bridge.py:812:40
+    |
+810 |             pending, control.node.outputs = control.node.outputs, []
+811 |             for name, value, _ in pending:
+812 |                 if name == "position": kin.sync(np.array(value.field("qpos")[0].values))
+    |                                        ^^^
+813 |                 elif name.startswith("target_"):
+814 |                     target = np.array(value.field("pose")[0].values)
+    |
+
+B023 Function definition does not bind loop variable `kin`
+   --> tests/test_bridge.py:815:21
+    |
+813 |                 elif name.startswith("target_"):
+814 |                     target = np.array(value.field("pose")[0].values)
+815 |                     kin.set_target(name[7:], target[:7])
+    |                     ^^^
+816 |                     kin.set_gripper(name[7:], target[7])
+817 |             if kin.ready():
+    |
+
+B023 Function definition does not bind loop variable `kin`
+   --> tests/test_bridge.py:816:21
+    |
+814 |                     target = np.array(value.field("pose")[0].values)
+815 |                     kin.set_target(name[7:], target[:7])
+816 |                     kin.set_gripper(name[7:], target[7])
+    |                     ^^^
+817 |             if kin.ready():
+818 |                 result = kin.solve()
+    |
+
+B023 Function definition does not bind loop variable `kin`
+   --> tests/test_bridge.py:817:16
+    |
+815 |                     kin.set_target(name[7:], target[:7])
+816 |                     kin.set_gripper(name[7:], target[7])
+817 |             if kin.ready():
+    |                ^^^
+818 |                 result = kin.solve()
+819 |                 assert result is not None
+    |
+
+B023 Function definition does not bind loop variable `kin`
+   --> tests/test_bridge.py:818:26
+    |
+816 |                     kin.set_gripper(name[7:], target[7])
+817 |             if kin.ready():
+818 |                 result = kin.solve()
+    |                          ^^^
+819 |                 assert result is not None
+820 |                 for candidate, target in zip(SIDES, (result[:8], result[8:])):
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:821:21
+    |
+819 |                 assert result is not None
+820 |                 for candidate, target in zip(SIDES, (result[:8], result[8:])):
+821 |                     control.forward_solution(candidate, pa.array(target), {"timestamp": time.time_ns()})
+    |                     ^^^^^^^
+822 |             for name, value, _ in control.node.outputs:
+823 |                 if name != f"position_{side}": continue
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:822:35
+    |
+820 |                 for candidate, target in zip(SIDES, (result[:8], result[8:])):
+821 |                     control.forward_solution(candidate, pa.array(target), {"timestamp": time.time_ns()})
+822 |             for name, value, _ in control.node.outputs:
+    |                                   ^^^^^^^
+823 |                 if name != f"position_{side}": continue
+824 |                 command = extract_qpos(value)
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:825:25
+    |
+823 | …     if name != f"position_{side}": continue
+824 | …     command = extract_qpos(value)
+825 | …     speed = control.config["home_joint_speed_rad_s"] if not follow else control.config["follow_joint_speed_rad_s"]["hardware"]
+    |               ^^^^^^^
+826 | …     assert np.max(np.abs(command[:7]-previous[:7])) <= speed*0.01+1e-6
+827 | …     if not control.arms[side].aligned:
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:825:85
+    |
+823 | …     if name != f"position_{side}": continue
+824 | …     command = extract_qpos(value)
+825 | …     speed = control.config["home_joint_speed_rad_s"] if not follow else control.config["follow_joint_speed_rad_s"]["hardware"]
+    |                                                                           ^^^^^^^
+826 | …     assert np.max(np.abs(command[:7]-previous[:7])) <= speed*0.01+1e-6
+827 | …     if not control.arms[side].aligned:
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:827:24
+    |
+825 | …     speed = control.config["home_joint_speed_rad_s"] if not follow else control.config["follow_joint_speed_rad_s"]["hardware"]
+826 | …     assert np.max(np.abs(command[:7]-previous[:7])) <= speed*0.01+1e-6
+827 | …     if not control.arms[side].aligned:
+    |              ^^^^^^^
+828 | …         np.testing.assert_allclose(command, control.driver_start[side], atol=1e-7)
+829 | …         control.update_status(side, pa.array(["aligned"]), {"start_epoch": 1})
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:828:57
+    |
+826 |                 assert np.max(np.abs(command[:7]-previous[:7])) <= speed*0.01+1e-6
+827 |                 if not control.arms[side].aligned:
+828 |                     np.testing.assert_allclose(command, control.driver_start[side], atol=1e-7)
+    |                                                         ^^^^^^^
+829 |                     control.update_status(side, pa.array(["aligned"]), {"start_epoch": 1})
+830 |                 previous = command.copy()
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:829:21
+    |
+827 |                 if not control.arms[side].aligned:
+828 |                     np.testing.assert_allclose(command, control.driver_start[side], atol=1e-7)
+829 |                     control.update_status(side, pa.array(["aligned"]), {"start_epoch": 1})
+    |                     ^^^^^^^
+830 |                 previous = command.copy()
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+    |
+
+B023 Function definition does not bind loop variable `data`
+   --> tests/test_bridge.py:831:40
+    |
+829 |                     control.update_status(side, pa.array(["aligned"]), {"start_epoch": 1})
+830 |                 previous = command.copy()
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+    |                                        ^^^^
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+    |
+
+B023 Function definition does not bind loop variable `model`
+   --> tests/test_bridge.py:831:50
+    |
+829 |                     control.update_status(side, pa.array(["aligned"]), {"start_epoch": 1})
+830 |                 previous = command.copy()
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+    |                                                  ^^^^^
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+    |
+
+B023 Function definition does not bind loop variable `data`
+   --> tests/test_bridge.py:832:17
+    |
+830 |                 previous = command.copy()
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+    |                 ^^^^
+833 |             control.node.outputs.clear()
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |
+
+B023 Function definition does not bind loop variable `model`
+   --> tests/test_bridge.py:832:27
+    |
+830 |                 previous = command.copy()
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+    |                           ^^^^^
+833 |             control.node.outputs.clear()
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |
+
+B023 Function definition does not bind loop variable `control`
+   --> tests/test_bridge.py:833:13
+    |
+831 |                 for index in range(7): data.ctrl[model.actuator(f"{side}_joint{index+1}_ctrl").id] = command[index]
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+    |             ^^^^^^^
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |
+
+B023 Function definition does not bind loop variable `model`
+   --> tests/test_bridge.py:834:39
+    |
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |                                       ^^^^^
+835 |
+836 |         for _ in range(1600):
+    |
+
+B023 Function definition does not bind loop variable `model`
+   --> tests/test_bridge.py:834:76
+    |
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |                                                                            ^^^^^
+835 |
+836 |         for _ in range(1600):
+    |
+
+B023 Function definition does not bind loop variable `data`
+   --> tests/test_bridge.py:834:83
+    |
+832 |                 data.ctrl[model.actuator(f"{side}_finger1_ctrl").id] = command[7]
+833 |             control.node.outputs.clear()
+834 |             for _ in range(round(0.01/model.opt.timestep)): mujoco.mj_step(model, data)
+    |                                                                                   ^^^^
+835 |
+836 |         for _ in range(1600):
+    |
+
+Found 136 errors (33 fixed, 103 remaining).
+51 unsafe fixes available with `--fix --unsafe-fixes`.

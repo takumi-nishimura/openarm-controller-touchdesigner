@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "d1": {
+      "correct": 26,
+      "tp": 0,
+      "fp": 6
+    },
+    "image": {
+      "correct": 32,
+      "tp": 32,
+      "fp": 32
+    },
+    "advice": {
+      "correct": 31,
+      "tp": 31,
+      "fp": 32
+    },
+    "uncertainty": {
+      "correct": 6,
+      "tp": 3,
+      "fp": 29
+    },
+    "random": {
+      "correct": 23,
+      "tp": 12,
+      "fp": 21
+    }
+  },
+  "confidence_halves": {
+    "escalated_low_confidence": {
+      "held": 3,
+      "lower_errors": 9,
+      "upper_errors": 29,
+      "n": 32,
+      "min_selected_choice_score": 0.5,
+      "max_selected_choice_score": 0.6366353668498197
+    },
+    "retained_high_confidence": {
+      "held": 29,
+      "lower_errors": 29,
+      "upper_errors": 3,
+      "n": 32,
+      "min_selected_choice_score": 0.6366353668498197,
+      "max_selected_choice_score": 0.9190933028563437
+    }
+  },
+  "fallback_cost_usd_128": 0.203632,
+  "median_seconds_per_upper_request_in_four_concurrent_calls": {
+    "image": 1.6460825055837631,
+    "advice": 2.1115499534644186
+  },
+  "random_32_expected_correct": 29.0
+}

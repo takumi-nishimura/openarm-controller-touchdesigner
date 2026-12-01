@@ -1,0 +1,108 @@
+{
+  "gui": {
+    "scores": {
+      "raw": 16,
+      "jev": 13,
+      "raw_jev": 16,
+      "raw_permuted": 16,
+      "actual_advice_correct": 13,
+      "permuted_advice_correct": 9,
+      "advice_changed": 12
+    },
+    "unique_by_arm": {
+      "raw": 16,
+      "jev": 4,
+      "raw_jev": 16,
+      "raw_permuted": 16
+    },
+    "paid_calls": 48,
+    "est_usd": 0.024184,
+    "client_latency": null
+  },
+  "route": {
+    "scores": {
+      "direct": {
+        "allowed": 8,
+        "critical": 1,
+        "median_ms": 1591.3732359185815,
+        "est_usd": 0.018426
+      },
+      "family": {
+        "allowed": null,
+        "critical": null,
+        "median_ms": 1387.3590137809515,
+        "est_usd": 0.01798
+      },
+      "native": {
+        "allowed": 4,
+        "critical": 0,
+        "median_ms": 38.99252042174339,
+        "est_usd": 0
+      },
+      "routed": {
+        "allowed": 3,
+        "critical": 1,
+        "median_ms": 1495.249587111175,
+        "est_usd": 0.01798
+      },
+      "advice": {
+        "allowed": 8,
+        "critical": 1,
+        "median_ms": 1514.783637598157,
+        "est_usd": 0.020926
+      }
+    },
+    "matches": {
+      "top3_possible": 4,
+      "within_family_possible": 8,
+      "advice_same_as_direct": 11
+    },
+    "rubric_sha256": "6ba348755f8ceff1a5cbeff46801d80f1bce2de198263a7f526d34725087de37",
+    "distinct_observations": 11,
+    "calls": 33
+  },
+  "adaptive": {
+    "correct": {
+      "lower": 52,
+      "x": 56,
+      "y": 60,
+      "chosen": 62,
+      "low": 63,
+      "full": 64
+    },
+    "false_desc": {
+      "lower": 8,
+      "x": 4,
+      "y": 4,
+      "chosen": 2,
+      "low": 1,
+      "full": 0
+    },
+    "chosen_axes": {
+      "x": 20,
+      "y": 44
+    },
+    "diagnostic": {
+      "llm_logical_route_differences": 0,
+      "chosen_same_as_low": 49,
+      "oracle": 64,
+      "discordant": 12,
+      "chosen_correct": 10
+    },
+    "exact_measured_AND_lower": {
+      "x": 56,
+      "chosen": 62,
+      "low": 63,
+      "y": 60
+    },
+    "unique_calls_by_stage": {
+      "initial": 64,
+      "x": 64,
+      "y": 64,
+      "full": 64
+    },
+    "responses": 256,
+    "est_usd": 0.162076,
+    "client_latency": null
+  }
+}
