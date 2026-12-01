@@ -1,0 +1,24 @@
+{
+  "xy": {
+    "outside_outside_correct": 4,
+    "correct": 18,
+    "outside_inside_correct": 6,
+    "inside_outside_correct": 0,
+    "inside_inside_correct": 8
+  },
+  "yx": {
+    "outside_outside_correct": 0,
+    "correct": 10,
+    "outside_inside_correct": 2,
+    "inside_outside_correct": 0,
+    "inside_inside_correct": 8
+  },
+  "scalar": {
+    "outside_outside_correct": 8,
+    "correct": 26,
+    "outside_inside_correct": 6,
+    "inside_outside_correct": 8,
+    "inside_inside_correct": 4
+  },
+  "flips_when_reordered": 8
+}

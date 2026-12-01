@@ -1,0 +1,6 @@
+protocol.md: OK
+prepare.py: OK
+requests.json: OK
+../gui/run.py: OK
+upstream-weights.json: OK
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26311.36it/s]

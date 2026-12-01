@@ -1,0 +1,7 @@
+design.py: OK
+protocol.md: OK
+scenes.json: OK
+requests.json: OK
+upstream-weights.json: OK
+run.py: OK
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25274.07it/s]

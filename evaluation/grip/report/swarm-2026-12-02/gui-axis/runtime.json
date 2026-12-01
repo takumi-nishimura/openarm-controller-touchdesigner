@@ -1,0 +1,7 @@
+{
+  "host": "mercury",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.9.1+cu128",
+  "dtype": "torch.bfloat16",
+  "revision": "cfe5760ff5d5998f91d9ac56bd4b2dbd96996d41"
+}

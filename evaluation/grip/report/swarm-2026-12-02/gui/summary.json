@@ -1,0 +1,56 @@
+{
+  "action": {
+    "correct_20": 14,
+    "predicted_positive_20": 0,
+    "correct_at_positive": 0,
+    "n_positive": 6,
+    "disagreements_by_order_10": 0,
+    "paired_boundaries": {
+      "negative_x_horizontal": 0,
+      "negative_x_orientation": 0,
+      "positive_y_horizontal": 0,
+      "positive_y_orientation": 0
+    }
+  },
+  "alignment": {
+    "correct_20": 18,
+    "predicted_positive_20": 8,
+    "correct_at_positive": 6,
+    "n_positive": 6,
+    "disagreements_by_order_10": 0,
+    "paired_boundaries": {
+      "negative_x_horizontal": 2,
+      "negative_x_orientation": 2,
+      "positive_y_horizontal": 0,
+      "positive_y_orientation": 2
+    }
+  },
+  "composed": {
+    "correct_20": 17,
+    "predicted_positive_20": 7,
+    "correct_at_positive": 5,
+    "n_positive": 6,
+    "disagreements_by_order_10": 1,
+    "paired_boundaries": {
+      "negative_x_horizontal": 1,
+      "negative_x_orientation": 1,
+      "positive_y_horizontal": 0,
+      "positive_y_orientation": 2
+    }
+  },
+  "xy": {
+    "correct_20": 14,
+    "predicted_positive_20": 12,
+    "correct_at_positive": 8,
+    "n_positive": 10,
+    "disagreements_by_order_10": 2
+  },
+  "orientation": {
+    "correct_20": 20,
+    "predicted_positive_20": 10,
+    "correct_at_positive": 10,
+    "n_positive": 10,
+    "disagreements_by_order_10": 0
+  },
+  "errors": 0
+}

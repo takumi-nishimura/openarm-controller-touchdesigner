@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "-8.6/8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-8.6",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/9.4",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-8.6",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-9.4",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/9.4",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-8.6",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-9.4",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-9.4",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/8.6",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/9.4",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/8.6",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-9.4",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/8.6",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.6,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/8.6",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/9.4",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-8.6",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/-9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.4,\"goal_minus_block_y_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-8.6",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.6,\"goal_minus_block_y_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/-8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-9.4",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.4,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-9.4/9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-8.6",
+    "arm": "yx",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "-8.6/9.4",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.4,\"goal_minus_block_x_mm\":-8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "8.6/-8.6",
+    "arm": "yx",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.6,\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/8.6",
+    "arm": "scalar",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.6}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-9.4",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "9.4/-9.4",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.4,\"goal_minus_block_y_mm\":-9.4}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  }
+]

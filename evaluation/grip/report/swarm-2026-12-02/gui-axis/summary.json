@@ -1,0 +1,66 @@
+{
+  "cells": {
+    "full/x/-1": {
+      "correct_of_four": 3,
+      "both_endpoints_by_order": [
+        false,
+        true
+      ]
+    },
+    "full/x/1": {
+      "correct_of_four": 4,
+      "both_endpoints_by_order": [
+        true,
+        true
+      ]
+    },
+    "full/y/-1": {
+      "correct_of_four": 2,
+      "both_endpoints_by_order": [
+        false,
+        false
+      ]
+    },
+    "full/y/1": {
+      "correct_of_four": 2,
+      "both_endpoints_by_order": [
+        false,
+        false
+      ]
+    },
+    "minimal/x/-1": {
+      "correct_of_four": 3,
+      "both_endpoints_by_order": [
+        true,
+        false
+      ]
+    },
+    "minimal/x/1": {
+      "correct_of_four": 4,
+      "both_endpoints_by_order": [
+        true,
+        true
+      ]
+    },
+    "minimal/y/-1": {
+      "correct_of_four": 2,
+      "both_endpoints_by_order": [
+        false,
+        false
+      ]
+    },
+    "minimal/y/1": {
+      "correct_of_four": 2,
+      "both_endpoints_by_order": [
+        false,
+        false
+      ]
+    }
+  },
+  "correct_of_eight_by_order": {
+    "full/order0": 5,
+    "full/order1": 6,
+    "minimal/order0": 6,
+    "minimal/order1": 5
+  }
+}

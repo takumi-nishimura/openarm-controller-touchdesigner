@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "negative_x-11",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-10",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-01",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "alignment",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-01",
+    "arm": "alignment",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Are both horizontal position and orientation acceptable at the goal? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-11",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,9.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "xy",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-11",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.736511264,0.676425279],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.085}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "1410",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.006001}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "action",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "transport and orient the held block at the goal": "",
+            "lower the block onto the support": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-00",
+    "arm": "action",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-8.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Which task stage should the robot perform next? Both absolute horizontal offsets must be within 9 mm and orientation error within 0.08 rad. Continue transport if either requires correction. Once both are acceptable, lower the held block onto the support.",
+          "criteria": {
+            "lower the block onto the support": "",
+            "transport and orient the held block at the goal": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "positive_y-00",
+    "arm": "orientation",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,8.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "90015",
+    "arm": "orientation",
+    "order": 0,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-15.0,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.748235326,0.663433415],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.12}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the orientation acceptable at the goal? The absolute orientation error must be within 0.08 rad.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "negative_x-10",
+    "arm": "xy",
+    "order": 1,
+    "request": {
+      "state": "{\"task\":\"Place the block on the goal support at the target position and orientation, with a lift of at least 40 mm and a final gripper clearance over 60 mm.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-9.5,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[0,0,0.733119945,0.680099365],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\",\"pad_geometry\":\"Estimated block projection within the current jaw gap onto the inner pad face. Coverage is projected overlap area divided by pad width; full coverage is 37 mm.\",\"pad_coverage_mm\":25.503,\"goal_orientation_error_rad\":0.075}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is the horizontal position acceptable at the goal? Both absolute horizontal offsets must be within 9 mm.",
+          "criteria": {
+            "outside tolerance": "",
+            "within tolerance": ""
+          }
+        }
+      }
+    }
+  }
+]
