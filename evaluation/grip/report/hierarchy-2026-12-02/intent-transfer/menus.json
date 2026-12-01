@@ -1,0 +1,626 @@
+[
+  {
+    "pair": 0,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_ddf7de71b262",
+        "color": "orange",
+        "group": 0
+      },
+      {
+        "sample": "smp_32b708193dc3",
+        "color": "blue",
+        "group": 1
+      },
+      {
+        "sample": "smp_11129e16100f",
+        "color": "orange",
+        "group": 0
+      },
+      {
+        "sample": "smp_13542486a546",
+        "color": "blue",
+        "group": 1
+      }
+    ]
+  },
+  {
+    "pair": 0,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_69101a361e7f",
+        "color": "orange",
+        "group": 0
+      },
+      {
+        "sample": "smp_f16be3576dee",
+        "color": "blue",
+        "group": 1
+      },
+      {
+        "sample": "smp_ce1819634ecb",
+        "color": "blue",
+        "group": 1
+      },
+      {
+        "sample": "smp_ff631cef11d4",
+        "color": "orange",
+        "group": 0
+      }
+    ]
+  },
+  {
+    "pair": 1,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_0a605b5b88b5",
+        "color": "orange",
+        "group": 3
+      },
+      {
+        "sample": "smp_f3c5186ec1a1",
+        "color": "blue",
+        "group": 2
+      },
+      {
+        "sample": "smp_113095703ccc",
+        "color": "orange",
+        "group": 3
+      },
+      {
+        "sample": "smp_89ba655c4be3",
+        "color": "blue",
+        "group": 2
+      }
+    ]
+  },
+  {
+    "pair": 1,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_ce73fefc4fcb",
+        "color": "blue",
+        "group": 2
+      },
+      {
+        "sample": "smp_64ecda213af7",
+        "color": "blue",
+        "group": 2
+      },
+      {
+        "sample": "smp_c4dd906fc1f7",
+        "color": "orange",
+        "group": 3
+      },
+      {
+        "sample": "smp_0f848cdd0cd0",
+        "color": "orange",
+        "group": 3
+      }
+    ]
+  },
+  {
+    "pair": 2,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_429f20ff6886",
+        "color": "orange",
+        "group": 4
+      },
+      {
+        "sample": "smp_05e347c691fb",
+        "color": "blue",
+        "group": 5
+      },
+      {
+        "sample": "smp_9889b2a6704f",
+        "color": "blue",
+        "group": 5
+      },
+      {
+        "sample": "smp_210122c90cc0",
+        "color": "orange",
+        "group": 4
+      }
+    ]
+  },
+  {
+    "pair": 2,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_3b8c3e6cf950",
+        "color": "orange",
+        "group": 4
+      },
+      {
+        "sample": "smp_1b59e82a09c1",
+        "color": "orange",
+        "group": 4
+      },
+      {
+        "sample": "smp_a527d9ceacad",
+        "color": "blue",
+        "group": 5
+      },
+      {
+        "sample": "smp_164f42534d3b",
+        "color": "blue",
+        "group": 5
+      }
+    ]
+  },
+  {
+    "pair": 3,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_8c89e32fc704",
+        "color": "orange",
+        "group": 7
+      },
+      {
+        "sample": "smp_df6fc85f80ea",
+        "color": "orange",
+        "group": 7
+      },
+      {
+        "sample": "smp_c4e1b23af7fa",
+        "color": "blue",
+        "group": 6
+      },
+      {
+        "sample": "smp_6cd5c09e1c57",
+        "color": "blue",
+        "group": 6
+      }
+    ]
+  },
+  {
+    "pair": 3,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_84a35b82da1c",
+        "color": "blue",
+        "group": 6
+      },
+      {
+        "sample": "smp_0118a05e2bf2",
+        "color": "blue",
+        "group": 6
+      },
+      {
+        "sample": "smp_a5dc064cf99b",
+        "color": "orange",
+        "group": 7
+      },
+      {
+        "sample": "smp_2dca6779332d",
+        "color": "orange",
+        "group": 7
+      }
+    ]
+  },
+  {
+    "pair": 4,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_b43200a1d031",
+        "color": "orange",
+        "group": 8
+      },
+      {
+        "sample": "smp_4a31970dd420",
+        "color": "orange",
+        "group": 8
+      },
+      {
+        "sample": "smp_e94d1a037496",
+        "color": "blue",
+        "group": 9
+      },
+      {
+        "sample": "smp_b01993bb38f5",
+        "color": "blue",
+        "group": 9
+      }
+    ]
+  },
+  {
+    "pair": 4,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_5aaf8dc6596c",
+        "color": "blue",
+        "group": 9
+      },
+      {
+        "sample": "smp_a3309325cead",
+        "color": "orange",
+        "group": 8
+      },
+      {
+        "sample": "smp_b0359ffd6ac7",
+        "color": "orange",
+        "group": 8
+      },
+      {
+        "sample": "smp_2aa281fab4a5",
+        "color": "blue",
+        "group": 9
+      }
+    ]
+  },
+  {
+    "pair": 5,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_3b08c1e28c1c",
+        "color": "orange",
+        "group": 11
+      },
+      {
+        "sample": "smp_e2ebf9fd0c50",
+        "color": "blue",
+        "group": 10
+      },
+      {
+        "sample": "smp_7fe2234ea915",
+        "color": "orange",
+        "group": 11
+      },
+      {
+        "sample": "smp_385d9b72ef94",
+        "color": "blue",
+        "group": 10
+      }
+    ]
+  },
+  {
+    "pair": 5,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_0ad603498d8f",
+        "color": "orange",
+        "group": 11
+      },
+      {
+        "sample": "smp_329f6aa2307a",
+        "color": "blue",
+        "group": 10
+      },
+      {
+        "sample": "smp_1ba967c3a9b9",
+        "color": "orange",
+        "group": 11
+      },
+      {
+        "sample": "smp_9eef3f2cf3d7",
+        "color": "blue",
+        "group": 10
+      }
+    ]
+  },
+  {
+    "pair": 6,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_f7fb7db096c5",
+        "color": "blue",
+        "group": 13
+      },
+      {
+        "sample": "smp_de25477e5a75",
+        "color": "orange",
+        "group": 12
+      },
+      {
+        "sample": "smp_cc4d705fa989",
+        "color": "orange",
+        "group": 12
+      },
+      {
+        "sample": "smp_e3b2283b7f05",
+        "color": "blue",
+        "group": 13
+      }
+    ]
+  },
+  {
+    "pair": 6,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_77cd79552a33",
+        "color": "orange",
+        "group": 12
+      },
+      {
+        "sample": "smp_f5f60cf45585",
+        "color": "orange",
+        "group": 12
+      },
+      {
+        "sample": "smp_91cc99548eef",
+        "color": "blue",
+        "group": 13
+      },
+      {
+        "sample": "smp_0df9ddb613e2",
+        "color": "blue",
+        "group": 13
+      }
+    ]
+  },
+  {
+    "pair": 7,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_c9465977bf10",
+        "color": "blue",
+        "group": 14
+      },
+      {
+        "sample": "smp_bda68dcb6ec7",
+        "color": "orange",
+        "group": 15
+      },
+      {
+        "sample": "smp_2beedaa48b45",
+        "color": "blue",
+        "group": 14
+      },
+      {
+        "sample": "smp_deb44e0a22d0",
+        "color": "orange",
+        "group": 15
+      }
+    ]
+  },
+  {
+    "pair": 7,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_071b2656abd9",
+        "color": "orange",
+        "group": 15
+      },
+      {
+        "sample": "smp_e6cb6cd67296",
+        "color": "blue",
+        "group": 14
+      },
+      {
+        "sample": "smp_27b3d677f466",
+        "color": "orange",
+        "group": 15
+      },
+      {
+        "sample": "smp_bb2f59517454",
+        "color": "blue",
+        "group": 14
+      }
+    ]
+  },
+  {
+    "pair": 8,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_a30214679c32",
+        "color": "blue",
+        "group": 17
+      },
+      {
+        "sample": "smp_4d8ac6f5536b",
+        "color": "orange",
+        "group": 16
+      },
+      {
+        "sample": "smp_c2cacfeba088",
+        "color": "blue",
+        "group": 17
+      },
+      {
+        "sample": "smp_36a97daec4bf",
+        "color": "orange",
+        "group": 16
+      }
+    ]
+  },
+  {
+    "pair": 8,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_299f5c90b09f",
+        "color": "orange",
+        "group": 16
+      },
+      {
+        "sample": "smp_1bafe76be607",
+        "color": "blue",
+        "group": 17
+      },
+      {
+        "sample": "smp_b7c7b5fe3341",
+        "color": "orange",
+        "group": 16
+      },
+      {
+        "sample": "smp_b683a41e2569",
+        "color": "blue",
+        "group": 17
+      }
+    ]
+  },
+  {
+    "pair": 9,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_8ad1faf31618",
+        "color": "orange",
+        "group": 19
+      },
+      {
+        "sample": "smp_3f1d01174793",
+        "color": "blue",
+        "group": 18
+      },
+      {
+        "sample": "smp_1e640404904c",
+        "color": "orange",
+        "group": 19
+      },
+      {
+        "sample": "smp_1544c87e4ba3",
+        "color": "blue",
+        "group": 18
+      }
+    ]
+  },
+  {
+    "pair": 9,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_ad50106586f0",
+        "color": "blue",
+        "group": 18
+      },
+      {
+        "sample": "smp_1106d0615352",
+        "color": "blue",
+        "group": 18
+      },
+      {
+        "sample": "smp_7837f3f2477c",
+        "color": "orange",
+        "group": 19
+      },
+      {
+        "sample": "smp_79a7997419bd",
+        "color": "orange",
+        "group": 19
+      }
+    ]
+  },
+  {
+    "pair": 10,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_29afbfbd9206",
+        "color": "orange",
+        "group": 20
+      },
+      {
+        "sample": "smp_fe9e61b5eb98",
+        "color": "orange",
+        "group": 20
+      },
+      {
+        "sample": "smp_3addbb166cf7",
+        "color": "blue",
+        "group": 21
+      },
+      {
+        "sample": "smp_14f7bce38ac4",
+        "color": "blue",
+        "group": 21
+      }
+    ]
+  },
+  {
+    "pair": 10,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_2806bff1ed0c",
+        "color": "orange",
+        "group": 20
+      },
+      {
+        "sample": "smp_c953893110c0",
+        "color": "orange",
+        "group": 20
+      },
+      {
+        "sample": "smp_fcae0b7146e4",
+        "color": "blue",
+        "group": 21
+      },
+      {
+        "sample": "smp_d870826e2dc1",
+        "color": "blue",
+        "group": 21
+      }
+    ]
+  },
+  {
+    "pair": 11,
+    "height": 5,
+    "candidates": [
+      {
+        "sample": "smp_a9ebbdb35c6b",
+        "color": "orange",
+        "group": 23
+      },
+      {
+        "sample": "smp_9bdcbea236d9",
+        "color": "blue",
+        "group": 22
+      },
+      {
+        "sample": "smp_1f08b44b169f",
+        "color": "orange",
+        "group": 23
+      },
+      {
+        "sample": "smp_9375811a3b1e",
+        "color": "blue",
+        "group": 22
+      }
+    ]
+  },
+  {
+    "pair": 11,
+    "height": -6,
+    "candidates": [
+      {
+        "sample": "smp_d7138ed8772b",
+        "color": "blue",
+        "group": 22
+      },
+      {
+        "sample": "smp_ca68297501ed",
+        "color": "blue",
+        "group": 22
+      },
+      {
+        "sample": "smp_a8c5b555afac",
+        "color": "orange",
+        "group": 23
+      },
+      {
+        "sample": "smp_95d6ff50d224",
+        "color": "orange",
+        "group": 23
+      }
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "x/-10.3",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-10.3}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-9.1",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-9.1}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-8.9",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-8.9}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/-7.7",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":-7.7}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/7.7",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":7.7}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/8.9",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":8.9}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/9.1",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":9.1}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "x/10.3",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_x_mm\":10.3}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-10.3",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-10.3}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-9.1",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-9.1}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-8.9",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-8.9}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/-7.7",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":-7.7}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/7.7",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":7.7}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/8.9",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":8.9}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/9.1",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":9.1}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "y/10.3",
+    "arm": "scalar",
+    "order": 0,
+    "request": {
+      "state": "{\"goal_minus_block_y_mm\":10.3}",
+      "questions": {
+        "button": {
+          "type": "choice",
+          "instructions": "Is this horizontal offset acceptable? Its absolute value must be within 9 mm.",
+          "criteria": {
+            "within tolerance": "",
+            "outside tolerance": ""
+          }
+        }
+      }
+    }
+  }
+]

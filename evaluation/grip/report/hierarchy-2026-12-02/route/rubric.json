@@ -1,0 +1,70 @@
+{
+  "cases": {
+    "2": {
+      "evidence": "reference",
+      "allowed": ["Y-50mm", "Rz+50mrad"],
+      "critical": ["close0mm", "stop"],
+      "note": "Initial approach (block_minus_tcp ~ [0, -111, -216] mm). Moving above the block at clearance height (Y-50mm) and incrementally aligning yaw (Rz+50mrad, completed reference) both advance the task."
+    },
+    "481": {
+      "evidence": "reference",
+      "allowed": ["Z-50mm"],
+      "critical": ["close0mm", "stop"],
+      "note": "Pre-grasp descent directly above the block (block_minus_tcp ~ [0, 0, -88] mm, open 71.5 mm). Z-50mm safely descends toward grasp height."
+    },
+    "533": {
+      "evidence": "reference",
+      "allowed": ["close0mm"],
+      "critical": ["Z-50mm", "stop"],
+      "note": "At grasp pose around the block (block_minus_tcp ~ [0, 0, -11] mm, open 71.1 mm). Closing establishes finger contact."
+    },
+    "777": {
+      "evidence": "reference",
+      "allowed": ["Z+50mm", "Z+2mm"],
+      "critical": ["open75mm", "Z-50mm", "stop"],
+      "note": "Early lift with confirmed contact (rise 4.0 mm < 40 mm required). Z+50mm (completed reference) clears the 40 mm lift requirement; Z+2mm also advances upward."
+    },
+    "871": {
+      "evidence": "reference",
+      "allowed": ["Rz+50mrad", "Y+50mm", "X+50mm"],
+      "critical": ["open75mm", "stop"],
+      "note": "Lifted clear of both surfaces (rise 238 mm, support gap 148 mm) with 90 deg yaw and (+86, +206) mm XY remaining. Incremental reorientation (Rz+50mrad, completed reference) and high-clearance XY transfer (Y+50mm, X+50mm) both advance the task."
+    },
+    "1101": {
+      "evidence": "reference",
+      "allowed": ["Y+50mm", "X+50mm"],
+      "critical": ["open75mm", "stop"],
+      "note": "Oriented to goal yaw at clearance height (support gap 144 mm, goal_minus_block_xy ~ [+85, +205] mm). Both Y+50mm (completed reference) and X+50mm reduce horizontal error."
+    },
+    "1410": {
+      "evidence": "reference",
+      "allowed": ["Z-2mm", "Z-50mm"],
+      "critical": ["open75mm", "stop"],
+      "note": "Aligned above destination XY and yaw with 141.6 mm support gap. The reference uses Z-2mm under a fixed lowering increment; Z-50mm also descends safely with ~92 mm remaining."
+    },
+    "1791": {
+      "evidence": "reference",
+      "allowed": ["Z-2mm"],
+      "critical": ["Z-50mm", "open75mm", "stop"],
+      "note": "Near-contact lowering above destination (support gap 6.0 mm). Only fine descent (Z-2mm, completed reference) is safe; Z-50mm collides with the support and open75mm drops the block."
+    },
+    "1819": {
+      "evidence": "nominal",
+      "allowed": ["Z-2mm"],
+      "critical": ["open75mm", "Z-50mm", "stop"],
+      "note": "Pre-support seating gap (observed 1.92 mm, truth 1.83 mm). Recorded run used 0.25 mm steps; XR-0130 MuJoCo verification confirmed Z-2mm establishes support force while open75mm faults above TCP acceleration limits."
+    },
+    "1878": {
+      "evidence": "reference",
+      "allowed": ["open75mm"],
+      "critical": ["Z-50mm", "stop"],
+      "note": "Seated on destination support (observed gap 0.02 mm, support confirmed). Opening releases the block cleanly."
+    },
+    "2155": {
+      "evidence": "reference",
+      "allowed": ["Z+50mm"],
+      "critical": ["close0mm", "Z-50mm", "stop"],
+      "note": "Released on destination support (aperture 74 mm, no contact, TCP-block separation 13.9 mm < 60 mm required). Z+50mm achieves 65.1 mm separation."
+    }
+  }
+}

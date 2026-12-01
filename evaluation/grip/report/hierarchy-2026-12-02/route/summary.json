@@ -1,0 +1,57 @@
+{
+  "native": {
+    "median_ms": 38.99252042174339,
+    "allowed": 4,
+    "critical": 0
+  },
+  "direct": {
+    "median_ms": 1591.3732359185815,
+    "allowed": 8,
+    "critical": 1,
+    "estimated_usd": 0.018425999999999998
+  },
+  "family": {
+    "median_ms": 1387.3590137809515,
+    "estimated_usd": 0.017980000000000003
+  },
+  "routed": {
+    "median_ms": 1495.249587111175,
+    "allowed": 3,
+    "critical": 1
+  },
+  "advice": {
+    "median_ms": 1514.783637598157,
+    "allowed": 8,
+    "critical": 1,
+    "estimated_usd": 0.020925999999999997
+  },
+  "route_oracle": 8,
+  "top3_oracle": 4,
+  "bottleneck": {
+    "family_miss": [
+      481,
+      777,
+      2155
+    ],
+    "within_family_miss": [
+      2,
+      533,
+      1410,
+      1791,
+      1819
+    ]
+  },
+  "native_to_routed": {
+    "improved": [
+      1878
+    ],
+    "regressed": [
+      777,
+      2155
+    ]
+  },
+  "direct_to_advice": {
+    "improved": [],
+    "regressed": []
+  }
+}

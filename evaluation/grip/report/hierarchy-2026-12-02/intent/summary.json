@@ -1,0 +1,49 @@
+{
+  "hue_correct": 64,
+  "total_images": 64,
+  "results": {
+    "color_only": {
+      "both": 16.0
+    },
+    "oracle": {
+      "both": 32
+    },
+    "compiled": {
+      "both": 29,
+      "color": 32,
+      "physical": 29,
+      "both_goals_per_menu": 13
+    },
+    "llm": {
+      "both": 29,
+      "color": 32,
+      "physical": 29,
+      "both_goals_per_menu": 13
+    },
+    "wrong_goal": {
+      "both": 0,
+      "color": 0,
+      "physical": 29,
+      "both_goals_per_menu": 0
+    },
+    "wrong_scores": {
+      "both": 4,
+      "color": 32,
+      "physical": 4,
+      "both_goals_per_menu": 0
+    },
+    "oracle_color": {
+      "both": 29,
+      "color": 32,
+      "physical": 29,
+      "both_goals_per_menu": 13
+    },
+    "ignore_goal": {
+      "both": 15,
+      "color": 16,
+      "physical": 30,
+      "both_goals_per_menu": 0
+    }
+  },
+  "estimated_usd": 0.016342000000000002
+}

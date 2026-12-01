@@ -1,0 +1,2114 @@
+[
+  {
+    "pair": 0,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 0,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 0,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 0,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          3
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "height": 5,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          2
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "height": 5,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          3
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          1,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          1
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "height": -6,
+    "task": "warm",
+    "methods": {
+      "compiled": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "color_only": {
+        "positions": [
+          2,
+          3
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          0
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          2
+        ],
+        "both": 1.0
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "height": -6,
+    "task": "cool",
+    "methods": {
+      "compiled": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "reversed": {
+        "positions": [
+          1
+        ],
+        "both": 0.0
+      },
+      "ignore": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      },
+      "color_only": {
+        "positions": [
+          0,
+          1
+        ],
+        "both": 0.5
+      },
+      "opposite": {
+        "positions": [
+          2
+        ],
+        "both": 0.0
+      },
+      "oracle": {
+        "positions": [
+          0
+        ],
+        "both": 1.0
+      }
+    }
+  }
+]

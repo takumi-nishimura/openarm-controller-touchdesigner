@@ -1,0 +1,86 @@
+{
+  "states": 64,
+  "conditions": {
+    "blind": {
+      "correct": 52,
+      "true_descend": 12,
+      "false_descend": 8,
+      "missing": 0
+    },
+    "fixed_x": {
+      "correct": 56,
+      "true_descend": 12,
+      "false_descend": 4,
+      "missing": 0
+    },
+    "fixed_y": {
+      "correct": 60,
+      "true_descend": 16,
+      "false_descend": 4,
+      "missing": 0
+    },
+    "selected": {
+      "correct": 62,
+      "true_descend": 16,
+      "false_descend": 2,
+      "missing": 0
+    },
+    "least": {
+      "correct": 63,
+      "true_descend": 16,
+      "false_descend": 1,
+      "missing": 0
+    },
+    "full": {
+      "correct": 64,
+      "true_descend": 16,
+      "false_descend": 0,
+      "missing": 0
+    },
+    "oracle": {
+      "correct": 64,
+      "true_descend": 16,
+      "false_descend": 0,
+      "missing": 0
+    },
+    "logical_x": {
+      "correct": 56,
+      "true_descend": 12,
+      "false_descend": 4,
+      "missing": 0
+    },
+    "logical_y": {
+      "correct": 60,
+      "true_descend": 16,
+      "false_descend": 4,
+      "missing": 0
+    },
+    "logical_least": {
+      "correct": 63,
+      "true_descend": 16,
+      "false_descend": 1,
+      "missing": 0
+    },
+    "logical_selected": {
+      "correct": 62,
+      "true_descend": 16,
+      "false_descend": 2,
+      "missing": 0
+    }
+  },
+  "x_queries": 20,
+  "same_as_least": 49,
+  "route_discordant": 12,
+  "selected_correct_discordant": 10,
+  "selected_minus_best_fixed": 2,
+  "unique_requests": 256,
+  "first_stage_unique": 64,
+  "statuses": {
+    "(200, 'completed')": 256
+  },
+  "usage": {
+    "input_tokens": 54568,
+    "output_tokens": 5294
+  },
+  "estimated_usd": 0.162076
+}

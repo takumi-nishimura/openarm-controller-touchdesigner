@@ -1,0 +1,51 @@
+{
+  "source_revision": "928dc5bd985cd42c2b7393df2cf99b7a559901b4",
+  "distinct_post_hashes": 64,
+  "checked_detections": 256,
+  "matched_summary": {
+    "post-0": {
+      "correct": 52,
+      "total": 128,
+      "empty_transfer": 12,
+      "missed_transfer": 64
+    },
+    "post-1": {
+      "correct": 40,
+      "total": 128,
+      "empty_transfer": 24,
+      "missed_transfer": 64
+    },
+    "before_after-0": {
+      "correct": 16,
+      "total": 128,
+      "empty_transfer": 64,
+      "missed_transfer": 48
+    },
+    "before_after-1": {
+      "correct": 36,
+      "total": 128,
+      "empty_transfer": 62,
+      "missed_transfer": 30
+    },
+    "pre": {
+      "correct": 66,
+      "total": 128,
+      "empty_transfer": 54,
+      "missed_transfer": 8
+    },
+    "oracle": {
+      "correct": 128,
+      "total": 128,
+      "empty_transfer": 0,
+      "missed_transfer": 0
+    },
+    "unavailable": {
+      "correct": 64,
+      "total": 128,
+      "empty_transfer": 0,
+      "missed_transfer": 64
+    }
+  },
+  "upper_unique_calls": 6,
+  "estimated_usd": 0.003208
+}

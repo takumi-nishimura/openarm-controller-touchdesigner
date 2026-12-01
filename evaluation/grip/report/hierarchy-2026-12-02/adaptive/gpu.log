@@ -1,0 +1,8 @@
+protocol.md: OK
+prepare.py: OK
+run_upper.py: OK
+states.json: OK
+requests.json: OK
+upstream-weights.json: OK
+../../swarm-2026-12-02/gui/run.py: OK
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 19693.53it/s]

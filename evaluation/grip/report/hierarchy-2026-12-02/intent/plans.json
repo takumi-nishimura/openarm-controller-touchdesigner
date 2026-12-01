@@ -1,0 +1,344 @@
+{
+  "warm": {
+    "prompt": "Select a grasp for the warm-colored part. Leave the cool-colored part for the next order. You are compiling a reusable plan for successful lifting. Available modules are a hue detector (orange/blue), and a pose judge supplying higher scores for poses estimated more likely to hold. Specify which hue to admit and how to order admissible grasp poses.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "hue": {
+          "type": "string",
+          "enum": [
+            "orange",
+            "blue",
+            "any"
+          ]
+        },
+        "rank": {
+          "type": "string",
+          "enum": [
+            "highest_hold_score",
+            "first_available"
+          ]
+        }
+      },
+      "required": [
+        "hue",
+        "rank"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "hue": "orange",
+      "rank": "highest_hold_score"
+    },
+    "body": {
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796150702,
+      "created_at": 1796150700,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "resp_057335e2d8d19336016b0f15acbf4087d08b0ab550a1d7078f",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": 512,
+      "max_tool_calls": null,
+      "model": "gpt-6-sol",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "content": [],
+          "encrypted_content": "gAAAAABrDxWtBT_1l3huxStnBy34JzYu2i9vvppU2DKF6bJXhPi0LOZ0GE9YG9mtPXt6xITnz0YRjRFskkZojE4jAjsiKoYb5ne9igm7ImHnepnR78oLep6UuW7vv-vN72puku6UNG5oqHhqjJ8C0M4dkZQJ8VmkY0640e0owEPZreht0mFZofO-h2dzw-hUhmo9Ch9ikr7aOtuXQyBXQW5TaZhNmjfXlaew1GcHznNF9ZZRTnKuS_FFQAEeRBQu_A1JiRLHcokpPi6A6mdVtIERddhkPwCqq2Vcfz8SU-YLXjKpdgvpR97GHYYBiMGtqrJAFcGxlmMOplhqibDVKOJIpDsHlxGCRIiEz8f0MzK7pec2j6eIaTlw_5JU5iK4OfzbYVoSz8RgL04dPBoOT3jMzxcvx9PPxpUjqFO6-NwbpkD0FNwxtPIADvuXvYRkFkt6JtRNOFHW3UlsoZdHIFVK4cLdtlt63UMqDlzx5ZGQOqrCWaxIXuwsDLs8Fog0BZDbsPECtA5JdUz7j0jhYbqJ0c5X92BsGhqJuhI_4zd7nXipQTPdYoPoirCZXGc7Oy7_P_Jyp3EX3U-T_zAf3OgBEDc5uamVQImAipIwE00F_uTvhs1oFINifvB_qxUleWZmwpw5SGG5RN1M6-JPxvjeMlIjZxKOmFYmHIeCTUo2-2QXBA7nRd8OmQyH2bvLhmEW0zdXEBOxiXuB1iBIKll5deoIOmSmE6SOV1989wGbY7BcUr4s7DpmTKMzsNEU2uCZgR-IerVKYiCuXrgAn_Yir193UmZ8v6AkMEgp_4I2U5xB91dNi4C2WfQwXfoEQyDcK_oKC1X-M1yG3_0yugAZKWGX4-wulRtvZHJF_nrbnPjEQb8GipzNHXCPaJVl4nBeYufRxTOSRTPQxDnETjK86KNdkKBWTdOo9WDRdnxNQDDfehrqdKDWfnM67IMaPNALQeHlD5f0xO6xATiFo8z1IgP-6Sy0YqBY_hYJjs2OpYveP5tPYkU4LfbB90noNFdfeNQ40nCibsj5ZPx8OeYe1MePGzNvRbWeIqjsNKU6H-4fDH0CkJLbjmV3oQNKA8hrYtPD3fUy-Vbwd9NdLf7hzqa-0k8gRqP0_Sd-Whj98Usn3a0zcsUvz3N7UMofJDnh8InZvFWmP7JU8RFIUtnWRZscQl_UyL6lqr_hJPM7_mYZhgBWrVK-S8cypaWw1KWEg6QtBfJx6Jzm6RNn8ml-ujZNYMmCfTh46ozWYBYuxWl3zpytHZgKGJspOwPo3zfHFRuM_sf4qluHuV6pwf7T3YGWrpHbTa9AwfQtgv5c8y7sytJxqbrJeGx8DDH7p4SRzy3oSEG2DhZ6IZZspBDblIVT_5I1YG01cg-y1dQR6NouTrE2OPyiECw6bQpWKVAJ1EWHZvOHk4jBupiALLL2PF18sEaf_BMkMZD1sFijRHt8NBhTvlZVntPdstLz52ngIZ_JDIHB9I_CDdJ7MWDD5aHIDzSjj1QMiRcelfuiFSu7VYTRtK86ZUjMwFn6jetedQWOD8kV1KkqgVu9-hDffM3cMakndEAsmQ5nm71jfwnuEs55640j2_xNwyu2AW8paVb6cjBGOZpozUrKMTb4B-fnOXHryoB3xVy3S7SxXBq8OhqBPpm8zcDH2I6KiHuYldJ_e8YXx8LO_Q4mYwSSUfmWFGihsaEoLEn-iRz_kebHhOXs4BEE7XprD5oxAD-B9HuubLl59Lg_kQ-fjz1svnOw6xx2qDvsTpvCUv4_BASCKoD1mtNwM4r0RF6mwC-2QXHlt-lCN_fGYW5WJqnqmKDdGMk_R_trDkcX8KGgdf09k2M7Mok8tUCOsSD-5vBJobYGFctJjQU1Y6jwQ7QTDvIHk0Pz-wgBwIevycVYFN5rvsxlLz6rYQ3u6H9wdbHjqT0Lu2CR82iP1stuZcmx5szJ_aJNBjVBHNkzMMCJX_Q6VdGITwB2idrlUN5Z09kpV6BIAmnSTeepx7lya4rUeVZA-ERljO6yX7Du-E3QFJuhRwxspJP6megJ7UqStz4Zz5Bf9bLn3zxgbvO6khSsA3JHScH--3uftuPRi7smbyqjstgBklALGB4Y-_SZBSdAaW1JpgFTL60m7EjZ5sbqM6qQabfqV-13xi-aqelb9wouo36RvUeiztNDfP5icQmY2XOrBZHs-dpcxPqTq4yUJTeAF0otETdbQ9smAvifi1j8nREx60Ch8rJ3sZUh4WnffB7I_L9IbstJFTIQSQV1jX2cwOHt4MmBCXS_yP2y0pQPIwiKc5oVNx06-EmAkVoiysGyEBQgey67Jpzb-Slc6zH0-3V3qJ2fBCY9aCJn2HUuJFEJE73UsiOPWr_Csrh_L0FXpr1rO4MlPvw40HgOksGF0msqfj-Qhh9BT4NK-HVjBEObQCVlICqqchzmcZkt_dECylB98nEjkx8WIsxiGdgBFrC9URx-sO3kAtuTmRg6Zwf7B3f1Nkl8U4_en3jowXqwk7DI8yiaN6AK-ynLcRDE_yOFq5-BG9VacmVGZ2frYBo0hOs=",
+          "id": "rs_057335e2d8d19336016b0f15ad6b7487d0a024d669670a6210",
+          "summary": [],
+          "type": "reasoning"
+        },
+        {
+          "content": [
+            {
+              "annotations": [],
+              "logprobs": [],
+              "text": "{\"hue\":\"orange\",\"rank\":\"highest_hold_score\"}",
+              "type": "output_text"
+            }
+          ],
+          "id": "msg_057335e2d8d19336016b0f15ad85dc87d0bffef859f9876ad0",
+          "phase": "final_answer",
+          "role": "assistant",
+          "status": "completed",
+          "type": "message"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "description": null,
+          "name": "decision",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "hue": {
+                "type": "string",
+                "enum": [
+                  "orange",
+                  "blue",
+                  "any"
+                ]
+              },
+              "rank": {
+                "type": "string",
+                "enum": [
+                  "highest_hold_score",
+                  "first_available"
+                ]
+              }
+            },
+            "required": [
+              "hue",
+              "rank"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true,
+          "type": "json_schema"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 122,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 31,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 153
+      },
+      "user": null,
+      "metadata": {}
+    },
+    "estimated_usd": 0.000554
+  },
+  "cool": {
+    "prompt": "Select a grasp for the cool-colored part. Leave the warm-colored part for the next order. You are compiling a reusable plan for successful lifting. Available modules are a hue detector (orange/blue), and a pose judge supplying higher scores for poses estimated more likely to hold. Specify which hue to admit and how to order admissible grasp poses.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "hue": {
+          "type": "string",
+          "enum": [
+            "orange",
+            "blue",
+            "any"
+          ]
+        },
+        "rank": {
+          "type": "string",
+          "enum": [
+            "highest_hold_score",
+            "first_available"
+          ]
+        }
+      },
+      "required": [
+        "hue",
+        "rank"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "hue": "blue",
+      "rank": "highest_hold_score"
+    },
+    "body": {
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796150704,
+      "created_at": 1796150703,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "resp_0182197c5fa4bc59016b0f15aefa5c87d0ba075a2342b402ee",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": 512,
+      "max_tool_calls": null,
+      "model": "gpt-6-sol",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "content": [],
+          "encrypted_content": "gAAAAABrDxWvvnzOJatweB2SYpVBKL001jB9cXMS_lrnB-SzlejYM_0NW46iw3PeZ408fnc4CjTQpvgwoah-wZaQbOTghMS3LqW6JfmysO72j1KIt7R_NZo4RYYQC_sBWQ6O_aG3tWa9gE-QEax5zXZ3OuNLnX2_9Q2TBsmgg2QFw3YeWCfqtr2kLyHb0X2YYDeN9TQ49x4x1CUv0ICSFmM1KSLswEzGISn53a40DZ6kDxGZUEz_PQNDQJpyWwwU7fnpEtDDgacZfOxvK2NqVdixeJaAYnLVvwGgIgexBcIJ-a8dqwe54fkWiBSF-d9P8X34Gm1dG-kwsCLnQJY3UljKNSF0dSLymGeH7QBopzWRsFu84hPGyQijQYuSXRLH8V1iQkdh0Tev4arEtxUAM8tpFaH90f_M5adEyVJjAh0UrqdsxisTYQPMgp1ZKJJRuN_AGH2kLYMPgbEyBxBM52WVQgdloNmctsV4sjKyjlinYMa4pZDq7izLjla1hs6udIeIlWsD5AY3rnCjpciZlPPHBT7Drj3v1ZsZnuiNCS88CogQ850uYIxBvufbUUijBX9heiRxs-keQAtOhAfrw5ffiglX5UXjX2Q4W6jasUS_ffqhViZMXpFpaylBpxvALoe4SAHDjz0hkbByt-ZfWe2irvBtTLqEsDwRfQvZ6ZvnsEGDNYddstoT-TAb4doZiM8SDN7RgOM8Q8rUF5bcXGlphRqzz5MQ2BmvpeQY8cPegXP67BAxUn_7Bf-QormJayYHO6qOdQn-iBK0DhpftDv3_Pd7RTayOP3V_C_GplLXC5xxS4I1tjhgKwTK_wTis1MP4hufJADa8NKrya8rzBqkhM3K1TbO_GlOX_XHHWg8wUPiw0uFakUJH4-yqjtZcvSEoG_tzvu0QdiH7YUdlZHc-hXtOoMykHt5IEn25snz_quEQO9PNirf82qJ0cwXGnfKTFT-OPGfIA2n8nOiAv7_Vwmd1p9V-8F3XDD7wpHsk76CUj1O39vIaY6x8YvxvtiuvWU9H2AE3fM9rP6xYv-_nQGYXY5n0ejDBRX7DRAv_pU5I59eYPKGf9zzEcF-wQ1mMXUM1tqD54r9r_uAJ_mmpWKmRtJCzb1QeS7aR6gIkpWS-S5_R76DiAB1U6_ktRNTbyY-gc5BRb4XT3HO8mV699yyNQ1c88RLzv8C5B6X1f-qyuebm_utQ-w31twjVa9xk-Tw0RoIbsAZrRraq0c2PTqkLxMdjLuQg4kz--SP3ierSYX2qCKoncYj7oG6q8L5MMtiKE8c30oxOrxS9lMSdbH8MsszzzF1jkPEj-hhG7LVCSoIkN9Fr-8opc2AsEcVHB4UYfJpHlpd7w8FbUaCYHHdM2ukyhVwbfrYP2gt4KbufE26qDbXsHAwgQd-KBYXPjkPtatfLFw3gLklQVpN6qblvkKUYsAqPLNspDzQKCZidOaaCS53mLtciHkTlkf_amIrWP9bLOsTp2zTKIRPgGolcsnZbT_GEnUutKNQHd3yPqAyFRqfkbd-ZNt1_yOKlIZkz77WlKHG9dZ9gznPkjk37Okc3i9l_6fXO-FKQxnZunp7j80SC_UuIbtyDVKpKYc8pf-vY9JJsQFSVSAFclRR1rwnriaifc1UIfgg_YbdJ6onadP-i1b8NcaqxV1DUA_i-bH6QkzHtLE_79xERxnKdx3eslLX36SQFzS8DOm4GXVIcnAj6ewWh8lLWMmJ8_q9R16uT4zdgrOAcAPGkedaR3seZ9nD20slnjzuHkXttNDEtO_8OH8aOWtC308y_c-Z2eiFqL7jCJ59FeGN_fqB2w5o7Umnc3WUGAgwx7N2JJM5M4nFZczGpJw0pU-bTGQAE8AaIzlp70eoMifJ5UB0orYeGePlTPHf-BWm8SPxbjTFLpEmmA0zRaqB9Tis-rejFI9VDMKtGJkOeBV5XQcf9GKZMgH-7bX-bAOkyCGFVOMlvYai1zwcML_3JiSCC68dZ9GzBEmZQVKThIrXi4eHrBe_3qjjTsmSlA0d6I7bzujNALn0030-jiTt6DrGa7Bf3Koc7jMr7Fr9pXbPmPhAEuS0TznO2NzArY6brpb0MtlBz8BNqSTW8quoCqz2a2IJM7ofmoEf0Kif59iyN18fDqBTIHA5NyT9t_63-UlbENrmMnFYoyLUZDr9GROWiJyojegI7mGZNvchkZVsMqqhunqOf5hg3qHv_5l6blFuZWzzmCqlcvmvyZvaDiGNt1Pk56s2A7P7bP9eUBNCKUMfSB2AJBTJ17cURjzBWv6u5N-svC__D0R2iG6Pm2oZsm36m9HwcEJDXbTP-EmLGD91f9hKw2TlFQtS9VfGxMwBwk6XP56fc2JAQYMK9H_DBPtPPAFJtS2fsSaLwIsvmfkQM7m28_RLWFWUibrAJ-5spQo0vQnglNEjV0vWbntc4XmAKm1IQOan8n6Arzts0ZgcnAoeMsLYUxiTA6LBduc5ybj2MhNSrIZvMgy-6Qjvy9gZmdjSCDTMSfKXJvRVW7pW4FOJM9DOUDoUm1-kzOfaCuBgr4A=",
+          "id": "rs_0182197c5fa4bc59016b0f15af869c87d0b014ba10fb62366d",
+          "summary": [],
+          "type": "reasoning"
+        },
+        {
+          "content": [
+            {
+              "annotations": [],
+              "logprobs": [],
+              "text": "{\"hue\":\"blue\",\"rank\":\"highest_hold_score\"}",
+              "type": "output_text"
+            }
+          ],
+          "id": "msg_0182197c5fa4bc59016b0f15afb24c87d08d167c744de1abab",
+          "phase": "final_answer",
+          "role": "assistant",
+          "status": "completed",
+          "type": "message"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "description": null,
+          "name": "decision",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "hue": {
+                "type": "string",
+                "enum": [
+                  "orange",
+                  "blue",
+                  "any"
+                ]
+              },
+              "rank": {
+                "type": "string",
+                "enum": [
+                  "highest_hold_score",
+                  "first_available"
+                ]
+              }
+            },
+            "required": [
+              "hue",
+              "rank"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true,
+          "type": "json_schema"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 122,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 32,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 154
+      },
+      "user": null,
+      "metadata": {}
+    },
+    "estimated_usd": 0.000564
+  }
+}

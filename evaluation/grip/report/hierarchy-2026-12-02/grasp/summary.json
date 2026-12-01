@@ -1,0 +1,115 @@
+{
+  "groups": 24,
+  "calls": 144,
+  "valid": 144,
+  "cost_usd": 0.46375400000000017,
+  "model": {
+    "gpt-6-sol": 144
+  },
+  "tier": {
+    "default": 144
+  },
+  "successes": {
+    "raw": 14,
+    "scores": 16,
+    "sham": 12,
+    "raw_rot": 11,
+    "true": 13,
+    "argmax": 16,
+    "true_rot": 15
+  },
+  "positions": {
+    "raw": {
+      "D": 12,
+      "A": 3,
+      "B": 4,
+      "C": 5
+    },
+    "scores": {
+      "B": 7,
+      "C": 8,
+      "D": 6,
+      "A": 3
+    },
+    "sham": {
+      "A": 6,
+      "C": 5,
+      "D": 11,
+      "B": 2
+    },
+    "raw_rot": {
+      "C": 8,
+      "B": 5,
+      "D": 8,
+      "A": 3
+    },
+    "true": {
+      "C": 9,
+      "D": 7,
+      "A": 2,
+      "B": 6
+    },
+    "argmax": {
+      "C": 8,
+      "D": 6,
+      "A": 3,
+      "B": 7
+    },
+    "true_rot": {
+      "B": 7,
+      "C": 5,
+      "A": 5,
+      "D": 7
+    }
+  },
+  "follows_displayed_max": {
+    "true": 20,
+    "sham": 18,
+    "scores": 24,
+    "true_rot": 19
+  },
+  "pairs": {
+    "true_vs_raw": {
+      "gains": 7,
+      "losses": 8,
+      "p_one_sided": 0.696380615234375,
+      "same_valid_candidate": 3
+    },
+    "true_vs_sham": {
+      "gains": 5,
+      "losses": 4,
+      "p_one_sided": 0.5,
+      "same_valid_candidate": 5
+    },
+    "true_vs_argmax": {
+      "gains": 1,
+      "losses": 4,
+      "p_one_sided": 0.96875,
+      "same_valid_candidate": 19
+    },
+    "scores_vs_argmax": {
+      "gains": 0,
+      "losses": 0,
+      "p_one_sided": 1.0,
+      "same_valid_candidate": 24
+    },
+    "true_vs_scores": {
+      "gains": 1,
+      "losses": 4,
+      "p_one_sided": 0.96875,
+      "same_valid_candidate": 19
+    },
+    "true_rot_vs_true": {
+      "gains": 5,
+      "losses": 3,
+      "p_one_sided": 0.36328125,
+      "same_valid_candidate": 14
+    },
+    "raw_rot_vs_raw": {
+      "gains": 7,
+      "losses": 10,
+      "p_one_sided": 0.8338470458984375,
+      "same_valid_candidate": 6
+    }
+  }
+}

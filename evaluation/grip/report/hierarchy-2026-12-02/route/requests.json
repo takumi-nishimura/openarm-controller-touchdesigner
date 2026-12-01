@@ -1,0 +1,405 @@
+{
+  "prepared_inputs_sha256": "50ffd7793185f71980b1e5f7bf920b39d6e525b2bd06aecbd3760bb51b025f9d",
+  "rubric_sha256": "75af53fcf117fca38306cf6c15ff282b8956ba36f354e26c542cb803bffa95d8",
+  "input_builder_sha256": "cb8b5f9282313777d212dbbb735e9c46d02c0ac02c1760c747127a1bd5ccebdd",
+  "source_contract_sha256": "60b799bb5d0aa3ef953b78b8e89be3147767e26dafe972a10456ee33f8f0ae28",
+  "source_geometry_sha256": "ac42279bf9c672b5523569a1cdb2377a8aa7c2af74af2dbc34137cfc695422ab",
+  "cases": [
+    {
+      "sequence": 2,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":74.9,\"finger_contact\":\"not_confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[-0.1,-110.8,-216.5],\"goal_minus_block_xy_mm\":[85.3,205.8],\"bottom_above_start_mm\":-0.0,\"bottom_above_goal_mm\":-90.06,\"tcp_q_xyzw\":[0.0,-1.0,0.0,0.0],\"block_q_xyzw\":[0.0,-0.0,-0.0,1.0],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 481,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":71.5,\"finger_contact\":\"not_confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[-0.0,-0.1,-87.9],\"goal_minus_block_xy_mm\":[85.3,205.8],\"bottom_above_start_mm\":-0.0,\"bottom_above_goal_mm\":-90.06,\"tcp_q_xyzw\":[0.708,-0.706,0.002,0.0],\"block_q_xyzw\":[0.0,-0.0,-0.0,1.0],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 533,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":71.1,\"finger_contact\":\"not_confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.2,-0.4,-10.8],\"goal_minus_block_xy_mm\":[85.3,205.8],\"bottom_above_start_mm\":-0.0,\"bottom_above_goal_mm\":-90.06,\"tcp_q_xyzw\":[0.708,-0.706,0.001,0.0],\"block_q_xyzw\":[0.0,-0.0,-0.0,1.0],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 777,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.1,-0.4,-11.1],\"goal_minus_block_xy_mm\":[85.6,205.8],\"bottom_above_start_mm\":4.0,\"bottom_above_goal_mm\":-86.03,\"tcp_q_xyzw\":[0.708,-0.706,0.001,0.0],\"block_q_xyzw\":[0.0,0.0,0.002,1.0],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 871,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[-0.5,-0.5,-11.4],\"goal_minus_block_xy_mm\":[86.4,205.9],\"bottom_above_start_mm\":238.1,\"bottom_above_goal_mm\":148.08,\"tcp_q_xyzw\":[0.708,-0.706,0.001,0.0],\"block_q_xyzw\":[0.002,-0.001,0.001,1.0],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 1101,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.0,-12.0],\"goal_minus_block_xy_mm\":[84.6,204.7],\"bottom_above_start_mm\":233.8,\"bottom_above_goal_mm\":143.75,\"tcp_q_xyzw\":[1.0,-0.003,0.007,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 1410,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.9,1.1,-12.7],\"goal_minus_block_xy_mm\":[-0.7,-0.5],\"bottom_above_start_mm\":231.6,\"bottom_above_goal_mm\":141.56,\"tcp_q_xyzw\":[-1.0,0.003,-0.012,0.0],\"block_q_xyzw\":[-0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 1791,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.8,1.1,-13.6],\"goal_minus_block_xy_mm\":[-2.2,-1.0],\"bottom_above_start_mm\":96.0,\"bottom_above_goal_mm\":5.99,\"tcp_q_xyzw\":[-1.0,0.003,-0.018,0.0],\"block_q_xyzw\":[0.0,-0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 1819,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.8,1.1,-13.7],\"goal_minus_block_xy_mm\":[-0.0,-0.9],\"bottom_above_start_mm\":92.0,\"bottom_above_goal_mm\":1.92,\"tcp_q_xyzw\":[-1.0,0.003,-0.018,0.0],\"block_q_xyzw\":[0.0,-0.0,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 1878,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":50.0,\"finger_contact\":\"confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.7,1.1,-13.8],\"goal_minus_block_xy_mm\":[0.2,-0.9],\"bottom_above_start_mm\":90.1,\"bottom_above_goal_mm\":0.02,\"tcp_q_xyzw\":[-1.0,0.003,-0.018,0.0],\"block_q_xyzw\":[0.001,0.001,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    },
+    {
+      "sequence": 2155,
+      "request": {
+        "state": "{\"task\":\"Grip the block and lift its centre at least 40 mm above its starting height. Place it at goal XY and orientation. Open when supported, then retreat over 60 mm.\",\"operations\":\"XYZ options move the TCP along world axes in mm. Positive Z is up. Rx/Ry/Rz rotate about those axes in mrad. Open/close set aperture in mm. Stop ends the trial. Wait holds for 100 ms.\",\"geometry\":\"XY offset is goal minus block. Bottom gaps are relative to the named surfaces. Near zero gap puts the bottom at that surface's height. Finger contact reports grasp contact. Treat geometry as estimates.\",\"aperture_mm\":74.0,\"finger_contact\":\"not_confirmed\",\"robot_status\":\"ready\",\"block_minus_tcp_mm\":[0.7,1.1,-13.9],\"goal_minus_block_xy_mm\":[0.2,-0.9],\"bottom_above_start_mm\":90.0,\"bottom_above_goal_mm\":-0.01,\"tcp_q_xyzw\":[-1.0,0.003,-0.018,0.0],\"block_q_xyzw\":[0.0,-0.0,0.705,0.709],\"goal_q_xyzw\":[0.0,0.0,0.707,0.707],\"block_size_mm\":[51.4,39.6,49.9],\"tolerance_mm_rad\":[9.0,0.08],\"block_quality\":\"unqualified\",\"surface_quality\":\"unqualified\"}",
+        "questions": {
+          "button": {
+            "type": "choice",
+            "instructions": "Which single GUI action advances the task?",
+            "criteria": {
+              "X+50mm": "",
+              "X+2mm": "",
+              "X-50mm": "",
+              "X-2mm": "",
+              "Y+50mm": "",
+              "Y+2mm": "",
+              "Y-50mm": "",
+              "Y-2mm": "",
+              "Z+50mm": "",
+              "Z+2mm": "",
+              "Z-50mm": "",
+              "Z-2mm": "",
+              "Rx+50mrad": "",
+              "Rx-50mrad": "",
+              "Ry+50mrad": "",
+              "Ry-50mrad": "",
+              "Rz+50mrad": "",
+              "Rz-50mrad": "",
+              "close0mm": "",
+              "open75mm": "",
+              "stop": "",
+              "wait100ms": ""
+            }
+          }
+        }
+      }
+    }
+  ]
+}

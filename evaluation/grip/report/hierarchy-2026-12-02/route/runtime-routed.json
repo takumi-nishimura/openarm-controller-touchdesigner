@@ -1,0 +1,10 @@
+{
+  "revision": "cfe5760ff5d5998f91d9ac56bd4b2dbd96996d41",
+  "verified_files": 35,
+  "torch": "2.9.1+cu128",
+  "transformers": "5.19.0",
+  "python": "/home/hapticslab/workspaces/nishi/.cache/uv/environments-v2/run-grip-cuda-2256eb050d965e33/bin/python",
+  "host": "mercury",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_uuid": "f4381f0b-53a1-c9c8-5e25-cb81b4b7379b"
+}

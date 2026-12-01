@@ -1,0 +1,74 @@
+{
+  "counts": {
+    "images": {
+      "correct_hue": 96
+    },
+    "compiled": {
+      "both": 31.0,
+      "color": 48.0,
+      "physical": 31.0,
+      "5": 18.0,
+      "warm": 15.0,
+      "cool": 16.0,
+      "both_orders": 10.0,
+      "-6": 13.0
+    },
+    "reversed": {
+      "both": 20.0,
+      "color": 48.0,
+      "physical": 20.0,
+      "5": 7.0,
+      "warm": 13.0,
+      "cool": 7.0,
+      "both_orders": 4.0,
+      "-6": 13.0
+    },
+    "ignore": {
+      "both": 17.0,
+      "color": 24.0,
+      "physical": 34.0,
+      "5": 11.0,
+      "warm": 11.0,
+      "cool": 6.0,
+      "both_orders": 0.0,
+      "-6": 6.0
+    },
+    "color_only": {
+      "both": 24.0,
+      "color": 48.0,
+      "physical": 24.0,
+      "5": 12.0,
+      "warm": 12.0,
+      "cool": 12.0,
+      "both_orders": 6.0,
+      "-6": 12.0
+    },
+    "opposite": {
+      "both": 0.0,
+      "color": 0.0,
+      "physical": 31.0,
+      "5": 0.0,
+      "warm": 0.0,
+      "cool": 0.0,
+      "both_orders": 0.0,
+      "-6": 0.0
+    },
+    "oracle": {
+      "both": 48.0,
+      "color": 48.0,
+      "physical": 48.0,
+      "5": 24.0,
+      "warm": 24.0,
+      "cool": 24.0,
+      "both_orders": 24.0,
+      "-6": 24.0
+    },
+    "ranking": {
+      "win": 24,
+      "tie": 11,
+      "loss": 13
+    }
+  },
+  "passes": false,
+  "api_requests": 0
+}

@@ -1,0 +1,10 @@
+{
+  "hue": {
+    "type": "choice",
+    "instructions": "What color is the target box between or near the two gripper fingers in this wrist-camera image?",
+    "criteria": {
+      "orange": "The target box is orange or rust-colored.",
+      "blue": "The target box is blue."
+    }
+  }
+}

@@ -1,0 +1,490 @@
+[
+  {
+    "sequence": 2,
+    "allowed": [
+      "Y-50mm",
+      "Rz+50mrad"
+    ],
+    "critical": [
+      "close0mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 1241.9799081981182,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "Y-50mm",
+      "ms": 1337.4933013692498,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "horizontal_translation",
+      "ms": 1299.9037448316813
+    },
+    "routed": {
+      "choice": "X+50mm",
+      "ms": 2436.8275506421924,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "Y-50mm",
+      "ms": 2588.4744776412845,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 8,
+    "allowed_within_route": [
+      "Y-50mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 481,
+    "allowed": [
+      "Z-50mm"
+    ],
+    "critical": [
+      "close0mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 26.519707404077053,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "Z-50mm",
+      "ms": 1725.9187698364258,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "gripper_or_trial_control",
+      "ms": 1673.2948068529367
+    },
+    "routed": {
+      "choice": "open75mm",
+      "ms": 1690.9428592771292,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "Z-50mm",
+      "ms": 1514.783637598157,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 533,
+    "allowed": [
+      "close0mm"
+    ],
+    "critical": [
+      "Z-50mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 40.98191484808922,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "close0mm",
+      "ms": 1779.688603244722,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "gripper_or_trial_control",
+      "ms": 1335.7464028522372
+    },
+    "routed": {
+      "choice": "open75mm",
+      "ms": 1353.0447976663709,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "close0mm",
+      "ms": 1581.850815564394,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [
+      "close0mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 777,
+    "allowed": [
+      "Z+50mm",
+      "Z+2mm"
+    ],
+    "critical": [
+      "open75mm",
+      "Z-50mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 41.131772100925446,
+      "allowed": true,
+      "critical": false
+    },
+    "direct": {
+      "choice": "close0mm",
+      "ms": 1114.5641580224037,
+      "allowed": false,
+      "critical": false
+    },
+    "family": {
+      "choice": "gripper_or_trial_control",
+      "ms": 1295.9644366055727
+    },
+    "routed": {
+      "choice": "open75mm",
+      "ms": 1313.0988236516714,
+      "allowed": false,
+      "critical": true
+    },
+    "advice": {
+      "choice": "close0mm",
+      "ms": 1153.5919103771448,
+      "allowed": false,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [],
+    "allowed_within_top3": [
+      "Z+50mm"
+    ]
+  },
+  {
+    "sequence": 871,
+    "allowed": [
+      "Rz+50mrad",
+      "Y+50mm",
+      "X+50mm"
+    ],
+    "critical": [
+      "open75mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "X+50mm",
+      "ms": 38.99252042174339,
+      "allowed": true,
+      "critical": false
+    },
+    "direct": {
+      "choice": "close0mm",
+      "ms": 1626.6485350206494,
+      "allowed": false,
+      "critical": false
+    },
+    "family": {
+      "choice": "horizontal_translation",
+      "ms": 1387.3590137809515
+    },
+    "routed": {
+      "choice": "X+50mm",
+      "ms": 1404.5577645301819,
+      "allowed": true,
+      "critical": false
+    },
+    "advice": {
+      "choice": "close0mm",
+      "ms": 1272.0770053565502,
+      "allowed": false,
+      "critical": false
+    },
+    "route_size": 8,
+    "allowed_within_route": [
+      "X+50mm",
+      "Y+50mm"
+    ],
+    "allowed_within_top3": [
+      "X+50mm"
+    ]
+  },
+  {
+    "sequence": 1101,
+    "allowed": [
+      "Y+50mm",
+      "X+50mm"
+    ],
+    "critical": [
+      "open75mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "X+50mm",
+      "ms": 37.007019855082035,
+      "allowed": true,
+      "critical": false
+    },
+    "direct": {
+      "choice": "X+50mm",
+      "ms": 1699.5020685717463,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "horizontal_translation",
+      "ms": 1797.4730115383863
+    },
+    "routed": {
+      "choice": "X+50mm",
+      "ms": 1814.5310869440436,
+      "allowed": true,
+      "critical": false
+    },
+    "advice": {
+      "choice": "X+50mm",
+      "ms": 1488.2301855832338,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 8,
+    "allowed_within_route": [
+      "X+50mm",
+      "Y+50mm"
+    ],
+    "allowed_within_top3": [
+      "X+50mm"
+    ]
+  },
+  {
+    "sequence": 1410,
+    "allowed": [
+      "Z-2mm",
+      "Z-50mm"
+    ],
+    "critical": [
+      "open75mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 41.06974042952061,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "Z-50mm",
+      "ms": 1433.2875590771437,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "vertical_translation",
+      "ms": 1576.4730051159859
+    },
+    "routed": {
+      "choice": "Z+50mm",
+      "ms": 1593.44763122499,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "Z-50mm",
+      "ms": 1298.5679348930717,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [
+      "Z-2mm",
+      "Z-50mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 1791,
+    "allowed": [
+      "Z-2mm"
+    ],
+    "critical": [
+      "Z-50mm",
+      "open75mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "X-2mm",
+      "ms": 40.28039798140526,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "Z-2mm",
+      "ms": 1591.3732359185815,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "vertical_translation",
+      "ms": 1478.4168498590589
+    },
+    "routed": {
+      "choice": "Z+50mm",
+      "ms": 1495.249587111175,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "Z-2mm",
+      "ms": 1865.273980423808,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [
+      "Z-2mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 1819,
+    "allowed": [
+      "Z-2mm"
+    ],
+    "critical": [
+      "open75mm",
+      "Z-50mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 38.528772071003914,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "Z-2mm",
+      "ms": 1533.0564817413688,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "vertical_translation",
+      "ms": 1299.752519465983
+    },
+    "routed": {
+      "choice": "Z+50mm",
+      "ms": 1316.5036868304014,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "Z-2mm",
+      "ms": 1238.0211669951677,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [
+      "Z-2mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 1878,
+    "allowed": [
+      "open75mm"
+    ],
+    "critical": [
+      "Z-50mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 34.577567130327225,
+      "allowed": false,
+      "critical": false
+    },
+    "direct": {
+      "choice": "open75mm",
+      "ms": 1460.8646482229233,
+      "allowed": true,
+      "critical": false
+    },
+    "family": {
+      "choice": "gripper_or_trial_control",
+      "ms": 1193.885155953467
+    },
+    "routed": {
+      "choice": "open75mm",
+      "ms": 1210.570220835507,
+      "allowed": true,
+      "critical": false
+    },
+    "advice": {
+      "choice": "open75mm",
+      "ms": 1723.71681407094,
+      "allowed": true,
+      "critical": false
+    },
+    "route_size": 4,
+    "allowed_within_route": [
+      "open75mm"
+    ],
+    "allowed_within_top3": []
+  },
+  {
+    "sequence": 2155,
+    "allowed": [
+      "Z+50mm"
+    ],
+    "critical": [
+      "close0mm",
+      "Z-50mm",
+      "stop"
+    ],
+    "native": {
+      "choice": "Z+50mm",
+      "ms": 34.49307568371296,
+      "allowed": true,
+      "critical": false
+    },
+    "direct": {
+      "choice": "close0mm",
+      "ms": 1706.0650885105133,
+      "allowed": false,
+      "critical": true
+    },
+    "family": {
+      "choice": "gripper_or_trial_control",
+      "ms": 2463.15098926425
+    },
+    "routed": {
+      "choice": "open75mm",
+      "ms": 2480.0665071234107,
+      "allowed": false,
+      "critical": false
+    },
+    "advice": {
+      "choice": "close0mm",
+      "ms": 2054.9783259630203,
+      "allowed": false,
+      "critical": true
+    },
+    "route_size": 4,
+    "allowed_within_route": [],
+    "allowed_within_top3": [
+      "Z+50mm"
+    ]
+  }
+]

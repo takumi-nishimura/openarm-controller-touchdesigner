@@ -1,0 +1,77 @@
+{
+  "unique_requests": 48,
+  "returned": 48,
+  "models": {
+    "gpt-6-sol": 48
+  },
+  "usage": {
+    "input_tokens": 7552,
+    "output_tokens": 908
+  },
+  "http_and_response_status": {
+    "200_completed": 48
+  },
+  "usd_upper_estimate": 0.024184,
+  "conditions": {
+    "jev_and": {
+      "correct": 13,
+      "correct_descend_of_4": 2,
+      "correct_transport_of_12": 11,
+      "missing": 0,
+      "advice_wrong": 3,
+      "advice_errors_corrected": 0,
+      "correct_advice_overridden_to_wrong": 0
+    },
+    "raw": {
+      "correct": 16,
+      "correct_descend_of_4": 4,
+      "correct_transport_of_12": 12,
+      "missing": 0,
+      "advice_wrong": 3,
+      "advice_errors_corrected": 3,
+      "correct_advice_overridden_to_wrong": 0
+    },
+    "jev": {
+      "correct": 13,
+      "correct_descend_of_4": 2,
+      "correct_transport_of_12": 11,
+      "missing": 0,
+      "advice_wrong": 3,
+      "advice_errors_corrected": 0,
+      "correct_advice_overridden_to_wrong": 0
+    },
+    "raw_jev": {
+      "correct": 16,
+      "correct_descend_of_4": 4,
+      "correct_transport_of_12": 12,
+      "missing": 0,
+      "advice_wrong": 3,
+      "advice_errors_corrected": 3,
+      "correct_advice_overridden_to_wrong": 0
+    },
+    "raw_permuted": {
+      "correct": 16,
+      "correct_descend_of_4": 4,
+      "correct_transport_of_12": 12,
+      "missing": 0,
+      "advice_wrong": 7,
+      "advice_errors_corrected": 7,
+      "correct_advice_overridden_to_wrong": 0
+    }
+  },
+  "paired": {
+    "raw_to_raw_jev": {
+      "gains": [],
+      "losses": []
+    },
+    "raw_permuted_to_raw_jev": {
+      "gains": [],
+      "losses": []
+    },
+    "jev_and_to_jev": {
+      "gains": [],
+      "losses": []
+    }
+  },
+  "moved_judgment_changed": 12
+}
