@@ -1,0 +1,1106 @@
+[
+  {
+    "case": 0,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6036250642845559,
+            "probabilities": {
+              "aligned": 0.39637493571544424,
+              "offset": 0.6036250642845559
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6786817655540728,
+            "probabilities": {
+              "aligned": 0.3213182344459273,
+              "offset": 0.6786817655540728
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6036250642845559,
+            "probabilities": {
+              "aligned": 0.39637493571544424,
+              "offset": 0.6036250642845559
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6473755032668406,
+            "probabilities": {
+              "aligned": 0.35262449673315943,
+              "offset": 0.6473755032668406
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5923913988373317,
+            "probabilities": {
+              "aligned": 0.4076086011626682,
+              "offset": 0.5923913988373317
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "right",
+    "held": true
+  },
+  {
+    "case": 1,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6147504720352002,
+            "probabilities": {
+              "aligned": 0.3852495279647999,
+              "offset": 0.6147504720352002
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.625757215975268,
+            "probabilities": {
+              "aligned": 0.37424278402473204,
+              "offset": 0.625757215975268
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6366353668498197,
+            "probabilities": {
+              "aligned": 0.36336463315018025,
+              "offset": 0.6366353668498197
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5696430902105154,
+            "probabilities": {
+              "aligned": 0.4303569097894846,
+              "offset": 0.5696430902105154
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.5116810042046667,
+              "offset": 0.4883189957953333
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "right",
+    "held": true
+  },
+  {
+    "case": 2,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5810603237231081,
+            "probabilities": {
+              "aligned": 0.5810603237231081,
+              "offset": 0.41893967627689194
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5465969131922935,
+            "probabilities": {
+              "aligned": 0.5465969131922935,
+              "offset": 0.45340308680770647
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5581513106567313,
+            "probabilities": {
+              "aligned": 0.44184868934326865,
+              "offset": 0.5581513106567313
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.534992093597296,
+            "probabilities": {
+              "aligned": 0.46500790640270395,
+              "offset": 0.534992093597296
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5696430902105154,
+            "probabilities": {
+              "aligned": 0.4303569097894846,
+              "offset": 0.5696430902105154
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "stay",
+    "held": false
+  },
+  {
+    "case": 3,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6147504720352002,
+            "probabilities": {
+              "aligned": 0.3852495279647999,
+              "offset": 0.6147504720352002
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5810603237231081,
+            "probabilities": {
+              "aligned": 0.4189396762768919,
+              "offset": 0.5810603237231081
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6579687386087401,
+            "probabilities": {
+              "aligned": 0.3420312613912599,
+              "offset": 0.6579687386087401
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6473755032668405,
+            "probabilities": {
+              "aligned": 0.35262449673315943,
+              "offset": 0.6473755032668405
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5923913988373317,
+            "probabilities": {
+              "aligned": 0.4076086011626682,
+              "offset": 0.5923913988373317
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "forward",
+    "held": true
+  },
+  {
+    "case": 4,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5923913988373317,
+            "probabilities": {
+              "aligned": 0.4076086011626682,
+              "offset": 0.5923913988373317
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6036250642845559,
+            "probabilities": {
+              "aligned": 0.39637493571544424,
+              "offset": 0.6036250642845559
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.688786641098781,
+            "probabilities": {
+              "aligned": 0.31121335890121904,
+              "offset": 0.688786641098781
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.625757215975268,
+            "probabilities": {
+              "aligned": 0.37424278402473204,
+              "offset": 0.625757215975268
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5233492647673592,
+            "probabilities": {
+              "aligned": 0.4766507352326409,
+              "offset": 0.5233492647673592
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "right",
+    "held": true
+  },
+  {
+    "case": 5,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5233492647673591,
+            "probabilities": {
+              "aligned": 0.4766507352326409,
+              "offset": 0.5233492647673591
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5465969131922935,
+            "probabilities": {
+              "aligned": 0.5465969131922935,
+              "offset": 0.45340308680770647
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.534992093597296,
+            "probabilities": {
+              "aligned": 0.534992093597296,
+              "offset": 0.46500790640270395
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5923913988373317,
+            "probabilities": {
+              "aligned": 0.4076086011626682,
+              "offset": 0.5923913988373317
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5465969131922935,
+            "probabilities": {
+              "aligned": 0.45340308680770647,
+              "offset": 0.5465969131922935
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "forward",
+    "held": false
+  },
+  {
+    "case": 6,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5696430902105154,
+            "probabilities": {
+              "aligned": 0.4303569097894846,
+              "offset": 0.5696430902105154
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5581513106567313,
+            "probabilities": {
+              "aligned": 0.44184868934326865,
+              "offset": 0.5581513106567313
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.7084603092882742,
+            "probabilities": {
+              "aligned": 0.2915396907117257,
+              "offset": 0.7084603092882742
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6786817655540728,
+            "probabilities": {
+              "aligned": 0.3213182344459272,
+              "offset": 0.6786817655540728
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.688786641098781,
+            "probabilities": {
+              "aligned": 0.31121335890121904,
+              "offset": 0.688786641098781
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "forward",
+    "held": true
+  },
+  {
+    "case": 7,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.688786641098781,
+            "probabilities": {
+              "aligned": 0.31121335890121904,
+              "offset": 0.688786641098781
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.4883189957953333,
+              "offset": 0.5116810042046667
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.688786641098781,
+            "probabilities": {
+              "aligned": 0.31121335890121904,
+              "offset": 0.688786641098781
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.625757215975268,
+            "probabilities": {
+              "aligned": 0.37424278402473204,
+              "offset": 0.625757215975268
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5233492647673591,
+            "probabilities": {
+              "aligned": 0.5233492647673591,
+              "offset": 0.4766507352326409
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "right",
+    "held": false
+  },
+  {
+    "case": 8,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.5116810042046667,
+              "offset": 0.4883189957953333
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.4883189957953333,
+              "offset": 0.5116810042046667
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5465969131922935,
+            "probabilities": {
+              "aligned": 0.45340308680770647,
+              "offset": 0.5465969131922935
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6987148077784403,
+            "probabilities": {
+              "aligned": 0.3012851922215597,
+              "offset": 0.6987148077784403
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6366353668498197,
+            "probabilities": {
+              "aligned": 0.36336463315018025,
+              "offset": 0.6366353668498197
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "stay",
+    "held": false
+  },
+  {
+    "case": 9,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6473755032668406,
+            "probabilities": {
+              "aligned": 0.35262449673315943,
+              "offset": 0.6473755032668406
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6036250642845558,
+            "probabilities": {
+              "aligned": 0.39637493571544424,
+              "offset": 0.6036250642845558
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.7084603092882742,
+            "probabilities": {
+              "aligned": 0.2915396907117257,
+              "offset": 0.7084603092882742
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6684067437526844,
+            "probabilities": {
+              "aligned": 0.3315932562473157,
+              "offset": 0.6684067437526844
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.7180177976882328,
+            "probabilities": {
+              "aligned": 0.2819822023117673,
+              "offset": 0.7180177976882328
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "forward",
+    "held": false
+  },
+  {
+    "case": 10,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.625757215975268,
+            "probabilities": {
+              "aligned": 0.37424278402473204,
+              "offset": 0.625757215975268
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6473755032668405,
+            "probabilities": {
+              "aligned": 0.35262449673315943,
+              "offset": 0.6473755032668405
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6036250642845559,
+            "probabilities": {
+              "aligned": 0.39637493571544424,
+              "offset": 0.6036250642845559
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.7084603092882742,
+            "probabilities": {
+              "aligned": 0.2915396907117257,
+              "offset": 0.7084603092882742
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.48831899579533333,
+              "offset": 0.5116810042046667
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "right",
+    "held": false
+  },
+  {
+    "case": 11,
+    "answers": {
+      "stay": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5233492647673592,
+            "probabilities": {
+              "aligned": 0.4766507352326409,
+              "offset": 0.5233492647673592
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "forward": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "aligned",
+            "confidence": 0.5233492647673592,
+            "probabilities": {
+              "aligned": 0.5233492647673592,
+              "offset": 0.4766507352326409
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "back": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5233492647673592,
+            "probabilities": {
+              "aligned": 0.4766507352326409,
+              "offset": 0.5233492647673592
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "left": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.6887866410987811,
+            "probabilities": {
+              "aligned": 0.31121335890121904,
+              "offset": 0.6887866410987811
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      },
+      "right": {
+        "answers": {
+          "alignment": {
+            "type": "choice",
+            "choice": "offset",
+            "confidence": 0.5116810042046667,
+            "probabilities": {
+              "aligned": 0.48831899579533333,
+              "offset": 0.5116810042046667
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0
+        }
+      }
+    },
+    "selected": "forward",
+    "held": false
+  }
+]

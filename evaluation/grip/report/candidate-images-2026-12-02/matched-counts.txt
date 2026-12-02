@@ -1,0 +1,13 @@
+0 ['back', 'forward', 'left', 'right', 'stay'] ['back', 'stay'] right
+1 ['back', 'forward', 'left', 'right', 'stay'] ['forward', 'stay'] back
+2 ['back', 'forward', 'left', 'right', 'stay'] ['back', 'back'] left
+3 ['forward', 'right', 'stay'] ['stay', 'right'] right
+4 ['forward', 'left', 'right', 'stay'] ['stay', 'stay'] stay
+5 ['forward', 'left', 'right', 'stay'] ['forward', 'left'] left
+6 ['forward', 'right'] ['right', 'right'] right
+7 ['forward'] ['stay', 'right'] forward
+8 ['forward'] ['right', 'forward'] left
+9 [] ['back', 'left'] right
+10 ['forward'] ['left', 'stay'] forward
+11 [] ['right', 'forward'] left
+12 {'held_order_0': 7, 'rescued_order_0': 1, 'lost_order_0': 0, 'held_order_1': 8, 'rescued_order_1': 2, 'lost_order_1': 0, 'agreement': 3, 'has_success': 10, 'stay': 6, 'mae': 9, 'successful_branches': 31} [Counter({'D': 9, 'C': 2, 'B': 1}), Counter({'D': 9, 'B': 2, 'C': 1})]

@@ -1,0 +1,16 @@
+sequential upper bound 9 uniform successes/60 24
+sequential 7 Counter()
+sequential-jev 4 Counter({'C': 12})
+sequential-jev-reverse 4 Counter({'C': 12})
+sequential-jev-rotate 6 Counter({'C': 8, 'A': 4})
+[24, 0] ['forward'] stay forward
+[-24, 0] ['stay', 'forward', 'back', 'left', 'right'] back back
+[0, 24] ['stay', 'forward', 'left', 'right'] forward left
+[0, -24] ['stay', 'forward', 'left', 'right'] stay right
+[32, 0] [] back forward
+[-32, 0] ['stay', 'forward', 'back', 'left', 'right'] right back
+[0, 32] [] stay left
+[0, -32] [] back right
+grid Counter({'oracle': 15, 'forward': 14, 'montage': 12, 'pairs': 12, 'mae': 12, 'stay': 10, 'left': 10, 'right': 10, 'back': 8})
+pairs mixed layouts 8 mean within-layout concordance 0.734375
+mae mixed layouts 8 mean within-layout concordance 0.625
