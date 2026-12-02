@@ -1,0 +1,114 @@
+{
+  "backend": "d1-2b",
+  "base_url": null,
+  "choice_descriptions": {
+    "close": "Close now. The jaws are positioned to grasp the object.",
+    "wait": "Keep the jaws open. They are not positioned to grasp the object now, or the image evidence is insufficient to decide."
+  },
+  "choices": [
+    "close",
+    "wait"
+  ],
+  "counts": {
+    "failures": {
+      "http_error": 0,
+      "invalid_response": 0,
+      "timeout": 0,
+      "total": 0
+    },
+    "labeled_samples": 48,
+    "negative_samples": 24,
+    "null_label_samples": 0,
+    "ok_count": 48,
+    "positive_samples": 24,
+    "predictions": {
+      "close": 45,
+      "none": 0,
+      "uncertain": 0,
+      "wait": 3
+    },
+    "refusals": 0,
+    "total_samples": 48,
+    "valid_response_coverage": 1.0
+  },
+  "dataset_dir": "out/grip-calibration-115-views",
+  "generated_at_utc": "2026-12-02T00:22:47.001169+00:00",
+  "input_image_count": 2,
+  "limit": null,
+  "metrics": {
+    "abstention": {
+      "coverage": 1.0,
+      "denominator": 48,
+      "numerator": 0,
+      "ok_count": 48,
+      "rate": 0.0,
+      "rate_among_ok": 0.0
+    },
+    "close_recall": {
+      "coverage": 1.0,
+      "denominator": 24,
+      "numerator": 24,
+      "ok_count": 24,
+      "rate": 1.0,
+      "rate_among_ok": 1.0
+    },
+    "deadline_close_recall": {
+      "100ms": {
+        "coverage": 1.0,
+        "deadline_ms": 100,
+        "denominator": 24,
+        "numerator": 24,
+        "ok_count": 24,
+        "rate": 1.0
+      },
+      "200ms": {
+        "coverage": 1.0,
+        "deadline_ms": 200,
+        "denominator": 24,
+        "numerator": 24,
+        "ok_count": 24,
+        "rate": 1.0
+      },
+      "500ms": {
+        "coverage": 1.0,
+        "deadline_ms": 500,
+        "denominator": 24,
+        "numerator": 24,
+        "ok_count": 24,
+        "rate": 1.0
+      }
+    },
+    "fcr": {
+      "coverage": 1.0,
+      "denominator": 24,
+      "numerator": 21,
+      "ok_count": 24,
+      "rate": 0.875,
+      "rate_among_ok": 0.875
+    },
+    "valid_latency_ms": {
+      "count": 48,
+      "coverage": 1.0,
+      "p50": 71.50104999999999,
+      "p95": 73.31177,
+      "total_samples": 48
+    }
+  },
+  "prompt_version": "grip-pilot-v4",
+  "question": "Given the current arrangement of the gripper fingers and the object, should the robot close the gripper now to grasp the object?",
+  "requested_model": "LiquidAI/d1-2B",
+  "response_format": "native_choice",
+  "runtime": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "flash_linear_attention": "0.4.2",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "revision": "a6bce774e6dde338dcc3036ceb5d91f78bf4c19e",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.19.0"
+  },
+  "schema_version": "1.0",
+  "split": "all",
+  "timeout_s": null,
+  "view_mode": "main-wrist"
+}
