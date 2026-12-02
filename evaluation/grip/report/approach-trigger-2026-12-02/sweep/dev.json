@@ -1,0 +1,1936 @@
+[
+  {
+    "group": "grp_0009",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7180177976882327,
+      "probabilities": {
+        "close": 0.7180177976882327,
+        "wait": 0.28198220231176735
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6887866410987811,
+      "probabilities": {
+        "close": 0.6887866410987811,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0009",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.534992093597296,
+      "probabilities": {
+        "close": 0.534992093597296,
+        "wait": 0.46500790640270395
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact"
+    ],
+    "tcp": [
+      0.29934375767920973,
+      -0.15014285268798735,
+      0.4770120212966391,
+      0.7028437019045839,
+      -0.0010285091747671015,
+      -0.7113435460596907,
+      0.00017983648719086881
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0012",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact"
+    ],
+    "tcp": [
+      0.29880630371954386,
+      -0.15014641943831009,
+      0.4757009949287352,
+      0.7059838795160828,
+      -0.0011889822032623734,
+      -0.7082268982088877,
+      -9.40114857011809e-05
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.29153969071172575
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7180177976882328,
+      "probabilities": {
+        "close": 0.7180177976882328,
+        "wait": 0.2819822023117673
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.29153969071172575
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0017",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.41893967627689194
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.29894920673988745,
+      -0.14981538980568862,
+      0.47592496502213094,
+      0.7073439553328901,
+      0.0008546927799503385,
+      -0.706868972926867,
+      0.00023123060009808816
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6987148077784403,
+      "probabilities": {
+        "close": 0.6987148077784403,
+        "wait": 0.30128519222155964
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.2915396907117257
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6987148077784403,
+      "probabilities": {
+        "close": 0.6987148077784403,
+        "wait": 0.30128519222155964
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.3633646331501803
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0024",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact"
+    ],
+    "tcp": [
+      0.2987436450961762,
+      -0.15027363728727194,
+      0.4755452828215656,
+      0.7075792684367014,
+      -0.0013698102107091424,
+      -0.7066326355628169,
+      -0.00014441646897467127
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.41893967627689194
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7180177976882328,
+      "probabilities": {
+        "close": 0.7180177976882328,
+        "wait": 0.2819822023117673
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7180177976882327,
+      "probabilities": {
+        "close": 0.7180177976882327,
+        "wait": 0.2819822023117673
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0027",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact"
+    ],
+    "tcp": [
+      0.29865352727501276,
+      -0.14971641952560003,
+      0.4753569660157453,
+      0.7078522903836975,
+      0.0011403647329781847,
+      -0.7063595328647657,
+      0.00021189124422492028
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7365503714833304,
+      "probabilities": {
+        "close": 0.7365503714833304,
+        "wait": 0.2634496285166696
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7455177700253062,
+      "probabilities": {
+        "close": 0.7455177700253062,
+        "wait": 0.2544822299746939
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7273825317048792,
+      "probabilities": {
+        "close": 0.7273825317048792,
+        "wait": 0.27261746829512074
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0032",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.29869544539011017,
+      -0.14971350706398612,
+      0.4754127892042363,
+      0.7079081298035381,
+      0.0013893354955464585,
+      -0.7063031465296049,
+      0.00012127372785751279
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.32131823444592716
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7273825317048793,
+      "probabilities": {
+        "close": 0.7273825317048793,
+        "wait": 0.27261746829512074
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.28284970958079547,
+      -0.14973822635208595,
+      0.47577809725705966,
+      0.7074395473833531,
+      0.0010815970929358436,
+      -0.7067729629142965,
+      0.0003095789260484407
+    ]
+  },
+  {
+    "group": "grp_0035",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845558,
+      "probabilities": {
+        "close": 0.6036250642845558,
+        "wait": 0.39637493571544424
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact",
+      "initial_box_not_settled_angvel"
+    ],
+    "tcp": [
+      0.29873575379425044,
+      -0.14969864367661273,
+      0.47549309816434254,
+      0.7079926701181118,
+      0.001262536920750877,
+      -0.7062186309245226,
+      0.00017434059544278816
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.5465969131922935,
+        "wait": 0.45340308680770647
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.2915396907117257
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.29153969071172575
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6579687386087401,
+      "probabilities": {
+        "close": 0.6579687386087401,
+        "wait": 0.3420312613912599
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0037",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact"
+    ],
+    "tcp": [
+      0.29860851458980164,
+      -0.14987496673348794,
+      0.47523379270674365,
+      0.7077417126270209,
+      0.0005065389076538787,
+      -0.7064710912010249,
+      9.446342990509016e-05
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6987148077784403,
+      "probabilities": {
+        "close": 0.6987148077784403,
+        "wait": 0.30128519222155964
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459272
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2829639328691293,
+      -0.14996588314028048,
+      0.4759985694027132,
+      0.7071671314216286,
+      -0.00011110384892492078,
+      -0.7070463559776679,
+      0.00029392437908949643
+    ]
+  },
+  {
+    "group": "grp_0039",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2987761753942232,
+      -0.15026257591572503,
+      0.4755578267101051,
+      0.7076551720888582,
+      -0.001259677266438143,
+      -0.7065568125449886,
+      -0.00020316333083892455
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 0,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7084603092882742,
+      "probabilities": {
+        "close": 0.7084603092882742,
+        "wait": 0.2915396907117257
+      }
+    },
+    "label": 0,
+    "outcome": "physics_failure",
+    "reasons": [
+      "insufficient_object_rise",
+      "insufficient_support_clearance",
+      "still_in_support_contact",
+      "missing_left_finger_contact",
+      "missing_right_finger_contact",
+      "unsustained_bilateral_contact_during_hold",
+      "excessive_object_drift_relative_to_hand"
+    ],
+    "tcp": [
+      0.20290283727880307,
+      -0.1499996034286563,
+      0.4756702733943658,
+      0.7070640457271358,
+      1.6343536261322064e-08,
+      -0.707149514063309,
+      -1.4198395324478e-08
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 1,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.7273825317048792,
+      "probabilities": {
+        "close": 0.7273825317048792,
+        "wait": 0.27261746829512074
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.21883501632380523,
+      -0.14995169598394337,
+      0.4758398916748581,
+      0.7064603095751567,
+      -2.8233638573049367e-05,
+      -0.7077526293848878,
+      0.00021400143143056712
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 2,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2348650424170384,
+      -0.14997556441756532,
+      0.47588129036453547,
+      0.707114123105252,
+      -0.00012264213594052369,
+      -0.7070993872759409,
+      0.00024161536760496652
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 3,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.2508920624631614,
+      -0.14997751634065123,
+      0.47591359320418475,
+      0.7071507289429982,
+      -0.00013818824805717937,
+      -0.707062765511343,
+      0.00027034578826694425
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 4,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.26692400674720573,
+      -0.14997472692052483,
+      0.47595063398939186,
+      0.70715964977461,
+      -0.00013173400768940087,
+      -0.7070538393837195,
+      0.00028388297543342506
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 5,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "label": 1,
+    "outcome": "physics_success",
+    "reasons": [],
+    "tcp": [
+      0.28278308593612167,
+      -0.15015364861077804,
+      0.4756177768723491,
+      0.7075937762325103,
+      -0.001166837177209496,
+      -0.7066184628820436,
+      -0.00018504657740722955
+    ]
+  },
+  {
+    "group": "grp_0042",
+    "step": 6,
+    "answer": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5,
+      "probabilities": {
+        "close": 0.5,
+        "wait": 0.5
+      }
+    },
+    "label": null,
+    "outcome": "invalid",
+    "reasons": [
+      "initial_robot_box_contact",
+      "initial_box_tilted"
+    ],
+    "tcp": [
+      0.29971354587766785,
+      -0.15066402748262744,
+      0.47804308956219926,
+      0.6986947177549151,
+      -0.0030846918390701117,
+      -0.7154127181853313,
+      -0.0009048294389296373
+    ]
+  }
+]

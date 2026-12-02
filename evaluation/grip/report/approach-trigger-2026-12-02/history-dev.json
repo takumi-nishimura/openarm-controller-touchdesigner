@@ -1,0 +1,1612 @@
+[
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626683
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626683
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.4189396762768919
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.41893967627689194
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.41893967627689194
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0009",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845558,
+      "probabilities": {
+        "close": 0.6036250642845558,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.3633646331501803
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.45340308680770647,
+        "wait": 0.5465969131922935
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.45340308680770647,
+        "wait": 0.5465969131922935
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.534992093597296,
+      "probabilities": {
+        "close": 0.46500790640270395,
+        "wait": 0.534992093597296
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5233492647673591,
+      "probabilities": {
+        "close": 0.4766507352326409,
+        "wait": 0.5233492647673591
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.48831899579533333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5,
+      "probabilities": {
+        "close": 0.5,
+        "wait": 0.5
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.5116810042046667,
+        "wait": 0.4883189957953333
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.534992093597296,
+      "probabilities": {
+        "close": 0.534992093597296,
+        "wait": 0.46500790640270395
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5349920935972962,
+      "probabilities": {
+        "close": 0.5349920935972962,
+        "wait": 0.46500790640270395
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.44184868934326865
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432687
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0012",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.534992093597296,
+      "probabilities": {
+        "close": 0.534992093597296,
+        "wait": 0.46500790640270395
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5465969131922934,
+      "probabilities": {
+        "close": 0.5465969131922934,
+        "wait": 0.45340308680770647
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6579687386087401,
+      "probabilities": {
+        "close": 0.6579687386087401,
+        "wait": 0.3420312613912599
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6987148077784403,
+      "probabilities": {
+        "close": 0.6987148077784403,
+        "wait": 0.30128519222155964
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0017",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5,
+      "probabilities": {
+        "close": 0.5,
+        "wait": 0.5
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5233492647673591,
+      "probabilities": {
+        "close": 0.4766507352326409,
+        "wait": 0.5233492647673591
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.48831899579533333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5349920935972962,
+      "probabilities": {
+        "close": 0.5349920935972962,
+        "wait": 0.46500790640270395
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.534992093597296,
+      "probabilities": {
+        "close": 0.534992093597296,
+        "wait": 0.46500790640270395
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432687
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5233492647673592,
+      "probabilities": {
+        "close": 0.5233492647673592,
+        "wait": 0.4766507352326409
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432686
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0024",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.44184868934326865
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5810603237231081,
+      "probabilities": {
+        "close": 0.5810603237231081,
+        "wait": 0.41893967627689194
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0027",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.45340308680770647,
+        "wait": 0.5465969131922935
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.45340308680770647,
+        "wait": 0.5465969131922935
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5233492647673591,
+      "probabilities": {
+        "close": 0.4766507352326409,
+        "wait": 0.5233492647673591
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5233492647673592,
+      "probabilities": {
+        "close": 0.4766507352326409,
+        "wait": 0.5233492647673592
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5116810042046667,
+      "probabilities": {
+        "close": 0.4883189957953333,
+        "wait": 0.5116810042046667
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "wait",
+      "confidence": 0.5233492647673591,
+      "probabilities": {
+        "close": 0.4766507352326409,
+        "wait": 0.5233492647673591
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.44184868934326865
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432686
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5465969131922934,
+      "probabilities": {
+        "close": 0.5465969131922934,
+        "wait": 0.45340308680770647
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5465969131922935,
+      "probabilities": {
+        "close": 0.5465969131922935,
+        "wait": 0.45340308680770647
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0032",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.3633646331501803
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668405,
+      "probabilities": {
+        "close": 0.6473755032668405,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.3633646331501803
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.65796873860874,
+      "probabilities": {
+        "close": 0.65796873860874,
+        "wait": 0.34203126139125994
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0035",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.3633646331501803
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0037",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.3852495279647999
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432686
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.4418486893432686
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845558,
+      "probabilities": {
+        "close": 0.6036250642845558,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6579687386087401,
+      "probabilities": {
+        "close": 0.6579687386087401,
+        "wait": 0.3420312613912599
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6147504720352002,
+      "probabilities": {
+        "close": 0.6147504720352002,
+        "wait": 0.38524952796479983
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0039",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5696430902105154,
+      "probabilities": {
+        "close": 0.5696430902105154,
+        "wait": 0.4303569097894846
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5581513106567313,
+      "probabilities": {
+        "close": 0.5581513106567313,
+        "wait": 0.44184868934326865
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 0,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 1,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 2,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.5923913988373317,
+      "probabilities": {
+        "close": 0.5923913988373317,
+        "wait": 0.4076086011626682
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6036250642845559,
+      "probabilities": {
+        "close": 0.6036250642845559,
+        "wait": 0.39637493571544424
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 3,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6786817655540728,
+      "probabilities": {
+        "close": 0.6786817655540728,
+        "wait": 0.3213182344459273
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.688786641098781,
+      "probabilities": {
+        "close": 0.688786641098781,
+        "wait": 0.31121335890121904
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 4,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6366353668498197,
+      "probabilities": {
+        "close": 0.6366353668498197,
+        "wait": 0.36336463315018025
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 5,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6684067437526843,
+      "probabilities": {
+        "close": 0.6684067437526843,
+        "wait": 0.3315932562473157
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "group": "grp_0042",
+    "step": 6,
+    "history": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.625757215975268,
+      "probabilities": {
+        "close": 0.625757215975268,
+        "wait": 0.37424278402473204
+      }
+    },
+    "duplicate": {
+      "type": "choice",
+      "choice": "close",
+      "confidence": 0.6473755032668406,
+      "probabilities": {
+        "close": 0.6473755032668406,
+        "wait": 0.35262449673315943
+      }
+    }
+  }
+]

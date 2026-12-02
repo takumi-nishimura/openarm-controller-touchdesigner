@@ -1,0 +1,92 @@
+{
+  "fixed_step": 4,
+  "rise": 0.05,
+  "results": {
+    "dev": {
+      "native": {
+        "failed": 7,
+        "held": 3,
+        "earliest": 3,
+        "delay_sum": 0
+      },
+      "absolute": {
+        "wait": 4,
+        "held": 3,
+        "earliest": 1,
+        "delay_sum": 2,
+        "failed": 3
+      },
+      "rise": {
+        "held": 5,
+        "earliest": 3,
+        "delay_sum": 3,
+        "wait": 2,
+        "failed": 3
+      },
+      "fixed": {
+        "held": 10,
+        "earliest": 1,
+        "delay_sum": 15
+      },
+      "end": {
+        "held": 10,
+        "earliest": 0,
+        "delay_sum": 35
+      },
+      "pixel": {
+        "failed": 4,
+        "held": 6,
+        "earliest": 4,
+        "delay_sum": 2
+      },
+      "oracle": {
+        "held": 10,
+        "earliest": 10,
+        "delay_sum": 0
+      }
+    },
+    "test": {
+      "native": {
+        "held": 3,
+        "earliest": 3,
+        "delay_sum": 0,
+        "failed": 21
+      },
+      "absolute": {
+        "wait": 9,
+        "held": 9,
+        "earliest": 7,
+        "delay_sum": 3,
+        "failed": 6
+      },
+      "rise": {
+        "held": 12,
+        "earliest": 8,
+        "delay_sum": 7,
+        "failed": 5,
+        "wait": 7
+      },
+      "fixed": {
+        "held": 24,
+        "earliest": 1,
+        "delay_sum": 42
+      },
+      "end": {
+        "held": 24,
+        "earliest": 0,
+        "delay_sum": 90
+      },
+      "pixel": {
+        "held": 14,
+        "earliest": 9,
+        "delay_sum": 5,
+        "failed": 10
+      },
+      "oracle": {
+        "held": 24,
+        "earliest": 24,
+        "delay_sum": 0
+      }
+    }
+  }
+}
